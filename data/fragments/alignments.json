@@ -1,0 +1,2702 @@
+[
+  {
+    "fragment_id": "ND.5513",
+    "tablet": "XI",
+    "hunt_overlap": 39,
+    "hunt_score": 0.5,
+    "best_position": "lines 13–27",
+    "align_score": 0.6590909090909091,
+    "sign_matches": 29,
+    "total_signs": 44,
+    "consecutive_lines": 14,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "",
+    "atf_preview": "@obverse\n1'. [x x x x] x x [x] x bu?# [x x (x)]\n2'. [x x x] a?#-šar?# x diš?# x mul?# [x x (x)]\n3'. [x x] (x) ši# x x [x] x u₂?# [(x)] du₃?# m[a? x x (x)]\n4'. [x x] u₂# x x u₂?# hi?# [x] x x [x x (x)]",
+    "num_frag_lines": 15,
+    "top_3_positions": [
+      {
+        "lines": "13–27",
+        "score": 0.6590909090909091,
+        "matches": 29,
+        "consecutive": 14
+      },
+      {
+        "lines": "24–38",
+        "score": 0.6136363636363636,
+        "matches": 27,
+        "consecutive": 14
+      },
+      {
+        "lines": "36–50",
+        "score": 0.4318181818181818,
+        "matches": 19,
+        "consecutive": 12
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.47977",
+    "tablet": "XI",
+    "hunt_overlap": 62,
+    "hunt_score": 0.5135135135135135,
+    "best_position": "lines 2–15",
+    "align_score": 0.7368421052631579,
+    "sign_matches": 28,
+    "total_signs": 38,
+    "consecutive_lines": 12,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Incantation.",
+    "atf_preview": "1'. [...] x x [...]\n2'. [...]-ni-i[a? ...]\n3'. [...-d]a-a a?#-[...]\n4'. [...] x be-x [...]\n5'. [...] x-na-tu₄ a-na x [...]\n6'. [...] KU₆-MEŠ x [...]\n7'. [...] ina še-pi-ti-ia {d}[...]\n8'. [...] x ia-a",
+    "num_frag_lines": 14,
+    "top_3_positions": [
+      {
+        "lines": "2–15",
+        "score": 0.7368421052631579,
+        "matches": 28,
+        "consecutive": 12
+      },
+      {
+        "lines": "4–17",
+        "score": 0.7368421052631579,
+        "matches": 28,
+        "consecutive": 12
+      },
+      {
+        "lines": "24–37",
+        "score": 0.7105263157894737,
+        "matches": 27,
+        "consecutive": 12
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.38900",
+    "tablet": "XI",
+    "hunt_overlap": 51,
+    "hunt_score": 0.5443037974683544,
+    "best_position": "lines 12–32",
+    "align_score": 0.5319148936170213,
+    "sign_matches": 25,
+    "total_signs": 47,
+    "consecutive_lines": 9,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Unidentified.",
+    "atf_preview": "1'. [...] x x x [...]\n2'. [...] x-MEŠ# DINGIR?#-MEŠ# x [...]\n3'. [...] ku?# {d}i₂-gi₃-gi₃# [...]\n4'. [... i]gi?/m]e?-šu₂-ma DINGIR?#-MEŠ ša₂?# [...]\n5'. [...] x ina AN#-e# [...]\n6'. [...] x e₂?#-saĝ?#",
+    "num_frag_lines": 21,
+    "top_3_positions": [
+      {
+        "lines": "12–32",
+        "score": 0.5319148936170213,
+        "matches": 25,
+        "consecutive": 9
+      },
+      {
+        "lines": "11–31",
+        "score": 0.5106382978723404,
+        "matches": 24,
+        "consecutive": 9
+      },
+      {
+        "lines": "61–80",
+        "score": 0.574468085106383,
+        "matches": 27,
+        "consecutive": 7
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.39420",
+    "tablet": "III",
+    "hunt_overlap": 41,
+    "hunt_score": 0.5032894736842105,
+    "best_position": "lines 4–15",
+    "align_score": 0.6756756756756757,
+    "sign_matches": 25,
+    "total_signs": 37,
+    "consecutive_lines": 7,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Bilingual incantation.",
+    "atf_preview": "@obverse\n1. [...] u₃ {giš#}x [x x x x]\n2. [...] x-a {d}+EN a-di x [x x x]\n3. [...] {d#}UTU a-na {d}AMAR.UTU ku-r[u-ub]\n// cf. F BM.78613 r 1\n4. [... {d}en-lil₂ a-na {d}AMAR.UTU] ku-ru-[ub]\n// cf. F BM",
+    "num_frag_lines": 12,
+    "top_3_positions": [
+      {
+        "lines": "4–15",
+        "score": 0.6756756756756757,
+        "matches": 25,
+        "consecutive": 7
+      },
+      {
+        "lines": "3–14",
+        "score": 0.6486486486486487,
+        "matches": 24,
+        "consecutive": 7
+      },
+      {
+        "lines": "2–13",
+        "score": 0.6216216216216216,
+        "matches": 23,
+        "consecutive": 7
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.13674",
+    "tablet": "II",
+    "hunt_overlap": 30,
+    "hunt_score": 0.516260162601626,
+    "best_position": "lines 26–33",
+    "align_score": 0.7352941176470589,
+    "sign_matches": 25,
+    "total_signs": 34,
+    "consecutive_lines": 7,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 6 lines of inscription. Neo-Assyrian.",
+    "atf_preview": "1'. [...] x [...]\n2'. [... {(he]-pi₂ eš-š[u₂)} ...]\n3'. [...] {d#}MIN {(he-pi₂ eš-šu₂)} [...]\n4'. [...] {d#}a-nu {(he-pi₂ eš-š[u₂)} ...]\n5'. [...] {d#}MIN {(he-pi₂ eš-šu₂)} [...]\n6'. [...] {d#}a-nu [.",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "26–33",
+        "score": 0.7352941176470589,
+        "matches": 25,
+        "consecutive": 7
+      },
+      {
+        "lines": "39–46",
+        "score": 0.7352941176470589,
+        "matches": 25,
+        "consecutive": 7
+      },
+      {
+        "lines": "1–32",
+        "score": 0.7058823529411765,
+        "matches": 24,
+        "consecutive": 7
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.7270",
+    "tablet": "XI",
+    "hunt_overlap": 57,
+    "hunt_score": 0.6182795698924731,
+    "best_position": "lines 13–17",
+    "align_score": 0.75,
+    "sign_matches": 24,
+    "total_signs": 32,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 5 lines of inscription. Neo-Assyrian.",
+    "atf_preview": "1. [(...) DINGIR-MEŠ G]AL-MEŠ šu-ut {d}[a-nim ...]\n2. [(...) DINGIR-MEŠ GA]L-MEŠ šu-ut {d}+[en-lil₂ ...]\n3. [(...) DINGIR-MEŠ GAL-M]EŠ šu-ut {d#}[e₂-a ...]\n4. [...] x al-si-k[u-nu-ši ...]\n5. [...] na-",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "13–17",
+        "score": 0.75,
+        "matches": 24,
+        "consecutive": 5
+      },
+      {
+        "lines": "1–5",
+        "score": 0.6875,
+        "matches": 22,
+        "consecutive": 5
+      },
+      {
+        "lines": "12–16",
+        "score": 0.6875,
+        "matches": 22,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.19276",
+    "tablet": "X",
+    "hunt_overlap": 57,
+    "hunt_score": 0.5404040404040404,
+    "best_position": "lines 32–44",
+    "align_score": 0.6470588235294118,
+    "sign_matches": 22,
+    "total_signs": 34,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Uncertain. Neo-Assyrian.",
+    "atf_preview": "@obverse\n1'. [...] x x [x x]\n2'. [... {d}GIŠ-gi]m₂-maš x [x x]\n3'. [...] TUR ša₂? [x x]\n4'. [...] MAŠ?# U₂# AŠ? [x x]\n$ single ruling\n5'. [...] x x ka-a-ar ina BARA₂# ri-[x x]\n#note: @akk{[...] x x ka",
+    "num_frag_lines": 13,
+    "top_3_positions": [
+      {
+        "lines": "32–44",
+        "score": 0.6470588235294118,
+        "matches": 22,
+        "consecutive": 6
+      },
+      {
+        "lines": "26–38",
+        "score": 0.5882352941176471,
+        "matches": 20,
+        "consecutive": 6
+      },
+      {
+        "lines": "61–73",
+        "score": 0.5882352941176471,
+        "matches": 20,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.98741",
+    "tablet": "X",
+    "hunt_overlap": 50,
+    "hunt_score": 0.5669781931464174,
+    "best_position": "lines 24–34",
+    "align_score": 0.7241379310344828,
+    "sign_matches": 21,
+    "total_signs": 29,
+    "consecutive_lines": 8,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 2 columns of inscription, Neo-Assyrian.",
+    "atf_preview": "@column 1'\n1'. [... i]r/s]a/i]n\n2'. [...] an/ti (u)\n3'. [...] x\n\n@column 2'\n1'. (x) x KAR x [...]\n$ single ruling\n2'. a-na NIN x [...]\n3'. mi-na-a x [...]\n4'. ul iš-x-[...]\n5'. u₃ lum!? x [...]\n6'. an",
+    "num_frag_lines": 11,
+    "top_3_positions": [
+      {
+        "lines": "24–34",
+        "score": 0.7241379310344828,
+        "matches": 21,
+        "consecutive": 8
+      },
+      {
+        "lines": "31–41",
+        "score": 0.5517241379310345,
+        "matches": 16,
+        "consecutive": 8
+      },
+      {
+        "lines": "12–22",
+        "score": 0.5172413793103449,
+        "matches": 15,
+        "consecutive": 8
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.20817",
+    "tablet": "VII",
+    "hunt_overlap": 46,
+    "hunt_score": 0.5522875816993464,
+    "best_position": "lines 1–32",
+    "align_score": 0.8333333333333334,
+    "sign_matches": 20,
+    "total_signs": 24,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Marked, 82-3-23. Late Babylonian. Akkadian love poetry.",
+    "atf_preview": "@column 1'\n1'. [...] x\n\n@column 2'\n1'. i-na ki-ri-im x [...]\n2'. i-mu-ra-an-ni [...]\n3'. iš-ši-qa-an-ni-m[a ...]\n4'. i-na lib₃-bi-š[u? ...]\n5'. [...] x e-te-[...]\n6'. [...] x a x [...]",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "1–32",
+        "score": 0.8333333333333334,
+        "matches": 20,
+        "consecutive": 6
+      },
+      {
+        "lines": "29–35",
+        "score": 0.7916666666666666,
+        "matches": 19,
+        "consecutive": 6
+      },
+      {
+        "lines": "32–38",
+        "score": 0.7916666666666666,
+        "matches": 19,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.15969",
+    "tablet": "XI",
+    "hunt_overlap": 39,
+    "hunt_score": 0.571917808219178,
+    "best_position": "lines 25–33",
+    "align_score": 0.8333333333333334,
+    "sign_matches": 20,
+    "total_signs": 24,
+    "consecutive_lines": 9,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet; prayers or incantations refers to Anu and Ea. 8 lines",
+    "atf_preview": "1'. k[i ...]\n2'. {d}a-n[u? ...]\n3'. AN-e DU₃?#-[uš ...]\n4'. {d}a-nu x x [...]\n5'. ina AN-e x [...]\n6'. {d}e₂-a [...]\n7'. DINGIR-MEŠ GAL-MEŠ# [...]\n8'. MUL BABBAR x (x) [...]\n9'. AN#-e x [...]",
+    "num_frag_lines": 9,
+    "top_3_positions": [
+      {
+        "lines": "25–33",
+        "score": 0.8333333333333334,
+        "matches": 20,
+        "consecutive": 9
+      },
+      {
+        "lines": "1–9",
+        "score": 0.75,
+        "matches": 18,
+        "consecutive": 9
+      },
+      {
+        "lines": "7–15",
+        "score": 0.75,
+        "matches": 18,
+        "consecutive": 9
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.15525",
+    "tablet": "I",
+    "hunt_overlap": 40,
+    "hunt_score": 0.5285171102661597,
+    "best_position": "lines 12–18",
+    "align_score": 0.8636363636363636,
+    "sign_matches": 19,
+    "total_signs": 22,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet; from middle. (?) mythological. 7 + 1 lines of inscrip",
+    "atf_preview": "@reverse\n@column 1'\n1'. {d}x [...]\n2'. i-na-an?#-x x [...]\n3'. it-ta-na-ba-l[u? ...]\n4'. a-na e-ti-iq x [...]\n5'. al-ka e#-ti-x [...]\n6'. x x x x [...]\n@column 2'\n1'. [... {kur}AN.ŠAR₂]{ki}",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "12–18",
+        "score": 0.8636363636363636,
+        "matches": 19,
+        "consecutive": 5
+      },
+      {
+        "lines": "15–21",
+        "score": 0.8636363636363636,
+        "matches": 19,
+        "consecutive": 5
+      },
+      {
+        "lines": "1–7",
+        "score": 0.8181818181818182,
+        "matches": 18,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "Sm.2094",
+    "tablet": "XI",
+    "hunt_overlap": 46,
+    "hunt_score": 0.6421052631578947,
+    "best_position": "lines 6–13",
+    "align_score": 0.9,
+    "sign_matches": 18,
+    "total_signs": 20,
+    "consecutive_lines": 7,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay cylinder, 7 lines of inscription, Neo-Assyrian. Fragment out ",
+    "atf_preview": "1'. [...] x [...]\n2'. [...] x a [x (x)]\n3'. [...] a-na ka-ša₂-[di]\n4'. [...] ši bi? x x x\n5'. [...] x an x x nu\n6'. [...] ka-ra-ši\n7'. [...] ger-ri-ia\n8'. [... u]m-man-šu₂",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "6–13",
+        "score": 0.9,
+        "matches": 18,
+        "consecutive": 7
+      },
+      {
+        "lines": "24–31",
+        "score": 0.9,
+        "matches": 18,
+        "consecutive": 7
+      },
+      {
+        "lines": "3–10",
+        "score": 0.85,
+        "matches": 17,
+        "consecutive": 7
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.40035",
+    "tablet": "VII",
+    "hunt_overlap": 45,
+    "hunt_score": 0.504424778761062,
+    "best_position": "lines 47–51",
+    "align_score": 0.9473684210526315,
+    "sign_matches": 18,
+    "total_signs": 19,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Incantation.",
+    "atf_preview": "1'. [...] x l[a? ...]\n$ single ruling\n2'. [... ip]-tal-la-hu E₂# x [...]\n$ single ruling\n3'. [... š]a₂? DINGIR-MEŠ GAL-M[EŠ ...]\n$ single ruling\n4'. [... niš AN-e lu-u₂ ta-mu?-u? niš K]I-ti₃ lu-u₂ ta-",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "47–51",
+        "score": 0.9473684210526315,
+        "matches": 18,
+        "consecutive": 4
+      },
+      {
+        "lines": "31–35",
+        "score": 0.8421052631578947,
+        "matches": 16,
+        "consecutive": 4
+      },
+      {
+        "lines": "32–36",
+        "score": 0.8421052631578947,
+        "matches": 16,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.21117",
+    "tablet": "XI",
+    "hunt_overlap": 40,
+    "hunt_score": 0.5903614457831325,
+    "best_position": "lines 5–9",
+    "align_score": 0.9,
+    "sign_matches": 18,
+    "total_signs": 20,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Literary? Neo-Assyrian.",
+    "atf_preview": "1'. [...] x-u₂ i#-[...]\n2'. [...] x u₂-še-ri-ba x [...]\n3'. [... p]a-a-šu i-p[u-šam-ma ...]\n4'. [... ul?] i?#-di a-[na-ku? ...]\n5'. [...] x [...]",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "5–9",
+        "score": 0.9,
+        "matches": 18,
+        "consecutive": 4
+      },
+      {
+        "lines": "11–15",
+        "score": 0.9,
+        "matches": 18,
+        "consecutive": 4
+      },
+      {
+        "lines": "13–17",
+        "score": 0.9,
+        "matches": 18,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "1891,0509.54",
+    "tablet": "XI",
+    "hunt_overlap": 45,
+    "hunt_score": 0.6556776556776557,
+    "best_position": "lines 12–19",
+    "align_score": 0.8095238095238095,
+    "sign_matches": 17,
+    "total_signs": 21,
+    "consecutive_lines": 8,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 6 lines of inscription, Neo-Assyrian. Fragment of the",
+    "atf_preview": "1'. [...] x a# a#/za# ne?# x\n2'. [... an]a UGU-hi\n$ single ruling ?\n3'. [...] ina UGU-šu₂\n4'. [...] it-ti-šu₂\n5'. [...] {d}er₃?-ra?#\n6'. [...] a# x i# x\n7'. [...]-ku# [x (x)]\n8'. [...] pa# [x (x)]",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "12–19",
+        "score": 0.8095238095238095,
+        "matches": 17,
+        "consecutive": 8
+      },
+      {
+        "lines": "43–50",
+        "score": 0.7619047619047619,
+        "matches": 16,
+        "consecutive": 8
+      },
+      {
+        "lines": "2–9",
+        "score": 0.6666666666666666,
+        "matches": 14,
+        "consecutive": 8
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.13011",
+    "tablet": "XI",
+    "hunt_overlap": 33,
+    "hunt_score": 0.5194805194805194,
+    "best_position": "lines 10–16",
+    "align_score": 0.8947368421052632,
+    "sign_matches": 17,
+    "total_signs": 19,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 6 lines of inscription. Neo-Assyrian.",
+    "atf_preview": "1'. at-ta x [...]\n2'. tal-lik ma-a x [...]\n3'. ma-a ina re-eš x [...]\n4'. ($___$) ana DINGIR x [...]\n$ single ruling\n5'. {m}EN-BA-ša₂ [...]\n6'. an-n[i/i[r x ...]\n7'. x [...]",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "10–16",
+        "score": 0.8947368421052632,
+        "matches": 17,
+        "consecutive": 6
+      },
+      {
+        "lines": "11–17",
+        "score": 0.8421052631578947,
+        "matches": 16,
+        "consecutive": 6
+      },
+      {
+        "lines": "3–9",
+        "score": 0.7894736842105263,
+        "matches": 15,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.19851",
+    "tablet": "X",
+    "hunt_overlap": 30,
+    "hunt_score": 0.5692307692307692,
+    "best_position": "lines 13–18",
+    "align_score": 0.7083333333333334,
+    "sign_matches": 17,
+    "total_signs": 24,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Bilingual Eršaḫunga, Maul p. 181-182*. Neo-Assyrian.",
+    "atf_preview": "1'. ($___$) [...] x ad-du?# x x x\n2'. %es [...-g]u₁₀-ur₂ a-na-am₃ <( ... )>\n3'. ($___$) [...] x-ri-in-ni-ia\n4'. %es [...] x-na-gu₁₀-ur₂ a-na-am₃ <( ... )>\n5'. ($___$) [...] x ana-ku\n6'. %es [...]-gu₁₀",
+    "num_frag_lines": 6,
+    "top_3_positions": [
+      {
+        "lines": "13–18",
+        "score": 0.7083333333333334,
+        "matches": 17,
+        "consecutive": 6
+      },
+      {
+        "lines": "32–37",
+        "score": 0.6666666666666666,
+        "matches": 16,
+        "consecutive": 6
+      },
+      {
+        "lines": "33–38",
+        "score": 0.625,
+        "matches": 15,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.39107",
+    "tablet": "XI",
+    "hunt_overlap": 28,
+    "hunt_score": 0.5123152709359606,
+    "best_position": "lines 10–19",
+    "align_score": 0.6538461538461539,
+    "sign_matches": 17,
+    "total_signs": 26,
+    "consecutive_lines": 7,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Bilingual incantation.",
+    "atf_preview": "1'. [...] x [...]\n$ single ruling\n2'. [...] [...]\n$ single ruling\n3'. [...] du# ag₂?#/ad#/ṣi#-an-n[a? ...]\n4'. [...] x {d}+en-lil₂ [...]\n5'. [... {d}b]e-let-DINGIR-ME[Š ...]\n6'. [... {d}b]e-let-DINGIR",
+    "num_frag_lines": 10,
+    "top_3_positions": [
+      {
+        "lines": "10–19",
+        "score": 0.6538461538461539,
+        "matches": 17,
+        "consecutive": 7
+      },
+      {
+        "lines": "8–17",
+        "score": 0.6153846153846154,
+        "matches": 16,
+        "consecutive": 7
+      },
+      {
+        "lines": "59–68",
+        "score": 0.5769230769230769,
+        "matches": 15,
+        "consecutive": 7
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.15976",
+    "tablet": "XI",
+    "hunt_overlap": 41,
+    "hunt_score": 0.5907335907335908,
+    "best_position": "lines 5–13",
+    "align_score": 0.8421052631578947,
+    "sign_matches": 16,
+    "total_signs": 19,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet; prayers or incantations. 6 lines of inscription, Neo-",
+    "atf_preview": "1'. [...] x [...]\n2'. [... k]u? x [...]\n3'. [... DING]IR-MEŠ kur x [...]\n4'. [...] x EŠ.BAR {d}i₂-gi₃-[gi₃ ...]\n5'. [... a?-gu]r₂?-ri šu-pu-šu₂-ma [...]\n6'. [...] x x a na [...]\n7'. [...] x na x [...]",
+    "num_frag_lines": 9,
+    "top_3_positions": [
+      {
+        "lines": "5–13",
+        "score": 0.8421052631578947,
+        "matches": 16,
+        "consecutive": 6
+      },
+      {
+        "lines": "4–12",
+        "score": 0.7894736842105263,
+        "matches": 15,
+        "consecutive": 6
+      },
+      {
+        "lines": "18–26",
+        "score": 0.7894736842105263,
+        "matches": 15,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "SU-1951.18.A",
+    "tablet": "XI",
+    "hunt_overlap": 39,
+    "hunt_score": 0.58203125,
+    "best_position": "lines 2–11",
+    "align_score": 0.8421052631578947,
+    "sign_matches": 16,
+    "total_signs": 19,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "",
+    "atf_preview": "@obverse?\n1'. [...-b]i-šu₂\n2'. [...]-lu\n3'. [...]-lu?#\n4'. [...] x\n5'. [...] x\n\n@reverse?\n1'. [...] ar?#-x [(x)]\n2'. [...] e-li#-ti\n3'. [...] u₂-še-bi-lu-ka\n4'. [...] x il#-li#-ka-na-ši\n// (Nergal and",
+    "num_frag_lines": 10,
+    "top_3_positions": [
+      {
+        "lines": "2–11",
+        "score": 0.8421052631578947,
+        "matches": 16,
+        "consecutive": 4
+      },
+      {
+        "lines": "9–18",
+        "score": 0.7894736842105263,
+        "matches": 15,
+        "consecutive": 4
+      },
+      {
+        "lines": "10–19",
+        "score": 0.7368421052631579,
+        "matches": 14,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "Rm.411",
+    "tablet": "XI",
+    "hunt_overlap": 37,
+    "hunt_score": 0.5288888888888889,
+    "best_position": "lines 7–21",
+    "align_score": 0.7619047619047619,
+    "sign_matches": 16,
+    "total_signs": 21,
+    "consecutive_lines": 7,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 11 lines of inscription, Neo-Assyrian. Portion out of",
+    "atf_preview": "1'. [...] x x [...]\n2'. [...] x [...]\n3'. [...] x [...]\n4'. [... n]u? x x [...]\n5'. [...] x ša₂ hu?# x [...]\n6'. [... p]a? x [...]\n7'. [...] x mi[r? ...]\n8'. [...] x ina# sag? [...]\n9'. [...] ša₂ x tu",
+    "num_frag_lines": 15,
+    "top_3_positions": [
+      {
+        "lines": "7–21",
+        "score": 0.7619047619047619,
+        "matches": 16,
+        "consecutive": 7
+      },
+      {
+        "lines": "9–23",
+        "score": 0.7619047619047619,
+        "matches": 16,
+        "consecutive": 7
+      },
+      {
+        "lines": "6–20",
+        "score": 0.7142857142857143,
+        "matches": 15,
+        "consecutive": 7
+      }
+    ]
+  },
+  {
+    "fragment_id": "1883,0118.740",
+    "tablet": "XI",
+    "hunt_overlap": 32,
+    "hunt_score": 0.5862068965517241,
+    "best_position": "lines 11–16",
+    "align_score": 0.8888888888888888,
+    "sign_matches": 16,
+    "total_signs": 18,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 5 lines of inscription, Neo-Assyrian. Fragment out of",
+    "atf_preview": "1'. [...] x [...]\n2'. [...]-bu-u₂?# [...]\n3'. [...] x is? ana {d}a-nu [...]\n4'. [...] x ana {d}en-[lil₂ ...]\n5'. [...] x ana {d}nan[na ...]\n6'. [...] {d#}e₂-[a ...]",
+    "num_frag_lines": 6,
+    "top_3_positions": [
+      {
+        "lines": "11–16",
+        "score": 0.8888888888888888,
+        "matches": 16,
+        "consecutive": 5
+      },
+      {
+        "lines": "13–18",
+        "score": 0.8888888888888888,
+        "matches": 16,
+        "consecutive": 5
+      },
+      {
+        "lines": "12–17",
+        "score": 0.8333333333333334,
+        "matches": 15,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.15993",
+    "tablet": "XI",
+    "hunt_overlap": 41,
+    "hunt_score": 0.574468085106383,
+    "best_position": "lines 6–13",
+    "align_score": 0.6818181818181818,
+    "sign_matches": 15,
+    "total_signs": 22,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet; in sections. religious. 5 lines of inscription, Neo-A",
+    "atf_preview": "1'. [...] x & x x [x x]\n2'. [...] x & {d}a-[num]\n3'. [...] x & {d}+en-l[il₂]\n4'. [...] x & {d}e₂-[a]\n5'. [... n]um? & KU₃.SIG₁₇ {d}+en-[lil₂]\n6'. [...] a?# & AN.NA {d}b[e-let-DINGIR-MEŠ]\n$ single ruli",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "6–13",
+        "score": 0.6818181818181818,
+        "matches": 15,
+        "consecutive": 6
+      },
+      {
+        "lines": "3–10",
+        "score": 0.5454545454545454,
+        "matches": 12,
+        "consecutive": 6
+      },
+      {
+        "lines": "38–45",
+        "score": 0.5454545454545454,
+        "matches": 12,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.20178",
+    "tablet": "I",
+    "hunt_overlap": 36,
+    "hunt_score": 0.5324074074074074,
+    "best_position": "lines 17–24",
+    "align_score": 0.75,
+    "sign_matches": 15,
+    "total_signs": 20,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Hymn or Neo-Assyrian royal inscription.",
+    "atf_preview": "1'. [...] x x x x [...]\n2'. [...]-ga-li šu x [...]\n3'. [... n]ap-har ṣal-mat SA[G.DU ...]\n4'. [...] x u hur-sa-a-ni [...]\n5'. [... p]a-rak-ku x [...]\n6'. [...] x ri šu₂ x [...]\n7'. [...] x a x [...]\n8",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "17–24",
+        "score": 0.75,
+        "matches": 15,
+        "consecutive": 6
+      },
+      {
+        "lines": "1–8",
+        "score": 0.7,
+        "matches": 14,
+        "consecutive": 6
+      },
+      {
+        "lines": "14–21",
+        "score": 0.7,
+        "matches": 14,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.6489",
+    "tablet": "I",
+    "hunt_overlap": 42,
+    "hunt_score": 0.5083612040133779,
+    "best_position": "lines 2–10",
+    "align_score": 0.6086956521739131,
+    "sign_matches": 14,
+    "total_signs": 23,
+    "consecutive_lines": 7,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 8 lines of inscription. Neo-Assyrian.",
+    "atf_preview": "1'. [...] x mul?# [...]\n2'. [...] x ab#/nab#/ad#/mul# x [...]\n3'. [... k]i?-ma te-x [...]\n4'. [...] x U₄!.30.KAM@v x [...]\n5'. [...] x-a a?# igi?# šu-u[t?-...]\n6'. [...] ša# x LUGAL UŠ₂#/NU# [...]\n7'.",
+    "num_frag_lines": 9,
+    "top_3_positions": [
+      {
+        "lines": "2–10",
+        "score": 0.6086956521739131,
+        "matches": 14,
+        "consecutive": 7
+      },
+      {
+        "lines": "12–20",
+        "score": 0.6086956521739131,
+        "matches": 14,
+        "consecutive": 7
+      },
+      {
+        "lines": "24–32",
+        "score": 0.6086956521739131,
+        "matches": 14,
+        "consecutive": 7
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.7025",
+    "tablet": "VI",
+    "hunt_overlap": 36,
+    "hunt_score": 0.5616438356164384,
+    "best_position": "lines 27–36",
+    "align_score": 0.7777777777777778,
+    "sign_matches": 14,
+    "total_signs": 18,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 5 + 3 lines of inscription. Neo-Assyrian.",
+    "atf_preview": "@obverse\n1'. [...] x [x]\n2'. [...] x-u₂-ti\n$ single ruling\n3'. [...]-ba-ʾ\n4'. [...] x-ku ina lib₃-bi\n5'. [...] x-uh-ma\n6'. [...] x-ti-ia\n$ single ruling\n\n@reverse\n1'. [...] x\n$ single ruling\n2'. [...]",
+    "num_frag_lines": 10,
+    "top_3_positions": [
+      {
+        "lines": "27–36",
+        "score": 0.7777777777777778,
+        "matches": 14,
+        "consecutive": 5
+      },
+      {
+        "lines": "16–25",
+        "score": 0.6666666666666666,
+        "matches": 12,
+        "consecutive": 5
+      },
+      {
+        "lines": "101–110",
+        "score": 0.4444444444444444,
+        "matches": 8,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.18028",
+    "tablet": "XI",
+    "hunt_overlap": 34,
+    "hunt_score": 0.6666666666666666,
+    "best_position": "lines 3–10",
+    "align_score": 0.875,
+    "sign_matches": 14,
+    "total_signs": 16,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Uncertain. Neo-Assyrian.",
+    "atf_preview": "1'. [...] x x [...]\n$ single ruling\n2'. [...] u₂-šat-lim [...]\n$ single ruling\n3'. [...] ul i-par-ra-x [...]\n$ single ruling\n4'. [...] ka-la x [...]\n$ single ruling\n5'. [...] man e x [...]\n$ single ru",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "3–10",
+        "score": 0.875,
+        "matches": 14,
+        "consecutive": 6
+      },
+      {
+        "lines": "24–31",
+        "score": 0.875,
+        "matches": 14,
+        "consecutive": 6
+      },
+      {
+        "lines": "2–9",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.16348",
+    "tablet": "I",
+    "hunt_overlap": 34,
+    "hunt_score": 0.50390625,
+    "best_position": "lines 16–20",
+    "align_score": 0.875,
+    "sign_matches": 14,
+    "total_signs": 16,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet; top right corner. prayer or incantation refers to Anu",
+    "atf_preview": "1. [... AN]-e!?# {d}a-nim\n#note: cf. catchline in K.16677\n2. [...] ba-la₂-ṭi\n3. [...] šul-mu\n4. [... ši-m]i qa-ba-a-a#\n5. [...] x-di-n[i!?]",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "16–20",
+        "score": 0.875,
+        "matches": 14,
+        "consecutive": 5
+      },
+      {
+        "lines": "1–5",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 5
+      },
+      {
+        "lines": "10–14",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.18674",
+    "tablet": "VII",
+    "hunt_overlap": 30,
+    "hunt_score": 0.5891891891891892,
+    "best_position": "lines 28–34",
+    "align_score": 1.0,
+    "sign_matches": 14,
+    "total_signs": 14,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Love lyrics? Neo-Assyrian.",
+    "atf_preview": "@obverse\n1'. x [...]\n2'. am-me-[ni ...]\n3'. a-šap-pa-x [...]\n4'. u₂-šap-qad x [...]\n$ double ruling\n$ end of obverse\n\n@reverse\n1. a-na [...]\n2. ana-ku [...]\n3. x [...]",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "28–34",
+        "score": 1.0,
+        "matches": 14,
+        "consecutive": 5
+      },
+      {
+        "lines": "27–33",
+        "score": 0.9285714285714286,
+        "matches": 13,
+        "consecutive": 5
+      },
+      {
+        "lines": "39–45",
+        "score": 0.7857142857142857,
+        "matches": 11,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.16114",
+    "tablet": "I",
+    "hunt_overlap": 28,
+    "hunt_score": 0.5443037974683544,
+    "best_position": "lines 1–16",
+    "align_score": 0.9333333333333333,
+    "sign_matches": 14,
+    "total_signs": 15,
+    "consecutive_lines": 8,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet; letter. 8 lines of inscription, Late Babylonian.",
+    "atf_preview": "@obverse\n1. [...]-x\n2. [... x]-u₂#\n3. [... x]-e#\n4. [... x-M]EŠ-ia\n5. [... x]-x-ma\n6. [... x]-x-ma\n7. [...] x-pa-ni\n8. [...]-ni-ih-hi\n9. [...]-su-ma\n$ end of side\n@edge\n1. [...] x\n2. [...] x\n@reverse\n",
+    "num_frag_lines": 16,
+    "top_3_positions": [
+      {
+        "lines": "1–16",
+        "score": 0.9333333333333333,
+        "matches": 14,
+        "consecutive": 8
+      },
+      {
+        "lines": "2–17",
+        "score": 0.8666666666666667,
+        "matches": 13,
+        "consecutive": 8
+      },
+      {
+        "lines": "5–20",
+        "score": 0.8666666666666667,
+        "matches": 13,
+        "consecutive": 8
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.17554",
+    "tablet": "XI",
+    "hunt_overlap": 44,
+    "hunt_score": 0.532319391634981,
+    "best_position": "lines 67–75",
+    "align_score": 0.6190476190476191,
+    "sign_matches": 13,
+    "total_signs": 21,
+    "consecutive_lines": 8,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Omens? Neo-Assyrian.",
+    "atf_preview": "1'. [...] x x\n$ single ruling\n2'. [... me?]-hu?#-u₂?# [x]\n3'. [... a?]-bu-bu [(x)]\n4'. [...] IBILA x\n5'. [...] x KASKAL x\n6'. [...] x-šu₂-nu-ti\n$ single ruling\n7'. [...] PA TUKU-ši\n8'. [... TE]Š₂?-BI ",
+    "num_frag_lines": 10,
+    "top_3_positions": [
+      {
+        "lines": "67–75",
+        "score": 0.6190476190476191,
+        "matches": 13,
+        "consecutive": 8
+      },
+      {
+        "lines": "80–89",
+        "score": 0.42857142857142855,
+        "matches": 9,
+        "consecutive": 6
+      },
+      {
+        "lines": "122–131",
+        "score": 0.38095238095238093,
+        "matches": 8,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.7293",
+    "tablet": "XI",
+    "hunt_overlap": 33,
+    "hunt_score": 0.5531914893617021,
+    "best_position": "lines 41–48",
+    "align_score": 0.8125,
+    "sign_matches": 13,
+    "total_signs": 16,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 6 lines of inscription. Neo-Assyrian.",
+    "atf_preview": "1'. [...] x x [...]\n2'. [...] si b[u? ...]\n3'. [...] {d}UTU nu x [...]\n4'. [...] x da eš x [...]\n5'. [...] u₂# re e [...]\n6'. [...] x ib-qa-a-t[i ...]\n7'. [...] x u₂#-ta-x [...]\n8'. [...] x [...]",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "41–48",
+        "score": 0.8125,
+        "matches": 13,
+        "consecutive": 6
+      },
+      {
+        "lines": "1–8",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 6
+      },
+      {
+        "lines": "3–10",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.19080",
+    "tablet": "XI",
+    "hunt_overlap": 30,
+    "hunt_score": 0.5578947368421052,
+    "best_position": "lines 36–43",
+    "align_score": 0.8125,
+    "sign_matches": 13,
+    "total_signs": 16,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Late Babylonian.",
+    "atf_preview": "1'. [...] x x [...]\n2'. [...] at#-ta [...]\n3'. [...]-gi mi si?# [...]\n4'. [...] x ki e [...]\n5'. [... {d}]iš#-tar-ma [...]\n6'. [...]-u₂ an?# x [...]\n7'. [... {d}]iš-tar x-[...]\n8'. [...]-x [...]",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "36–43",
+        "score": 0.8125,
+        "matches": 13,
+        "consecutive": 6
+      },
+      {
+        "lines": "40–47",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 6
+      },
+      {
+        "lines": "57–64",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.99247",
+    "tablet": "I",
+    "hunt_overlap": 28,
+    "hunt_score": 0.808695652173913,
+    "best_position": "lines 5–13",
+    "align_score": 1.0,
+    "sign_matches": 13,
+    "total_signs": 13,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Part of a clay tablet, 4 + 6 lines of inscription, Neo-Assyrian. A letter or a c",
+    "atf_preview": "@obverse?\n1'. x [...]\n2'. lu?-u₂ [...]\n3'. x x x [...]\n4'. x x lu? [...]\n5'. x x x [...]\n\n@reverse?\n1. i?-na? x [...]\n2. id hu x x (x) [...]\n3. um-ma x x x [...]\n4. 10 x ri GIŠ S[U? ...]\n5. ...\n6. ...",
+    "num_frag_lines": 9,
+    "top_3_positions": [
+      {
+        "lines": "5–13",
+        "score": 1.0,
+        "matches": 13,
+        "consecutive": 4
+      },
+      {
+        "lines": "7–15",
+        "score": 0.9230769230769231,
+        "matches": 12,
+        "consecutive": 4
+      },
+      {
+        "lines": "11–19",
+        "score": 0.9230769230769231,
+        "matches": 12,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.19580",
+    "tablet": "I",
+    "hunt_overlap": 27,
+    "hunt_score": 0.5097087378640777,
+    "best_position": "lines 2–8",
+    "align_score": 0.9285714285714286,
+    "sign_matches": 13,
+    "total_signs": 14,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Neo-Assyrian royal inscription.",
+    "atf_preview": "1'. [...] x x x\n2'. [...]-ti-ia\n3'. [...]-na pi-i-šu₂?#\n4'. [... aš₂?-k]u?-nu BAD₅.BAD₅-šu₂#\n5'. [...] a-x [x (x)]\n6'. [...] x-na? [x (x)]\n7'. [...] x [...]",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "2–8",
+        "score": 0.9285714285714286,
+        "matches": 13,
+        "consecutive": 5
+      },
+      {
+        "lines": "7–13",
+        "score": 0.9285714285714286,
+        "matches": 13,
+        "consecutive": 5
+      },
+      {
+        "lines": "11–17",
+        "score": 0.9285714285714286,
+        "matches": 13,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.12042",
+    "tablet": "XI",
+    "hunt_overlap": 48,
+    "hunt_score": 0.6794425087108014,
+    "best_position": "lines 1–6",
+    "align_score": 0.5454545454545454,
+    "sign_matches": 12,
+    "total_signs": 22,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 4 lines of inscription. Neo-Assyrian.",
+    "atf_preview": "1'. [...]-MEŠ?# x [(x)] x [...]\n2'. [... in-n]ak-kal UZU-k[a ...]\n$ single ruling\n3'. [... pa]-a#-šu DU₃-ma DUG₄.G[A ...]\n4'. [... ina u₄]-me#-šu-ma x [...]\n5'. [...] x ṭa-a-b[i ...]\n6'. [...] x-u[q .",
+    "num_frag_lines": 6,
+    "top_3_positions": [
+      {
+        "lines": "1–6",
+        "score": 0.5454545454545454,
+        "matches": 12,
+        "consecutive": 6
+      },
+      {
+        "lines": "70–74",
+        "score": 0.5,
+        "matches": 11,
+        "consecutive": 6
+      },
+      {
+        "lines": "73–77",
+        "score": 0.45454545454545453,
+        "matches": 10,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.39059",
+    "tablet": "XI",
+    "hunt_overlap": 32,
+    "hunt_score": 0.5046728971962616,
+    "best_position": "lines 7–11",
+    "align_score": 0.8,
+    "sign_matches": 12,
+    "total_signs": 15,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Unidentified.",
+    "atf_preview": "1'. [...] x-šum#-ma x [...]\n2'. [...] ša₂# ga ša₂ ga a an# iš?# [...]\n3'. [... i?]-na?# šap-li-šu₂ [...]\n4'. [...] x-šu₂ [...]\n5'. [...] u[š ...]\n$ broken",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "7–11",
+        "score": 0.8,
+        "matches": 12,
+        "consecutive": 5
+      },
+      {
+        "lines": "5–9",
+        "score": 0.7333333333333333,
+        "matches": 11,
+        "consecutive": 5
+      },
+      {
+        "lines": "9–13",
+        "score": 0.7333333333333333,
+        "matches": 11,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.18143",
+    "tablet": "XI",
+    "hunt_overlap": 31,
+    "hunt_score": 0.5527638190954773,
+    "best_position": "lines 3–9",
+    "align_score": 0.8571428571428571,
+    "sign_matches": 12,
+    "total_signs": 14,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Literary/religious. Neo-Assyrian.",
+    "atf_preview": "@column 1'\n1'. [...] x x\n2'. [... b]ir-ti#\n3'. [...] e?#-ri-bi\n4'. [...-š]a₂-an-ni-ma\n5'. [...] x-ia\n6'. [...]-MEŠ-ia\n7'. [...] x",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "3–9",
+        "score": 0.8571428571428571,
+        "matches": 12,
+        "consecutive": 5
+      },
+      {
+        "lines": "4–10",
+        "score": 0.8571428571428571,
+        "matches": 12,
+        "consecutive": 5
+      },
+      {
+        "lines": "8–14",
+        "score": 0.8571428571428571,
+        "matches": 12,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "Rm-IV.742",
+    "tablet": "XI",
+    "hunt_overlap": 29,
+    "hunt_score": 0.5555555555555556,
+    "best_position": "lines 5–8",
+    "align_score": 0.8571428571428571,
+    "sign_matches": 12,
+    "total_signs": 14,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "",
+    "atf_preview": "1'. [...] x ana# IGI?# x x [...]\n2'. [... š]a₂? niš {d}a-nim [...]\n3'. [... AN-e] u KI-ti₃ [...]\n4'. [...] x EN₂ [...]",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "5–8",
+        "score": 0.8571428571428571,
+        "matches": 12,
+        "consecutive": 4
+      },
+      {
+        "lines": "6–9",
+        "score": 0.8571428571428571,
+        "matches": 12,
+        "consecutive": 4
+      },
+      {
+        "lines": "16–19",
+        "score": 0.8571428571428571,
+        "matches": 12,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.39523",
+    "tablet": "XI",
+    "hunt_overlap": 29,
+    "hunt_score": 0.5028248587570622,
+    "best_position": "lines 53–60",
+    "align_score": 0.8,
+    "sign_matches": 12,
+    "total_signs": 15,
+    "consecutive_lines": 7,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Bilingual incantation.",
+    "atf_preview": "@column 1\n1'. [...] x x [...]\n2'. [...] x x lu m[u ...]\n3'. [...] KI.SIKIL x [...]\n4'. [...] ṭuh-ha-a-tu₂ x [...]\n5'. [...] UN-MEŠ x [...]\n6'. [...] x ma-am-ma [...]\n7'. [...]-e [...]\n8'. [...] x-ma-a",
+    "num_frag_lines": 8,
+    "top_3_positions": [
+      {
+        "lines": "53–60",
+        "score": 0.8,
+        "matches": 12,
+        "consecutive": 7
+      },
+      {
+        "lines": "2–9",
+        "score": 0.7333333333333333,
+        "matches": 11,
+        "consecutive": 7
+      },
+      {
+        "lines": "5–12",
+        "score": 0.7333333333333333,
+        "matches": 11,
+        "consecutive": 7
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.121124",
+    "tablet": "XI",
+    "hunt_overlap": 30,
+    "hunt_score": 0.5384615384615384,
+    "best_position": "lines 7–11",
+    "align_score": 0.8461538461538461,
+    "sign_matches": 11,
+    "total_signs": 13,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, religious or literary, 5 lines of inscription, Neo-As",
+    "atf_preview": "1'. [...] tar ri# [...]\n2'. [...] x ki [...]\n3'. [...-r]u-uš-šu₂ i-r[a-...]\n4'. [... DING]IR?-MEŠ GAL-MEŠ# [...]\n5'. [...] x ana šu?# [...]",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "7–11",
+        "score": 0.8461538461538461,
+        "matches": 11,
+        "consecutive": 5
+      },
+      {
+        "lines": "61–65",
+        "score": 0.8461538461538461,
+        "matches": 11,
+        "consecutive": 5
+      },
+      {
+        "lines": "30–34",
+        "score": 0.6923076923076923,
+        "matches": 9,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.18518",
+    "tablet": "XI",
+    "hunt_overlap": 29,
+    "hunt_score": 0.6506024096385542,
+    "best_position": "lines 6–17",
+    "align_score": 1.0,
+    "sign_matches": 11,
+    "total_signs": 11,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Uncertain. Neo-Assyrian.",
+    "atf_preview": "@column 1\n1'. [...] x\n2'. [...] x\n3'. [...] x\n4'. [...] x IGI-šu₂\n5'. [...] lu\n6'. [...] x\n\n@column 2\n1'. ni [...]\n2'. nu x [...]\n3'. ina I₃.[GIŠ? ...]\n#note: Or @i{niṭil īnīšu}?\n4'. ša₂ x [...]\n5'. {",
+    "num_frag_lines": 12,
+    "top_3_positions": [
+      {
+        "lines": "6–17",
+        "score": 1.0,
+        "matches": 11,
+        "consecutive": 5
+      },
+      {
+        "lines": "5–16",
+        "score": 0.9090909090909091,
+        "matches": 10,
+        "consecutive": 5
+      },
+      {
+        "lines": "8–19",
+        "score": 0.9090909090909091,
+        "matches": 10,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "Rm.384",
+    "tablet": "VII",
+    "hunt_overlap": 26,
+    "hunt_score": 0.5923076923076923,
+    "best_position": "lines 32–38",
+    "align_score": 0.8461538461538461,
+    "sign_matches": 11,
+    "total_signs": 13,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, 5 lines of inscription, Neo-Assyrian. Fragment out of",
+    "atf_preview": "1'. [...] x [...]\n$ single ruling\n2'. [...] x bal x [...]\n3'. [...] x x pa? x [...]\n$ single ruling\n4'. [...]-a#-ti-ša₂ x [...]\n5'. [...] x-[M]EŠ u₃ lu x [...]\n$ single ruling\n6'. [... i]-na ul-ṣ[i ..",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "32–38",
+        "score": 0.8461538461538461,
+        "matches": 11,
+        "consecutive": 5
+      },
+      {
+        "lines": "29–35",
+        "score": 0.7692307692307693,
+        "matches": 10,
+        "consecutive": 5
+      },
+      {
+        "lines": "35–41",
+        "score": 0.7692307692307693,
+        "matches": 10,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.53417",
+    "tablet": "XI",
+    "hunt_overlap": 32,
+    "hunt_score": 0.7073170731707317,
+    "best_position": "lines 15–23",
+    "align_score": 0.7142857142857143,
+    "sign_matches": 10,
+    "total_signs": 14,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Clay tablet; fragment; bilingual; Late Babylonian.",
+    "atf_preview": "@column 1\n1'. [... i]t-ti-ia\n2'. [...] x UG₃-MEŠ\n3'. [...] KU₃.BABBAR\n4'. [...] x UG₃\n5'. [...] x NIG₂.NAM.MA\n6'. [...] ...\n\n@column 2\n1'. DIŠ x [...]\n2'. E₂ x [...]\n3'. x [...]\n4'. x [...]",
+    "num_frag_lines": 9,
+    "top_3_positions": [
+      {
+        "lines": "15–23",
+        "score": 0.7142857142857143,
+        "matches": 10,
+        "consecutive": 6
+      },
+      {
+        "lines": "54–62",
+        "score": 0.5714285714285714,
+        "matches": 8,
+        "consecutive": 6
+      },
+      {
+        "lines": "67–74",
+        "score": 0.6428571428571429,
+        "matches": 9,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.21645",
+    "tablet": "VIII",
+    "hunt_overlap": 30,
+    "hunt_score": 0.5842105263157895,
+    "best_position": "lines 5–8",
+    "align_score": 0.8333333333333334,
+    "sign_matches": 10,
+    "total_signs": 12,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Late Babylonian. Literary/religious?",
+    "atf_preview": "1'. [...] a?#-kar-ra-b[u ...]\n2'. [...] u₂-še-lu-u₂# [...]\n3'. [...] NIBRU{ki} [...]\n4'. [...] x nu? tu? [...]",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "5–8",
+        "score": 0.8333333333333334,
+        "matches": 10,
+        "consecutive": 4
+      },
+      {
+        "lines": "7–10",
+        "score": 0.6666666666666666,
+        "matches": 8,
+        "consecutive": 4
+      },
+      {
+        "lines": "9–12",
+        "score": 0.6666666666666666,
+        "matches": 8,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "Sm.1184",
+    "tablet": "I",
+    "hunt_overlap": 28,
+    "hunt_score": 0.5636363636363636,
+    "best_position": "lines 1–7",
+    "align_score": 0.7692307692307693,
+    "sign_matches": 10,
+    "total_signs": 13,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "Fragment of a clay tablet, few characters of 7 lines of inscription, Neo-Assyria",
+    "atf_preview": "1'. [...] SU₃ x [...]\n2'. [...] x KIMIN [...]\n3'. [...-k]a? šu-a-tu₄ [...]\n4'. [...] i-[...]\n5'. [...] x BAD x [...]\n6'. [...] ana E₂ NA [...]\n7'. [...] x DINGIR [...]",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "1–7",
+        "score": 0.7692307692307693,
+        "matches": 10,
+        "consecutive": 6
+      },
+      {
+        "lines": "9–15",
+        "score": 0.7692307692307693,
+        "matches": 10,
+        "consecutive": 6
+      },
+      {
+        "lines": "6–12",
+        "score": 0.6923076923076923,
+        "matches": 9,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "2024,6004.105",
+    "tablet": "X",
+    "hunt_overlap": 28,
+    "hunt_score": 0.507537688442211,
+    "best_position": "lines 35–41",
+    "align_score": 0.7142857142857143,
+    "sign_matches": 10,
+    "total_signs": 14,
+    "consecutive_lines": 6,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.95,
+    "description": "",
+    "atf_preview": "1'. %sux x an-x [...]\n2'. ($___$) a-na x [...]\n3'. %sux lu₂-u₁₈-l[u ...]\n4'. ($___$) ana a-me-l[u ...]\n5'. %sux {ĝeš}n[a₂ ...]\n6'. ($___$) e[r-šu₂ ...]\n7'. x [...]",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "35–41",
+        "score": 0.7142857142857143,
+        "matches": 10,
+        "consecutive": 6
+      },
+      {
+        "lines": "34–40",
+        "score": 0.6428571428571429,
+        "matches": 9,
+        "consecutive": 6
+      },
+      {
+        "lines": "23–29",
+        "score": 0.5714285714285714,
+        "matches": 8,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.14756",
+    "tablet": "III",
+    "hunt_overlap": 27,
+    "hunt_score": 0.5267857142857143,
+    "best_position": "lines 7–11",
+    "align_score": 0.8125,
+    "sign_matches": 13,
+    "total_signs": 16,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9437500000000001,
+    "description": "Fragment of a clay tablet; from upper edge. list of gods, 4 lines of inscription",
+    "atf_preview": "1'. [{d}n]in-an-x [...]\n2'. {d}nin-giš-z[i-da ...]\n3'. {d}dumu-z[i ...]\n4'. {d#}30# ši# man/kur!? [...]\n5'. [...] x [...]",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "7–11",
+        "score": 0.8125,
+        "matches": 13,
+        "consecutive": 4
+      },
+      {
+        "lines": "8–12",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 4
+      },
+      {
+        "lines": "41–45",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.44306",
+    "tablet": "X",
+    "hunt_overlap": 46,
+    "hunt_score": 0.5159235668789809,
+    "best_position": "lines 13–22",
+    "align_score": 0.6153846153846154,
+    "sign_matches": 16,
+    "total_signs": 26,
+    "consecutive_lines": 5,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9346153846153846,
+    "description": "Incantation.",
+    "atf_preview": "1'. [...] aš₂#/i?#-šu-u₂\n2'. [...] u₃?# ŠID-ti\n3'. [...] x i-ba-aš₂-šu-u₂\n4'. [...] u₂#-šeb-bi-la\n5'. [...] ul i-bat-x [(x)]\n6'. [...] x x x\n7'. [...]-u₂ mat-x x\n8'. [...] x EN#-ia\n9'. [...] x u₂#\n10'",
+    "num_frag_lines": 10,
+    "top_3_positions": [
+      {
+        "lines": "13–22",
+        "score": 0.6153846153846154,
+        "matches": 16,
+        "consecutive": 5
+      },
+      {
+        "lines": "57–66",
+        "score": 0.5769230769230769,
+        "matches": 15,
+        "consecutive": 5
+      },
+      {
+        "lines": "37–46",
+        "score": 0.5384615384615384,
+        "matches": 14,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.6379",
+    "tablet": "VII",
+    "hunt_overlap": 30,
+    "hunt_score": 0.5048543689320388,
+    "best_position": "lines 30–32",
+    "align_score": 0.9333333333333333,
+    "sign_matches": 14,
+    "total_signs": 15,
+    "consecutive_lines": 3,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.93,
+    "description": "Fragment of a clay tablet, 3 lines of inscription. Neo-Assyrian.",
+    "atf_preview": "1. [...] ša₂?# ma-ru-uṣ-ma n[a? ...]\n2. [...] x-ba#-ru-šu₂ a-na ša₂-a-šu₂?# [...]\n3. [...] x-ṣu ša₂ e x x [...]",
+    "num_frag_lines": 3,
+    "top_3_positions": [
+      {
+        "lines": "30–32",
+        "score": 0.9333333333333333,
+        "matches": 14,
+        "consecutive": 3
+      },
+      {
+        "lines": "45–47",
+        "score": 0.9333333333333333,
+        "matches": 14,
+        "consecutive": 3
+      },
+      {
+        "lines": "39–41",
+        "score": 0.8666666666666667,
+        "matches": 13,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "F.213",
+    "tablet": "XI",
+    "hunt_overlap": 33,
+    "hunt_score": 0.6274509803921569,
+    "best_position": "lines 4–10",
+    "align_score": 0.75,
+    "sign_matches": 12,
+    "total_signs": 16,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.925,
+    "description": "",
+    "atf_preview": "1'. [...] x MIN\n2'. [...] x MIN\n$ single ruling\n3'. [...] x\n4'. [...] {d#}a-num\n5'. [...] {d#}a-nun-na-ki\n6'. [...]-ni?#-ma te!-e-ki\n7'. [...] x [(x)]-ru?#",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "4–10",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 4
+      },
+      {
+        "lines": "13–19",
+        "score": 0.75,
+        "matches": 12,
+        "consecutive": 4
+      },
+      {
+        "lines": "3–9",
+        "score": 0.6875,
+        "matches": 11,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "Sm.464",
+    "tablet": "XI",
+    "hunt_overlap": 45,
+    "hunt_score": 0.541095890410959,
+    "best_position": "lines 74–76",
+    "align_score": 0.7391304347826086,
+    "sign_matches": 17,
+    "total_signs": 23,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9217391304347826,
+    "description": "Fragment of a clay tablet, report, 21 + 4 lines of inscription, Late Babylonian.",
+    "atf_preview": "@obverse\n$ (Very damaged surface, beginning with tup-pi)\n@reverse\n1'. x x ša₂# taq-bu-[u₂]\n2'. ti-ba-am-ma a-na [x x]\n3'. al-kam@v-ma mim#-mu-u₂ t[a?-x (x)]\n4'. i#-pu#-uš#-ma ga-mal-[x (x)]",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "74–76",
+        "score": 0.7391304347826086,
+        "matches": 17,
+        "consecutive": 4
+      },
+      {
+        "lines": "2–5",
+        "score": 0.6956521739130435,
+        "matches": 16,
+        "consecutive": 4
+      },
+      {
+        "lines": "17–20",
+        "score": 0.6956521739130435,
+        "matches": 16,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "1881,0727.95",
+    "tablet": "XI",
+    "hunt_overlap": 62,
+    "hunt_score": 0.5119305856832972,
+    "best_position": "lines 6–12",
+    "align_score": 0.7241379310344828,
+    "sign_matches": 21,
+    "total_signs": 29,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9172413793103449,
+    "description": "Fragment of a clay tablet, 7 lines of inscription, Late Babylonian. Right half, ",
+    "atf_preview": "@obverse\n1'. [...] x u₂ LUGAL DINGIR-MEŠ GAL-MEŠ\n$ single ruling\n2'. [...] u₃?# {d}a-nun-na-ki EN KUR.KUR\n$ single ruling\n3'. [...] x x LUGAL mi-gi-ri-šu₂\n$ single ruling\n4'. [... UN.M]EŠ? a-pa-a-ti\n$",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "6–12",
+        "score": 0.7241379310344828,
+        "matches": 21,
+        "consecutive": 4
+      },
+      {
+        "lines": "16–22",
+        "score": 0.6551724137931034,
+        "matches": 19,
+        "consecutive": 4
+      },
+      {
+        "lines": "17–23",
+        "score": 0.6551724137931034,
+        "matches": 19,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.17302",
+    "tablet": "I",
+    "hunt_overlap": 36,
+    "hunt_score": 0.5228215767634855,
+    "best_position": "lines 7–18",
+    "align_score": 0.8888888888888888,
+    "sign_matches": 16,
+    "total_signs": 18,
+    "consecutive_lines": 3,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9166666666666666,
+    "description": "Omens in large, coarse script. Neo-Assyrian.",
+    "atf_preview": "@obverse?\n1'. [...] x x\n2'. [...] x ša₂ 15 kar\n3'. [...] x e₃ a\n4'. [...] x ša₂ lim\n5'. [...] x\n6'. [...] x\n\n@reverse?\n1'. [...] x\n$ (catch line)\n2'. [...] UGU-šu₂\n3'. [... {m}A]N.ŠAR₂-DU₃-A\n4'. [...]",
+    "num_frag_lines": 12,
+    "top_3_positions": [
+      {
+        "lines": "7–18",
+        "score": 0.8888888888888888,
+        "matches": 16,
+        "consecutive": 3
+      },
+      {
+        "lines": "4–15",
+        "score": 0.8333333333333334,
+        "matches": 15,
+        "consecutive": 3
+      },
+      {
+        "lines": "10–21",
+        "score": 0.8333333333333334,
+        "matches": 15,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "HS.721",
+    "tablet": "I",
+    "hunt_overlap": 35,
+    "hunt_score": 0.6321243523316062,
+    "best_position": "lines 16–19",
+    "align_score": 0.8823529411764706,
+    "sign_matches": 15,
+    "total_signs": 17,
+    "consecutive_lines": 3,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9147058823529411,
+    "description": "legal/administrative",
+    "atf_preview": "@obverse\n$ broken\n1'. [...] x# x# x# x# x# [...]\n2'. [...]-pu-šu₂ la it-tan-nu x# [...]\n3'. [...]-x#-ti u a-na {m}{d}+AG-DUMU-x#-[...]\n4'. ($___$) a-na A.MEŠ x# [...]\n@reverse\n$ broken\n$ end of side",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "16–19",
+        "score": 0.8823529411764706,
+        "matches": 15,
+        "consecutive": 3
+      },
+      {
+        "lines": "12–15",
+        "score": 0.8235294117647058,
+        "matches": 14,
+        "consecutive": 3
+      },
+      {
+        "lines": "13–16",
+        "score": 0.8235294117647058,
+        "matches": 14,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.15069",
+    "tablet": "I",
+    "hunt_overlap": 35,
+    "hunt_score": 0.7136363636363636,
+    "best_position": "lines 4–8",
+    "align_score": 0.7142857142857143,
+    "sign_matches": 10,
+    "total_signs": 14,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9142857142857144,
+    "description": "Fragment of a clay tablet; from middle. historical ?, 4 lines of inscription, Ne",
+    "atf_preview": "1'. [...] an ki [...]\n2'. [...] {d#}a-n[um ...]\n3'. [...] {d}+en-lil₂ u {d}[e₂-a ...]\n4'. [...] e-piš tu₄?/GEŠTIN? [...]\n5'. [...] x x x x [...]",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "4–8",
+        "score": 0.7142857142857143,
+        "matches": 10,
+        "consecutive": 4
+      },
+      {
+        "lines": "6–10",
+        "score": 0.7142857142857143,
+        "matches": 10,
+        "consecutive": 4
+      },
+      {
+        "lines": "8–12",
+        "score": 0.7142857142857143,
+        "matches": 10,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "IM.61312",
+    "tablet": "XI",
+    "hunt_overlap": 34,
+    "hunt_score": 0.5103734439834025,
+    "best_position": "lines 8–11",
+    "align_score": 0.6875,
+    "sign_matches": 11,
+    "total_signs": 16,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.90625,
+    "description": "",
+    "atf_preview": "@obverse\n1. %sux {d}nin-urta\n#tr.en.(o 5): [For] Ninurta, the strong heir of Enlil, the [powerful] ruler, ...\n2. %sux i₃#-bi₂-la | kala-ga\n3. %sux {d}en-lil₂\n4. %sux ensi₂ [gal]\n5. %sux [...]",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "8–11",
+        "score": 0.6875,
+        "matches": 11,
+        "consecutive": 4
+      },
+      {
+        "lines": "5–8",
+        "score": 0.625,
+        "matches": 10,
+        "consecutive": 4
+      },
+      {
+        "lines": "14–17",
+        "score": 0.5625,
+        "matches": 9,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "IM.61314",
+    "tablet": "XI",
+    "hunt_overlap": 34,
+    "hunt_score": 0.5103734439834025,
+    "best_position": "lines 8–11",
+    "align_score": 0.6875,
+    "sign_matches": 11,
+    "total_signs": 16,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.90625,
+    "description": "",
+    "atf_preview": "@obverse\n1. %sux {d}nin-urta\n#tr.en: Ninurta,\n2. %sux i₃+bi₂-la | kalag-ga\n#tr.en: strong heir\n3. %sux {d}en-lil₂\n#tr.en: of Enlil,\n4. %sux ensi₂ [gal]\n#tr.en: the mighty ruler\n$ rest of column missin",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "8–11",
+        "score": 0.6875,
+        "matches": 11,
+        "consecutive": 4
+      },
+      {
+        "lines": "5–8",
+        "score": 0.625,
+        "matches": 10,
+        "consecutive": 4
+      },
+      {
+        "lines": "14–17",
+        "score": 0.5625,
+        "matches": 9,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.20095",
+    "tablet": "XI",
+    "hunt_overlap": 28,
+    "hunt_score": 0.6162790697674418,
+    "best_position": "lines 66–69",
+    "align_score": 0.8333333333333334,
+    "sign_matches": 10,
+    "total_signs": 12,
+    "consecutive_lines": 3,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9,
+    "description": "Royal inscription? Neo-Assyrian.",
+    "atf_preview": "1'. [...] x\n$ single ruling\n2'. [... ṣi-i]t lib₃-bi-ia\n$ single ruling\n3'. [... in]a? u₄-me\n$ single ruling\n4'. [...-š]a?-bi-lu!?\n$ 2 lines blank",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "66–69",
+        "score": 0.8333333333333334,
+        "matches": 10,
+        "consecutive": 3
+      },
+      {
+        "lines": "13–16",
+        "score": 0.75,
+        "matches": 9,
+        "consecutive": 3
+      },
+      {
+        "lines": "11–14",
+        "score": 0.6666666666666666,
+        "matches": 8,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "N.6753",
+    "tablet": "XI",
+    "hunt_overlap": 28,
+    "hunt_score": 0.5953757225433526,
+    "best_position": "lines 13–17",
+    "align_score": 0.8333333333333334,
+    "sign_matches": 10,
+    "total_signs": 12,
+    "consecutive_lines": 3,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.9,
+    "description": "5 lines.",
+    "atf_preview": "1'. %sux [...] x x\n2'. %sux [... D]U lu₂ ŠU.DIŠ.[(EŠ)]\n#note: /sahab/\n3'. %sux [...] x dug₄-ga?#\n4'. %sux [... {d}e]n-lil₂-la₂-ta\n5'. %sux [...] x x",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "13–17",
+        "score": 0.8333333333333334,
+        "matches": 10,
+        "consecutive": 3
+      },
+      {
+        "lines": "7–11",
+        "score": 0.75,
+        "matches": 9,
+        "consecutive": 3
+      },
+      {
+        "lines": "4–8",
+        "score": 0.5833333333333334,
+        "matches": 7,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.39112",
+    "tablet": "XI",
+    "hunt_overlap": 36,
+    "hunt_score": 0.5301204819277109,
+    "best_position": "lines 9–27",
+    "align_score": 0.6538461538461539,
+    "sign_matches": 17,
+    "total_signs": 26,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.8961538461538461,
+    "description": "Unidentified.",
+    "atf_preview": "@obverse\n1'. [...] x x [...]\n2'. [...]-e?#-nu# (x) ša₂-niš?# x [...]\n3'. [...] x x-nim x [...]\n4'. [...] x-mu-u₂ x (x)-lu# x [...]\n5'. [...] x x x-lak?# x [...]\n6'. [...] x x tar#-ra#-x [...]\n7'. [...",
+    "num_frag_lines": 19,
+    "top_3_positions": [
+      {
+        "lines": "9–27",
+        "score": 0.6538461538461539,
+        "matches": 17,
+        "consecutive": 4
+      },
+      {
+        "lines": "13–31",
+        "score": 0.5769230769230769,
+        "matches": 15,
+        "consecutive": 4
+      },
+      {
+        "lines": "15–33",
+        "score": 0.5769230769230769,
+        "matches": 15,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.15172",
+    "tablet": "I",
+    "hunt_overlap": 36,
+    "hunt_score": 0.5466666666666666,
+    "best_position": "lines 11–14",
+    "align_score": 0.7894736842105263,
+    "sign_matches": 15,
+    "total_signs": 19,
+    "consecutive_lines": 3,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.8868421052631579,
+    "description": "Fragment of a clay tablet; from lower edge.historical, 2 lines of inscription, N",
+    "atf_preview": "@obverse?\n1'. [...] x GAL a-šam-ša₂-[tu₄ ...]\n$ end of side\n\n@reverse?\n1. [...] x x-ka# a-na e-mu-qi₂-šu₂ it-ta-ki[l ...]\n2. [...] x x UZU-MEŠ it-t[i ...]\n3. [...] x x x x [...]",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "11–14",
+        "score": 0.7894736842105263,
+        "matches": 15,
+        "consecutive": 3
+      },
+      {
+        "lines": "12–15",
+        "score": 0.7894736842105263,
+        "matches": 15,
+        "consecutive": 3
+      },
+      {
+        "lines": "22–25",
+        "score": 0.7894736842105263,
+        "matches": 15,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "1902,0510.32",
+    "tablet": "VI",
+    "hunt_overlap": 62,
+    "hunt_score": 0.5483091787439613,
+    "best_position": "lines 52–57",
+    "align_score": 0.5714285714285714,
+    "sign_matches": 16,
+    "total_signs": 28,
+    "consecutive_lines": 4,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.8714285714285714,
+    "description": "Fragment of a clay tablet, 5 lines of inscription, Neo-Assyrian. Part of a legen",
+    "atf_preview": "1'. [...] x [...]\n$ single ruling\n2'. [GU₄ pa-a-šu DU₃-ma DUG₄.GA iz-za-kar₂ a-na AN]ŠE.KUR.RA n[a-ʾi-id qab-li]\n3'. [...] lu#-u₂ [...]\n4'. [...] ina ša₂ ki-x [...]\n5'. [... u]ṣ-ṣar-ri-[...]\n6'. [...]",
+    "num_frag_lines": 6,
+    "top_3_positions": [
+      {
+        "lines": "52–57",
+        "score": 0.5714285714285714,
+        "matches": 16,
+        "consecutive": 4
+      },
+      {
+        "lines": "21–26",
+        "score": 0.5357142857142857,
+        "matches": 15,
+        "consecutive": 4
+      },
+      {
+        "lines": "60–65",
+        "score": 0.5357142857142857,
+        "matches": 15,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "F.22",
+    "tablet": "II",
+    "hunt_overlap": 40,
+    "hunt_score": 0.6390041493775933,
+    "best_position": "lines 32–43",
+    "align_score": 0.6666666666666666,
+    "sign_matches": 14,
+    "total_signs": 21,
+    "consecutive_lines": 3,
+    "confidence_level": "HIGH",
+    "confidence_pct": 0.85,
+    "description": "",
+    "atf_preview": "@column 1'\n1'. [...] e₂-kur?#\n2'. [...] x-di-iš\n3'. [...] x\n4'. [...] x-ri?#-di-iš#\n5'. [...] x-ad-di\n6'. [...] x [(x)]-lu#\n7'. [...] x x\n\n@reverse\n1'. x [...]\n2'. x [...]\n3'. {(10)} a-na m[i?-i-ni ..",
+    "num_frag_lines": 12,
+    "top_3_positions": [
+      {
+        "lines": "32–43",
+        "score": 0.6666666666666666,
+        "matches": 14,
+        "consecutive": 3
+      },
+      {
+        "lines": "31–42",
+        "score": 0.5714285714285714,
+        "matches": 12,
+        "consecutive": 3
+      },
+      {
+        "lines": "27–38",
+        "score": 0.5238095238095238,
+        "matches": 11,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.19450",
+    "tablet": "V",
+    "hunt_overlap": 41,
+    "hunt_score": 0.5037593984962406,
+    "best_position": "lines 1–6",
+    "align_score": 0.45,
+    "sign_matches": 9,
+    "total_signs": 20,
+    "consecutive_lines": 6,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.7,
+    "description": "Literary/religious. Neo-Assyrian.",
+    "atf_preview": "@obverse?\n1'. [... l]u? x [...]\n2'. [...] u₂ x x [...]\n3'. [...] x me du n[e ...]\n$ end of side\n\n@reverse?\n1. [...] (x) ma? iš-te-ne₂-ʾ#-u₂?# [...]\n2. [... al-ka-k]at₃ DINGIR-MEŠ G[AL-MEŠ? ...]\n3. [..",
+    "num_frag_lines": 6,
+    "top_3_positions": [
+      {
+        "lines": "1–6",
+        "score": 0.45,
+        "matches": 9,
+        "consecutive": 6
+      },
+      {
+        "lines": "3–8",
+        "score": 0.55,
+        "matches": 11,
+        "consecutive": 4
+      },
+      {
+        "lines": "30–35",
+        "score": 0.5,
+        "matches": 10,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.36139",
+    "tablet": "V",
+    "hunt_overlap": 32,
+    "hunt_score": 0.5849056603773585,
+    "best_position": "lines 31–35",
+    "align_score": 0.5294117647058824,
+    "sign_matches": 9,
+    "total_signs": 17,
+    "consecutive_lines": 5,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.7,
+    "description": "Astronomical.",
+    "atf_preview": "1'. [...]-li#-šu₂#-nu# [...]\n2'. [...] x šu?-me-lu [...]\n3'. [...] x {im}SI.S[A₂ ...]\n4'. [... {im}]U₁₈#.LU# [...]\n5'. [...]-šu₂#-nu {im}MAR.T[U ...]",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "31–35",
+        "score": 0.5294117647058824,
+        "matches": 9,
+        "consecutive": 5
+      },
+      {
+        "lines": "6–10",
+        "score": 0.35294117647058826,
+        "matches": 6,
+        "consecutive": 4
+      },
+      {
+        "lines": "57–61",
+        "score": 0.29411764705882354,
+        "matches": 5,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.22162",
+    "tablet": "XI",
+    "hunt_overlap": 29,
+    "hunt_score": 0.5631578947368421,
+    "best_position": "lines 13–16",
+    "align_score": 0.75,
+    "sign_matches": 9,
+    "total_signs": 12,
+    "consecutive_lines": 4,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.7,
+    "description": "Clay tablet with cuneiform inscription; royal inscription of Tiglath-pileser I.",
+    "atf_preview": "1'. [... K]UR.KUR-MEŠ x [...]\n#note: IV 32\n2'. [... t]i qa-ti-i[a ...]\n#note: 33\n3'. [... u]t e₂ {d}ni[n-...]\n#note: 34\n4'. [...] en?# [...]\n#note: 35",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "13–16",
+        "score": 0.75,
+        "matches": 9,
+        "consecutive": 4
+      },
+      {
+        "lines": "17–20",
+        "score": 0.75,
+        "matches": 9,
+        "consecutive": 4
+      },
+      {
+        "lines": "4–7",
+        "score": 0.6666666666666666,
+        "matches": 8,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.15548",
+    "tablet": "III",
+    "hunt_overlap": 29,
+    "hunt_score": 0.5269461077844312,
+    "best_position": "lines 21–32",
+    "align_score": 0.45,
+    "sign_matches": 9,
+    "total_signs": 20,
+    "consecutive_lines": 7,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.7,
+    "description": "Fragment of a clay tablet; omens. 8 + 3 lines of inscription, Neo-Assyrian.",
+    "atf_preview": "@obverse\n1. [...] x URU ZAG x [...]\n2. [...] x 15 ina KUR?# [...]\n3. [...] x EGIR-MEŠ x x x [...]\n4. [...] x x [...]\n\n@reverse\n1'. [...] x [...]\n2'. [... {i]m}U₁₈.LU x [...]\n$ single ruling\n3'. [...] ",
+    "num_frag_lines": 12,
+    "top_3_positions": [
+      {
+        "lines": "21–32",
+        "score": 0.45,
+        "matches": 9,
+        "consecutive": 7
+      },
+      {
+        "lines": "26–37",
+        "score": 0.55,
+        "matches": 11,
+        "consecutive": 6
+      },
+      {
+        "lines": "7–18",
+        "score": 0.4,
+        "matches": 8,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "1884,0211.703",
+    "tablet": "XI",
+    "hunt_overlap": 27,
+    "hunt_score": 0.708029197080292,
+    "best_position": "lines 69–73",
+    "align_score": 0.8181818181818182,
+    "sign_matches": 9,
+    "total_signs": 11,
+    "consecutive_lines": 5,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.7,
+    "description": "",
+    "atf_preview": "1'. [...] za-x [...]\n2'. [...] x-ga-ri# [...]\n3'. [... {d}a]-nun-na-ki [...]\n$ single ruling\n4'. [...] ša₂ uk?#-x [...]\n5'. [...] x-man x [...]",
+    "num_frag_lines": 5,
+    "top_3_positions": [
+      {
+        "lines": "69–73",
+        "score": 0.8181818181818182,
+        "matches": 9,
+        "consecutive": 5
+      },
+      {
+        "lines": "41–45",
+        "score": 0.7272727272727273,
+        "matches": 8,
+        "consecutive": 5
+      },
+      {
+        "lines": "13–17",
+        "score": 0.6363636363636364,
+        "matches": 7,
+        "consecutive": 5
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.17666",
+    "tablet": "X",
+    "hunt_overlap": 26,
+    "hunt_score": 0.5748502994011976,
+    "best_position": "lines 27–30",
+    "align_score": 0.8181818181818182,
+    "sign_matches": 9,
+    "total_signs": 11,
+    "consecutive_lines": 4,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.7,
+    "description": "Literary/religious. Neo-Assyrian.",
+    "atf_preview": "1'. [...]-ka?# [...]\n3'. [...] a-na ri-[...]\n4'. [...] ul i-raš-ši# [...]\n5'. [...] a?#-ni x [...]\n6'. [...]",
+    "num_frag_lines": 4,
+    "top_3_positions": [
+      {
+        "lines": "27–30",
+        "score": 0.8181818181818182,
+        "matches": 9,
+        "consecutive": 4
+      },
+      {
+        "lines": "39–42",
+        "score": 0.8181818181818182,
+        "matches": 9,
+        "consecutive": 4
+      },
+      {
+        "lines": "23–26",
+        "score": 0.7272727272727273,
+        "matches": 8,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.19702",
+    "tablet": "VII",
+    "hunt_overlap": 28,
+    "hunt_score": 0.5721925133689839,
+    "best_position": "lines 1–36",
+    "align_score": 0.8,
+    "sign_matches": 8,
+    "total_signs": 10,
+    "consecutive_lines": 4,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.7,
+    "description": "Ritual or omens? Neo-Assyrian.",
+    "atf_preview": "@obverse?\n1'. [...] x-MEŠ#\n2'. [...] x-di\n$ single ruling\n3'. [...-n]a?\n4'. [...]-eš\n5'. [...] x\n6'. [... G]AR-an\n$ single ruling\n7'. [...] x\n$ single ruling ?\n\n@reverse?\n1'. [...] x-mu? ša₂\n2'. [...]",
+    "num_frag_lines": 11,
+    "top_3_positions": [
+      {
+        "lines": "1–36",
+        "score": 0.8,
+        "matches": 8,
+        "consecutive": 4
+      },
+      {
+        "lines": "39–49",
+        "score": 0.8,
+        "matches": 8,
+        "consecutive": 4
+      },
+      {
+        "lines": "49–59",
+        "score": 0.8,
+        "matches": 8,
+        "consecutive": 4
+      }
+    ]
+  },
+  {
+    "fragment_id": "K.19610",
+    "tablet": "XI",
+    "hunt_overlap": 28,
+    "hunt_score": 0.5909090909090909,
+    "best_position": "lines 2–11",
+    "align_score": 0.6363636363636364,
+    "sign_matches": 7,
+    "total_signs": 11,
+    "consecutive_lines": 7,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.7,
+    "description": "Uncertain. Neo-Assyrian.",
+    "atf_preview": "1'. [...] x [...]\n2'. [...] x x [...]\n3'. [... l]u x [...]\n4'. [...] da x [...]\n5'. [...] e [...]\n6'. [...] ur [...]\n7'. [...] ŠU-MIN x [...]\n8'. [... k]ur su [...]\n9'. [...] {d#}ni[n-...]\n10'. [...] ",
+    "num_frag_lines": 10,
+    "top_3_positions": [
+      {
+        "lines": "2–11",
+        "score": 0.6363636363636364,
+        "matches": 7,
+        "consecutive": 7
+      },
+      {
+        "lines": "4–13",
+        "score": 0.6363636363636364,
+        "matches": 7,
+        "consecutive": 7
+      },
+      {
+        "lines": "5–14",
+        "score": 0.7272727272727273,
+        "matches": 8,
+        "consecutive": 6
+      }
+    ]
+  },
+  {
+    "fragment_id": "Rm-II.489",
+    "tablet": "XI",
+    "hunt_overlap": 28,
+    "hunt_score": 0.5080213903743316,
+    "best_position": "lines 14–15",
+    "align_score": 0.8571428571428571,
+    "sign_matches": 12,
+    "total_signs": 14,
+    "consecutive_lines": 2,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.6571428571428571,
+    "description": "Fragment of a clay tablet, colophon, 2 lines of inscription, Late Babylonian.",
+    "atf_preview": "@reverse\n$ single ruling\n$ 2 lines blank\n1'. [...] x-ti a-na lib₃-bi EŠ₂.GAR₃ [...]\n$ 1 line blank\n2'. [...] GARZA LUGAL be-li₂-i[a ...]\n$ 2 lines blank\n$ end of tablet",
+    "num_frag_lines": 2,
+    "top_3_positions": [
+      {
+        "lines": "14–15",
+        "score": 0.8571428571428571,
+        "matches": 12,
+        "consecutive": 2
+      },
+      {
+        "lines": "5–6",
+        "score": 0.7857142857142857,
+        "matches": 11,
+        "consecutive": 2
+      },
+      {
+        "lines": "10–11",
+        "score": 0.7857142857142857,
+        "matches": 11,
+        "consecutive": 2
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.74169",
+    "tablet": "XI",
+    "hunt_overlap": 28,
+    "hunt_score": 0.5279187817258884,
+    "best_position": "lines 7–9",
+    "align_score": 0.6666666666666666,
+    "sign_matches": 8,
+    "total_signs": 12,
+    "consecutive_lines": 3,
+    "confidence_level": "MEDIUM",
+    "confidence_pct": 0.65,
+    "description": "Clay tablet; fragment; literary; Late Babylonian.",
+    "atf_preview": "1'. %sux [(...) um]-me-a & %akk um-ma?-[a-nu]\n2'. %sux [(...)] lu₂ & %akk a-me-[lu]\n3'. %sux [(...)] lugal & %akk šar#-[ru]",
+    "num_frag_lines": 3,
+    "top_3_positions": [
+      {
+        "lines": "7–9",
+        "score": 0.6666666666666666,
+        "matches": 8,
+        "consecutive": 3
+      },
+      {
+        "lines": "8–10",
+        "score": 0.6666666666666666,
+        "matches": 8,
+        "consecutive": 3
+      },
+      {
+        "lines": "13–15",
+        "score": 0.6666666666666666,
+        "matches": 8,
+        "consecutive": 3
+      }
+    ]
+  },
+  {
+    "fragment_id": "BM.37208",
+    "tablet": "XI",
+    "hunt_overlap": 34,
+    "hunt_score": 0.5229007633587787,
+    "best_position": "lines 3–9",
+    "align_score": 0.6875,
+    "sign_matches": 11,
+    "total_signs": 16,
+    "consecutive_lines": 1,
+    "confidence_level": "LOW",
+    "confidence_pct": 0.30625,
+    "description": "Incantation.",
+    "atf_preview": "@obverse\n1. EN₂ DINGIR-MEŠ GAL-MEŠ šu!?-ut# [{d}a-nim ...]\n2. [x x] x x x [...]\n\n@reverse\n1'. [...] x\n2'. [...] x\n3'. [...]-na ša₂ DINGIR-MEŠ mi-tu₄\n4'. [... a]š?/ga]l?/m]e?\n#note: Or single ruling?\n5",
+    "num_frag_lines": 7,
+    "top_3_positions": [
+      {
+        "lines": "3–9",
+        "score": 0.6875,
+        "matches": 11,
+        "consecutive": 1
+      },
+      {
+        "lines": "13–19",
+        "score": 0.6875,
+        "matches": 11,
+        "consecutive": 1
+      },
+      {
+        "lines": "14–20",
+        "score": 0.6875,
+        "matches": 11,
+        "consecutive": 1
+      }
+    ]
+  }
+]

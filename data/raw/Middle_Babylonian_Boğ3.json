@@ -1,0 +1,3307 @@
+{
+  "id": {
+    "textId": {
+      "genre": "L",
+      "category": 1,
+      "index": 4
+    },
+    "stage": "Middle Babylonian",
+    "name": "Boğ₃"
+  },
+  "textName": "Poem of Gilgameš",
+  "textHasDoi": true,
+  "isSingleStage": false,
+  "title": [
+    {
+      "text": "[…] … […]",
+      "type": "StringPart"
+    }
+  ],
+  "lines": [
+    {
+      "number": {
+        "number": 1,
+        "hasPrime": true,
+        "prefixModifier": null,
+        "suffixModifier": null,
+        "type": "LineNumber"
+      },
+      "oldLineNumbers": [],
+      "isSecondLineOfParallelism": false,
+      "isBeginningOfSection": false,
+      "variants": [
+        {
+          "reconstruction": [
+            {
+              "value": "%n",
+              "cleanValue": "%n",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "language": "AKKADIAN",
+              "normalized": true,
+              "type": "LanguageShift"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            }
+          ],
+          "note": null,
+          "manuscripts": [
+            {
+              "manuscriptId": 1,
+              "labels": [],
+              "line": {
+                "prefix": "1'.",
+                "content": [
+                  {
+                    "value": "[...]-šu",
+                    "cleanValue": "...-šu",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "šu",
+                        "cleanValue": "šu",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "šu",
+                        "nameParts": [
+                          {
+                            "value": "šu",
+                            "cleanValue": "šu",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "il-t[a?-...]",
+                    "cleanValue": "il-ta-...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "il",
+                        "cleanValue": "il",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "il",
+                        "nameParts": [
+                          {
+                            "value": "il",
+                            "cleanValue": "il",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "t[a?",
+                        "cleanValue": "ta",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ta",
+                        "nameParts": [
+                          {
+                            "value": "t",
+                            "cleanValue": "t",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          },
+                          {
+                            "value": "[",
+                            "cleanValue": "",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "side": "LEFT",
+                            "type": "BrokenAway"
+                          },
+                          {
+                            "value": "a",
+                            "cleanValue": "a",
+                            "enclosureType": [
+                              "BROKEN_AWAY"
+                            ],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [
+                          "?"
+                        ],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  }
+                ],
+                "lineNumber": {
+                  "number": 1,
+                  "hasPrime": true,
+                  "prefixModifier": null,
+                  "suffixModifier": null,
+                  "type": "LineNumber"
+                },
+                "type": "TextLine"
+              },
+              "paratext": [],
+              "omittedWords": []
+            }
+          ],
+          "parallelLines": [],
+          "intertext": [
+            {
+              "text": "Bo 284/d is a small fragment from a larger tablet with an Akkadian text of literary character. The fragment contains the key words ",
+              "type": "StringPart"
+            },
+            {
+              "text": "ibrī",
+              "type": "EmphasisPart"
+            },
+            {
+              "text": ", “my friend,” and ",
+              "type": "StringPart"
+            },
+            {
+              "text": "šunatu",
+              "type": "EmphasisPart"
+            },
+            {
+              "text": ", “dream,” which are commonly found in the Gilgameš epic. This suggests that the text on the fragment is most likely part of the Gilgameš epic (as first proposed by ",
+              "type": "StringPart"
+            },
+            {
+              "reference": {
+                "id": "gurney1957review",
+                "type": "DISCUSSION",
+                "pages": "202",
+                "notes": "",
+                "linesCited": []
+              },
+              "type": "BibliographyPart"
+            },
+            {
+              "text": "), specifically from the dream episodes on the way to the Cedar Forest.",
+              "type": "StringPart"
+            }
+          ],
+          "originalIndex": 0.0
+        }
+      ],
+      "translation": [
+        {
+          "prefix": "#tr.en: ",
+          "content": [
+            {
+              "value": "[…] … […]",
+              "cleanValue": "[…] … […]",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "ValueToken"
+            }
+          ],
+          "parts": [
+            {
+              "text": "[…] … […]",
+              "type": "StringPart"
+            }
+          ],
+          "language": "en",
+          "extent": null
+        }
+      ],
+      "originalIndex": 0.0
+    },
+    {
+      "number": {
+        "number": 2,
+        "hasPrime": true,
+        "prefixModifier": null,
+        "suffixModifier": null,
+        "type": "LineNumber"
+      },
+      "oldLineNumbers": [],
+      "isSecondLineOfParallelism": false,
+      "isBeginningOfSection": false,
+      "variants": [
+        {
+          "reconstruction": [
+            {
+              "value": "%n",
+              "cleanValue": "%n",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "language": "AKKADIAN",
+              "normalized": true,
+              "type": "LanguageShift"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            }
+          ],
+          "note": null,
+          "manuscripts": [
+            {
+              "manuscriptId": 1,
+              "labels": [],
+              "line": {
+                "prefix": "2'.",
+                "content": [
+                  {
+                    "value": "[...]-kit",
+                    "cleanValue": "...-kit",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "kit",
+                        "cleanValue": "kit",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "kit",
+                        "nameParts": [
+                          {
+                            "value": "kit",
+                            "cleanValue": "kit",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "il-ta-x",
+                    "cleanValue": "il-ta-x",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "il",
+                        "cleanValue": "il",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "il",
+                        "nameParts": [
+                          {
+                            "value": "il",
+                            "cleanValue": "il",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "ta",
+                        "cleanValue": "ta",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ta",
+                        "nameParts": [
+                          {
+                            "value": "ta",
+                            "cleanValue": "ta",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "x",
+                        "cleanValue": "x",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "flags": [],
+                        "type": "UnclearSign"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  }
+                ],
+                "lineNumber": {
+                  "number": 2,
+                  "hasPrime": true,
+                  "prefixModifier": null,
+                  "suffixModifier": null,
+                  "type": "LineNumber"
+                },
+                "type": "TextLine"
+              },
+              "paratext": [],
+              "omittedWords": []
+            }
+          ],
+          "parallelLines": [],
+          "intertext": [],
+          "originalIndex": 0.0
+        }
+      ],
+      "translation": [
+        {
+          "prefix": "#tr.en: ",
+          "content": [
+            {
+              "value": "[…] … […]",
+              "cleanValue": "[…] … […]",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "ValueToken"
+            }
+          ],
+          "parts": [
+            {
+              "text": "[…] … […]",
+              "type": "StringPart"
+            }
+          ],
+          "language": "en",
+          "extent": null
+        }
+      ],
+      "originalIndex": 1.0
+    },
+    {
+      "number": {
+        "number": 3,
+        "hasPrime": true,
+        "prefixModifier": null,
+        "suffixModifier": null,
+        "type": "LineNumber"
+      },
+      "oldLineNumbers": [],
+      "isSecondLineOfParallelism": false,
+      "isBeginningOfSection": false,
+      "variants": [
+        {
+          "reconstruction": [
+            {
+              "value": "%n",
+              "cleanValue": "%n",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "language": "AKKADIAN",
+              "normalized": true,
+              "type": "LanguageShift"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "šunata",
+              "cleanValue": "šunata",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "parts": [
+                {
+                  "value": "šunata",
+                  "cleanValue": "šunata",
+                  "enclosureType": [],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                }
+              ],
+              "language": "AKKADIAN",
+              "normalized": true,
+              "lemmatizable": true,
+              "alignable": true,
+              "uniqueLemma": [
+                "šuttu I"
+              ],
+              "alignment": null,
+              "variant": null,
+              "hasVariantAlignment": false,
+              "hasOmittedAlignment": false,
+              "modifiers": [],
+              "type": "AkkadianWord"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            }
+          ],
+          "note": null,
+          "manuscripts": [
+            {
+              "manuscriptId": 1,
+              "labels": [],
+              "line": {
+                "prefix": "3'.",
+                "content": [
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "x-ra",
+                    "cleanValue": "x-ra",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "x",
+                        "cleanValue": "x",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "flags": [],
+                        "type": "UnclearSign"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "ra",
+                        "cleanValue": "ra",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ra",
+                        "nameParts": [
+                          {
+                            "value": "ra",
+                            "cleanValue": "ra",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "šu-na-ta",
+                    "cleanValue": "šu-na-ta",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "šu",
+                        "cleanValue": "šu",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "šu",
+                        "nameParts": [
+                          {
+                            "value": "šu",
+                            "cleanValue": "šu",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "na",
+                        "cleanValue": "na",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "na",
+                        "nameParts": [
+                          {
+                            "value": "na",
+                            "cleanValue": "na",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "ta",
+                        "cleanValue": "ta",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ta",
+                        "nameParts": [
+                          {
+                            "value": "ta",
+                            "cleanValue": "ta",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": true,
+                    "alignable": true,
+                    "uniqueLemma": [
+                      "šuttu I"
+                    ],
+                    "alignment": 6,
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  }
+                ],
+                "lineNumber": {
+                  "number": 3,
+                  "hasPrime": true,
+                  "prefixModifier": null,
+                  "suffixModifier": null,
+                  "type": "LineNumber"
+                },
+                "type": "TextLine"
+              },
+              "paratext": [],
+              "omittedWords": []
+            }
+          ],
+          "parallelLines": [],
+          "intertext": [],
+          "originalIndex": 0.0
+        }
+      ],
+      "translation": [
+        {
+          "prefix": "#tr.en: ",
+          "content": [
+            {
+              "value": "[…] dream […]",
+              "cleanValue": "[…] dream […]",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "ValueToken"
+            }
+          ],
+          "parts": [
+            {
+              "text": "[…] dream […]",
+              "type": "StringPart"
+            }
+          ],
+          "language": "en",
+          "extent": null
+        }
+      ],
+      "originalIndex": 2.0
+    },
+    {
+      "number": {
+        "number": 4,
+        "hasPrime": true,
+        "prefixModifier": null,
+        "suffixModifier": null,
+        "type": "LineNumber"
+      },
+      "oldLineNumbers": [],
+      "isSecondLineOfParallelism": false,
+      "isBeginningOfSection": false,
+      "variants": [
+        {
+          "reconstruction": [
+            {
+              "value": "%n",
+              "cleanValue": "%n",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "language": "AKKADIAN",
+              "normalized": true,
+              "type": "LanguageShift"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "maʾdā",
+              "cleanValue": "maʾdā",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "parts": [
+                {
+                  "value": "maʾdā",
+                  "cleanValue": "maʾdā",
+                  "enclosureType": [],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                }
+              ],
+              "language": "AKKADIAN",
+              "normalized": true,
+              "lemmatizable": true,
+              "alignable": true,
+              "uniqueLemma": [
+                "mâdu I"
+              ],
+              "alignment": null,
+              "variant": null,
+              "hasVariantAlignment": false,
+              "hasOmittedAlignment": false,
+              "modifiers": [],
+              "type": "AkkadianWord"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "šun[ata",
+              "cleanValue": "šunata",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "parts": [
+                {
+                  "value": "šun",
+                  "cleanValue": "šun",
+                  "enclosureType": [],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                },
+                {
+                  "value": "[",
+                  "cleanValue": "",
+                  "enclosureType": [],
+                  "erasure": "NONE",
+                  "side": "LEFT",
+                  "type": "BrokenAway"
+                },
+                {
+                  "value": "ata",
+                  "cleanValue": "ata",
+                  "enclosureType": [
+                    "BROKEN_AWAY"
+                  ],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                }
+              ],
+              "language": "AKKADIAN",
+              "normalized": true,
+              "lemmatizable": true,
+              "alignable": true,
+              "uniqueLemma": [
+                "šuttu I"
+              ],
+              "alignment": null,
+              "variant": null,
+              "hasVariantAlignment": false,
+              "hasOmittedAlignment": false,
+              "modifiers": [],
+              "type": "AkkadianWord"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            }
+          ],
+          "note": null,
+          "manuscripts": [
+            {
+              "manuscriptId": 1,
+              "labels": [],
+              "line": {
+                "prefix": "4'.",
+                "content": [
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "ma#-aʾ-da",
+                    "cleanValue": "ma-aʾ-da",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "ma#",
+                        "cleanValue": "ma",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ma",
+                        "nameParts": [
+                          {
+                            "value": "ma",
+                            "cleanValue": "ma",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [
+                          "#"
+                        ],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "aʾ",
+                        "cleanValue": "aʾ",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "aʾ",
+                        "nameParts": [
+                          {
+                            "value": "aʾ",
+                            "cleanValue": "aʾ",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "da",
+                        "cleanValue": "da",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "da",
+                        "nameParts": [
+                          {
+                            "value": "da",
+                            "cleanValue": "da",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": true,
+                    "alignable": true,
+                    "uniqueLemma": [
+                      "mâdu I"
+                    ],
+                    "alignment": 5,
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "šu-na-[ta",
+                    "cleanValue": "šu-na-ta",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "šu",
+                        "cleanValue": "šu",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "šu",
+                        "nameParts": [
+                          {
+                            "value": "šu",
+                            "cleanValue": "šu",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "na",
+                        "cleanValue": "na",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "na",
+                        "nameParts": [
+                          {
+                            "value": "na",
+                            "cleanValue": "na",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "ta",
+                        "cleanValue": "ta",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "name": "ta",
+                        "nameParts": [
+                          {
+                            "value": "ta",
+                            "cleanValue": "ta",
+                            "enclosureType": [
+                              "BROKEN_AWAY"
+                            ],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": true,
+                    "alignable": true,
+                    "uniqueLemma": [
+                      "šuttu I"
+                    ],
+                    "alignment": 7,
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "...]",
+                    "cleanValue": "...",
+                    "enclosureType": [
+                      "BROKEN_AWAY"
+                    ],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  }
+                ],
+                "lineNumber": {
+                  "number": 4,
+                  "hasPrime": true,
+                  "prefixModifier": null,
+                  "suffixModifier": null,
+                  "type": "LineNumber"
+                },
+                "type": "TextLine"
+              },
+              "paratext": [],
+              "omittedWords": []
+            }
+          ],
+          "parallelLines": [],
+          "intertext": [],
+          "originalIndex": 0.0
+        }
+      ],
+      "translation": [
+        {
+          "prefix": "#tr.en: ",
+          "content": [
+            {
+              "value": "[…] are many, the dream […]",
+              "cleanValue": "[…] are many, the dream […]",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "ValueToken"
+            }
+          ],
+          "parts": [
+            {
+              "text": "[…] are many, the dream […]",
+              "type": "StringPart"
+            }
+          ],
+          "language": "en",
+          "extent": null
+        }
+      ],
+      "originalIndex": 3.0
+    },
+    {
+      "number": {
+        "number": 5,
+        "hasPrime": true,
+        "prefixModifier": null,
+        "suffixModifier": null,
+        "type": "LineNumber"
+      },
+      "oldLineNumbers": [],
+      "isSecondLineOfParallelism": false,
+      "isBeginningOfSection": false,
+      "variants": [
+        {
+          "reconstruction": [
+            {
+              "value": "%n",
+              "cleanValue": "%n",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "language": "AKKADIAN",
+              "normalized": true,
+              "type": "LanguageShift"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "lu]llik",
+              "cleanValue": "lullik",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "parts": [
+                {
+                  "value": "lu",
+                  "cleanValue": "lu",
+                  "enclosureType": [
+                    "BROKEN_AWAY"
+                  ],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                },
+                {
+                  "value": "]",
+                  "cleanValue": "",
+                  "enclosureType": [
+                    "BROKEN_AWAY"
+                  ],
+                  "erasure": "NONE",
+                  "side": "RIGHT",
+                  "type": "BrokenAway"
+                },
+                {
+                  "value": "llik",
+                  "cleanValue": "llik",
+                  "enclosureType": [],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                }
+              ],
+              "language": "AKKADIAN",
+              "normalized": true,
+              "lemmatizable": true,
+              "alignable": true,
+              "uniqueLemma": [
+                "alāku I"
+              ],
+              "alignment": null,
+              "variant": null,
+              "hasVariantAlignment": false,
+              "hasOmittedAlignment": false,
+              "modifiers": [],
+              "type": "AkkadianWord"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "ibrī",
+              "cleanValue": "ibrī",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "parts": [
+                {
+                  "value": "ibrī",
+                  "cleanValue": "ibrī",
+                  "enclosureType": [],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                }
+              ],
+              "language": "AKKADIAN",
+              "normalized": true,
+              "lemmatizable": true,
+              "alignable": true,
+              "uniqueLemma": [
+                "ibru I"
+              ],
+              "alignment": null,
+              "variant": null,
+              "hasVariantAlignment": false,
+              "hasOmittedAlignment": false,
+              "modifiers": [],
+              "type": "AkkadianWord"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            }
+          ],
+          "note": null,
+          "manuscripts": [
+            {
+              "manuscriptId": 1,
+              "labels": [],
+              "line": {
+                "prefix": "5'.",
+                "content": [
+                  {
+                    "value": "[...",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "lu-u]l-lik",
+                    "cleanValue": "lu-ul-lik",
+                    "enclosureType": [
+                      "BROKEN_AWAY"
+                    ],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "lu",
+                        "cleanValue": "lu",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "name": "lu",
+                        "nameParts": [
+                          {
+                            "value": "lu",
+                            "cleanValue": "lu",
+                            "enclosureType": [
+                              "BROKEN_AWAY"
+                            ],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "u]l",
+                        "cleanValue": "ul",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "name": "ul",
+                        "nameParts": [
+                          {
+                            "value": "u",
+                            "cleanValue": "u",
+                            "enclosureType": [
+                              "BROKEN_AWAY"
+                            ],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          },
+                          {
+                            "value": "]",
+                            "cleanValue": "",
+                            "enclosureType": [
+                              "BROKEN_AWAY"
+                            ],
+                            "erasure": "NONE",
+                            "side": "RIGHT",
+                            "type": "BrokenAway"
+                          },
+                          {
+                            "value": "l",
+                            "cleanValue": "l",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "lik",
+                        "cleanValue": "lik",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "lik",
+                        "nameParts": [
+                          {
+                            "value": "lik",
+                            "cleanValue": "lik",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": true,
+                    "alignable": true,
+                    "uniqueLemma": [
+                      "alāku I"
+                    ],
+                    "alignment": 4,
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "ib-ri",
+                    "cleanValue": "ib-ri",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "ib",
+                        "cleanValue": "ib",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ib",
+                        "nameParts": [
+                          {
+                            "value": "ib",
+                            "cleanValue": "ib",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "ri",
+                        "cleanValue": "ri",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ri",
+                        "nameParts": [
+                          {
+                            "value": "ri",
+                            "cleanValue": "ri",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": true,
+                    "alignable": true,
+                    "uniqueLemma": [
+                      "ibru I"
+                    ],
+                    "alignment": 6,
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "x",
+                    "cleanValue": "x",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "x",
+                        "cleanValue": "x",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "flags": [],
+                        "type": "UnclearSign"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  }
+                ],
+                "lineNumber": {
+                  "number": 5,
+                  "hasPrime": true,
+                  "prefixModifier": null,
+                  "suffixModifier": null,
+                  "type": "LineNumber"
+                },
+                "type": "TextLine"
+              },
+              "paratext": [],
+              "omittedWords": []
+            }
+          ],
+          "parallelLines": [],
+          "intertext": [],
+          "originalIndex": 0.0
+        }
+      ],
+      "translation": [
+        {
+          "prefix": "#tr.en: ",
+          "content": [
+            {
+              "value": "[… let me] go, my friend, […]",
+              "cleanValue": "[… let me] go, my friend, […]",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "ValueToken"
+            }
+          ],
+          "parts": [
+            {
+              "text": "[… let me] go, my friend, […]",
+              "type": "StringPart"
+            }
+          ],
+          "language": "en",
+          "extent": null
+        }
+      ],
+      "originalIndex": 4.0
+    },
+    {
+      "number": {
+        "number": 6,
+        "hasPrime": true,
+        "prefixModifier": null,
+        "suffixModifier": null,
+        "type": "LineNumber"
+      },
+      "oldLineNumbers": [],
+      "isSecondLineOfParallelism": false,
+      "isBeginningOfSection": false,
+      "variants": [
+        {
+          "reconstruction": [
+            {
+              "value": "%n",
+              "cleanValue": "%n",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "language": "AKKADIAN",
+              "normalized": true,
+              "type": "LanguageShift"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "lushur",
+              "cleanValue": "lushur",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "parts": [
+                {
+                  "value": "lushur",
+                  "cleanValue": "lushur",
+                  "enclosureType": [],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                }
+              ],
+              "language": "AKKADIAN",
+              "normalized": true,
+              "lemmatizable": true,
+              "alignable": true,
+              "uniqueLemma": [
+                "sahāru I"
+              ],
+              "alignment": null,
+              "variant": null,
+              "hasVariantAlignment": false,
+              "hasOmittedAlignment": false,
+              "modifiers": [],
+              "type": "AkkadianWord"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            }
+          ],
+          "note": null,
+          "manuscripts": [
+            {
+              "manuscriptId": 1,
+              "labels": [],
+              "line": {
+                "prefix": "6'.",
+                "content": [
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "lu-us-hu-ur",
+                    "cleanValue": "lu-us-hu-ur",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "lu",
+                        "cleanValue": "lu",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "lu",
+                        "nameParts": [
+                          {
+                            "value": "lu",
+                            "cleanValue": "lu",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "us",
+                        "cleanValue": "us",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "us",
+                        "nameParts": [
+                          {
+                            "value": "us",
+                            "cleanValue": "us",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "hu",
+                        "cleanValue": "hu",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "hu",
+                        "nameParts": [
+                          {
+                            "value": "hu",
+                            "cleanValue": "hu",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "ur",
+                        "cleanValue": "ur",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ur",
+                        "nameParts": [
+                          {
+                            "value": "ur",
+                            "cleanValue": "ur",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": true,
+                    "alignable": true,
+                    "uniqueLemma": [
+                      "sahāru I"
+                    ],
+                    "alignment": 5,
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  }
+                ],
+                "lineNumber": {
+                  "number": 6,
+                  "hasPrime": true,
+                  "prefixModifier": null,
+                  "suffixModifier": null,
+                  "type": "LineNumber"
+                },
+                "type": "TextLine"
+              },
+              "paratext": [],
+              "omittedWords": []
+            }
+          ],
+          "parallelLines": [],
+          "intertext": [],
+          "originalIndex": 0.0
+        }
+      ],
+      "translation": [
+        {
+          "prefix": "#tr.en: ",
+          "content": [
+            {
+              "value": "[…] I will seek […]",
+              "cleanValue": "[…] I will seek […]",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "ValueToken"
+            }
+          ],
+          "parts": [
+            {
+              "text": "[…] I will seek […]",
+              "type": "StringPart"
+            }
+          ],
+          "language": "en",
+          "extent": null
+        }
+      ],
+      "originalIndex": 5.0
+    },
+    {
+      "number": {
+        "number": 7,
+        "hasPrime": true,
+        "prefixModifier": null,
+        "suffixModifier": null,
+        "type": "LineNumber"
+      },
+      "oldLineNumbers": [],
+      "isSecondLineOfParallelism": false,
+      "isBeginningOfSection": false,
+      "variants": [
+        {
+          "reconstruction": [
+            {
+              "value": "%n",
+              "cleanValue": "%n",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "language": "AKKADIAN",
+              "normalized": true,
+              "type": "LanguageShift"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "q]aqqarka",
+              "cleanValue": "qaqqarka",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "parts": [
+                {
+                  "value": "q",
+                  "cleanValue": "q",
+                  "enclosureType": [
+                    "BROKEN_AWAY"
+                  ],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                },
+                {
+                  "value": "]",
+                  "cleanValue": "",
+                  "enclosureType": [
+                    "BROKEN_AWAY"
+                  ],
+                  "erasure": "NONE",
+                  "side": "RIGHT",
+                  "type": "BrokenAway"
+                },
+                {
+                  "value": "aqqarka",
+                  "cleanValue": "aqqarka",
+                  "enclosureType": [],
+                  "erasure": "NONE",
+                  "type": "ValueToken"
+                }
+              ],
+              "language": "AKKADIAN",
+              "normalized": true,
+              "lemmatizable": true,
+              "alignable": true,
+              "uniqueLemma": [
+                "qaqqaru I"
+              ],
+              "alignment": null,
+              "variant": null,
+              "hasVariantAlignment": false,
+              "hasOmittedAlignment": false,
+              "modifiers": [],
+              "type": "AkkadianWord"
+            },
+            {
+              "value": "|",
+              "cleanValue": "|",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "isUncertain": false,
+              "type": "MetricalFootSeparator"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            }
+          ],
+          "note": null,
+          "manuscripts": [
+            {
+              "manuscriptId": 1,
+              "labels": [],
+              "line": {
+                "prefix": "7'.",
+                "content": [
+                  {
+                    "value": "[...",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "q]a₂-qar-ka",
+                    "cleanValue": "qa₂-qar-ka",
+                    "enclosureType": [
+                      "BROKEN_AWAY"
+                    ],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "q]a₂",
+                        "cleanValue": "qa₂",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "name": "qa",
+                        "nameParts": [
+                          {
+                            "value": "q",
+                            "cleanValue": "q",
+                            "enclosureType": [
+                              "BROKEN_AWAY"
+                            ],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          },
+                          {
+                            "value": "]",
+                            "cleanValue": "",
+                            "enclosureType": [
+                              "BROKEN_AWAY"
+                            ],
+                            "erasure": "NONE",
+                            "side": "RIGHT",
+                            "type": "BrokenAway"
+                          },
+                          {
+                            "value": "a",
+                            "cleanValue": "a",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 2,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "qar",
+                        "cleanValue": "qar",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "qar",
+                        "nameParts": [
+                          {
+                            "value": "qar",
+                            "cleanValue": "qar",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "ka",
+                        "cleanValue": "ka",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "ka",
+                        "nameParts": [
+                          {
+                            "value": "ka",
+                            "cleanValue": "ka",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": true,
+                    "alignable": true,
+                    "uniqueLemma": [
+                      "qaqqaru I"
+                    ],
+                    "alignment": 4,
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "lu-[...]",
+                    "cleanValue": "lu-...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "lu",
+                        "cleanValue": "lu",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "name": "lu",
+                        "nameParts": [
+                          {
+                            "value": "lu",
+                            "cleanValue": "lu",
+                            "enclosureType": [],
+                            "erasure": "NONE",
+                            "type": "ValueToken"
+                          }
+                        ],
+                        "subIndex": 1,
+                        "modifiers": [],
+                        "flags": [],
+                        "sign": null,
+                        "type": "Reading"
+                      },
+                      {
+                        "value": "-",
+                        "cleanValue": "-",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "type": "Joiner"
+                      },
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  }
+                ],
+                "lineNumber": {
+                  "number": 7,
+                  "hasPrime": true,
+                  "prefixModifier": null,
+                  "suffixModifier": null,
+                  "type": "LineNumber"
+                },
+                "type": "TextLine"
+              },
+              "paratext": [],
+              "omittedWords": []
+            }
+          ],
+          "parallelLines": [],
+          "intertext": [],
+          "originalIndex": 0.0
+        }
+      ],
+      "translation": [
+        {
+          "prefix": "#tr.en: ",
+          "content": [
+            {
+              "value": "[…] your ground let me […]",
+              "cleanValue": "[…] your ground let me […]",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "ValueToken"
+            }
+          ],
+          "parts": [
+            {
+              "text": "[…] your ground let me […]",
+              "type": "StringPart"
+            }
+          ],
+          "language": "en",
+          "extent": null
+        }
+      ],
+      "originalIndex": 6.0
+    },
+    {
+      "number": {
+        "number": 8,
+        "hasPrime": true,
+        "prefixModifier": null,
+        "suffixModifier": null,
+        "type": "LineNumber"
+      },
+      "oldLineNumbers": [],
+      "isSecondLineOfParallelism": false,
+      "isBeginningOfSection": false,
+      "variants": [
+        {
+          "reconstruction": [
+            {
+              "value": "%n",
+              "cleanValue": "%n",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "language": "AKKADIAN",
+              "normalized": true,
+              "type": "LanguageShift"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "[",
+              "cleanValue": "",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "side": "LEFT",
+              "type": "BrokenAway"
+            },
+            {
+              "value": "...",
+              "cleanValue": "...",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "type": "UnknownNumberOfSigns"
+            },
+            {
+              "value": "]",
+              "cleanValue": "",
+              "enclosureType": [
+                "BROKEN_AWAY"
+              ],
+              "erasure": "NONE",
+              "side": "RIGHT",
+              "type": "BrokenAway"
+            }
+          ],
+          "note": null,
+          "manuscripts": [
+            {
+              "manuscriptId": 1,
+              "labels": [],
+              "line": {
+                "prefix": "8'.",
+                "content": [
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "x",
+                    "cleanValue": "x",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "x",
+                        "cleanValue": "x",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "flags": [],
+                        "type": "UnclearSign"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "x",
+                    "cleanValue": "x",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "x",
+                        "cleanValue": "x",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "flags": [],
+                        "type": "UnclearSign"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  },
+                  {
+                    "value": "[...]",
+                    "cleanValue": "...",
+                    "enclosureType": [],
+                    "erasure": "NONE",
+                    "parts": [
+                      {
+                        "value": "[",
+                        "cleanValue": "",
+                        "enclosureType": [],
+                        "erasure": "NONE",
+                        "side": "LEFT",
+                        "type": "BrokenAway"
+                      },
+                      {
+                        "value": "...",
+                        "cleanValue": "...",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "type": "UnknownNumberOfSigns"
+                      },
+                      {
+                        "value": "]",
+                        "cleanValue": "",
+                        "enclosureType": [
+                          "BROKEN_AWAY"
+                        ],
+                        "erasure": "NONE",
+                        "side": "RIGHT",
+                        "type": "BrokenAway"
+                      }
+                    ],
+                    "language": "AKKADIAN",
+                    "normalized": false,
+                    "lemmatizable": false,
+                    "alignable": false,
+                    "uniqueLemma": [],
+                    "hasVariantAlignment": false,
+                    "hasOmittedAlignment": false,
+                    "type": "Word"
+                  }
+                ],
+                "lineNumber": {
+                  "number": 8,
+                  "hasPrime": true,
+                  "prefixModifier": null,
+                  "suffixModifier": null,
+                  "type": "LineNumber"
+                },
+                "type": "TextLine"
+              },
+              "paratext": [],
+              "omittedWords": []
+            }
+          ],
+          "parallelLines": [],
+          "intertext": [],
+          "originalIndex": 0.0
+        }
+      ],
+      "translation": [
+        {
+          "prefix": "#tr.en: ",
+          "content": [
+            {
+              "value": "[…] … […]",
+              "cleanValue": "[…] … […]",
+              "enclosureType": [],
+              "erasure": "NONE",
+              "type": "ValueToken"
+            }
+          ],
+          "parts": [
+            {
+              "text": "[…] … […]",
+              "type": "StringPart"
+            }
+          ],
+          "language": "en",
+          "extent": null
+        }
+      ],
+      "originalIndex": 7.0
+    }
+  ],
+  "record": {
+    "authors": [
+      {
+        "name": "George",
+        "prefix": "Andrew R.",
+        "role": "EDITOR",
+        "orcidNumber": "0000-0001-8231-190X"
+      },
+      {
+        "name": "Rozzi",
+        "prefix": "Geraldina",
+        "role": "REVISION",
+        "orcidNumber": "0000-0002-1072-2512"
+      },
+      {
+        "name": "Jiménez",
+        "prefix": "Enrique",
+        "role": "REVISION",
+        "orcidNumber": "0000-0003-0093-528X"
+      }
+    ],
+    "translators": [
+      {
+        "name": "George",
+        "prefix": "Andrew R.",
+        "orcidNumber": "0000-0001-8231-190X",
+        "language": "en"
+      }
+    ],
+    "publicationDate": "2022-10-13T17:58:21.357308"
+  },
+  "manuscripts": [
+    {
+      "id": 1,
+      "siglumDisambiguator": "1",
+      "oldSigla": [],
+      "museumNumber": {
+        "prefix": "Bo",
+        "number": "284",
+        "suffix": "d"
+      },
+      "accession": "",
+      "periodModifier": "None",
+      "period": "Middle Babylonian",
+      "provenance": "Ḫattuša",
+      "type": "Library",
+      "notes": "",
+      "colophon": {
+        "lines": [],
+        "numberOfLines": 0,
+        "parser_version": "6.1.0"
+      },
+      "unplacedLines": {
+        "lines": [],
+        "numberOfLines": 0,
+        "parser_version": "6.1.0"
+      },
+      "references": [
+        {
+          "id": "RN117",
+          "type": "EDITION",
+          "pages": "325-327",
+          "notes": "",
+          "linesCited": []
+        },
+        {
+          "id": "KUB37",
+          "type": "COPY",
+          "pages": "128",
+          "notes": "",
+          "linesCited": []
+        },
+        {
+          "id": "RN117",
+          "type": "COPY",
+          "pages": "pl. 25",
+          "notes": "",
+          "linesCited": []
+        },
+        {
+          "id": "8393",
+          "type": "EDITION",
+          "pages": "22",
+          "notes": "",
+          "linesCited": []
+        }
+      ]
+    }
+  ],
+  "atf": "&X000001 = L I.4 Poem of Gilgameš MB Boğ₃\n#project: eblo\n#atf: lang akk-x-stdbab\n#atf: use unicode\n#atf: use math\n#atf: use legacy\n\n#tr.en: […] … […]\n1'. %n [ ... ] ... [ ... ]\nHatMB1 1'. [...]-šu il-t[a?-...]\n\n#tr.en: […] … […]\n2'. %n [ ... ] ... [ ... ]\nHatMB1 2'. [...]-kit il-ta-x [...]\n\n#tr.en: […] dream […]\n3'. %n [ ... ] ... | šunata | [ ... ]\nHatMB1 3'. [...] x-ra šu-na-ta [...]\n\n#tr.en: […] are many, the dream […]\n4'. %n [ ... ] | maʾdā | šun[ata | ... ]\nHatMB1 4'. [...] ma#-aʾ-da šu-na-[ta ...]\n\n#tr.en: [… let me] go, my friend, […]\n5'. %n [ ... | lu]llik | ibrī | ... [ ... ]\nHatMB1 5'. [... lu-u]l-lik ib-ri x [...]\n\n#tr.en: […] I will seek […]\n6'. %n [ ... ] | lushur | [ ... ]\nHatMB1 6'. [...] lu-us-hu-ur [...]\n\n#tr.en: […] your ground let me […]\n7'. %n [ ... | q]aqqarka | ... [ ... ]\nHatMB1 7'. [... q]a₂-qar-ka lu-[...]\n\n#tr.en: […] … […]\n8'. %n [ ... ] ... [ ... ]\nHatMB1 8'. [...] x x [...]"
+}

@@ -1,0 +1,1423 @@
+[
+  {
+    "fragment_id": "ND.5513",
+    "tablet": "XI",
+    "description": "",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.34210526315789475,
+    "shared": 13,
+    "total": 38,
+    "consecutive": 5,
+    "frag_lines": 15,
+    "best_start": "108",
+    "best_end": "122",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 108–122\n  Score: 34% (13/38 tokens)\n  Consecutive matching lines: 5/15\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 108\n    frag has: bu\n    Frag 2'.            [                          ]  Ch. line 109\n    frag has: diš, mul, šar\n  ✓ Frag 3'.            [ma, ši                    ]  Ch. line 110\n  ✓ Frag 4'.            [u₂                        ]  Ch. line 111\n    Frag 5'.            [                          ]  Ch. line 112\n    frag has: sa\n  ✓ Frag 6'.            [meš                       ]  Ch. line 113\n    Frag 7'.            [                          ]  Ch. line 114\n    frag has: ib, lu, šal, ši\n    Frag 8'.            [                          ]  Ch. line 115\n    frag has: ki, la/te, tur\n  ✓ Frag 9'.            [ma                        ]  Ch. line 116\n  ✓ Frag 10'.           [ki, ma                    ]  Ch. line 117\n  ✓ Frag 11'.           [ma, meš                   ]  Ch. line 118\n  ✓ Frag 12'.           [na                        ]  Ch. line 119\n  ✓ Frag 13'.           [ku, na                    ]  Ch. line 120\n  ✓ Frag 14'.           [ma                        ]  Ch. line 121\n    Frag 15'.           [                          ]  Ch. line 122",
+    "alt_positions": [
+      {
+        "lines": "81–95",
+        "score": 0.2894736842105263,
+        "consec": 4
+      },
+      {
+        "lines": "76–90",
+        "score": 0.23684210526315788,
+        "consec": 4
+      }
+    ],
+    "notes": "Part perhaps of ND.5514.\n\n\"One very broken fragment, part of l.h. edge. The reverse is uninscribed. ",
+    "refs": "rn1696 rn1696 rn1696 ctn 4 pl. 144 ctn 4 pl. 144 ctn 4 t144 ctn 4 tf. 144 ctn 4, pl. 144 ctn 4, pl. 144 ctn 4, t144 ctn 4, tf. 144 ctn 4 257 ctn 4 n25"
+  },
+  {
+    "fragment_id": "K.7270",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet, 5 lines of inscription. Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.3225806451612903,
+    "shared": 10,
+    "total": 31,
+    "consecutive": 4,
+    "frag_lines": 5,
+    "best_start": "164",
+    "best_end": "168",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 164–168\n  Score: 32% (10/31 tokens)\n  Consecutive matching lines: 4/5\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1.             [                          ]  Ch. line 164\n    frag has: da, dingir, gal, meš, nim\n  ✓ Frag 2.             [gal, meš, šu              ]  Ch. line 165\n  ✓ Frag 3.             [dingir, meš               ]  Ch. line 166\n  ✓ Frag 4.             [nu, si, ši                ]  Ch. line 167\n  ✓ Frag 5.             [na, ni                    ]  Ch. line 168",
+    "alt_positions": [
+      {
+        "lines": "161–165",
+        "score": 0.25806451612903225,
+        "consec": 3
+      },
+      {
+        "lines": "165–169",
+        "score": 0.3548387096774194,
+        "consec": 2
+      }
+    ],
+    "notes": "Perhaps one of the prayers to the Paths of Heaven (Kakkabu). [Lenzi]",
+    "refs": "oppenheim anbi 12 293 (“k 7260”). {fwg n 49.}borgerkat k.7270 is similar to \"ilū mušīti 2b\".rn353 as “k.7260”rn320 rn1271ae ms nr3-8brn172xa kadp 23 k"
+  },
+  {
+    "fragment_id": "K.15976",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; prayers or incantations. 6 lines of inscription, Neo-",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.5333333333333333,
+    "shared": 8,
+    "total": 15,
+    "consecutive": 3,
+    "frag_lines": 9,
+    "best_start": "193",
+    "best_end": "201",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 193–201\n  Score: 53% (8/15 tokens)\n  Consecutive matching lines: 3/9\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 193\n  ✓ Frag 2'.            [ku                        ]  Ch. line 194\n  ✓ Frag 3'.            [kur, meš                  ]  Ch. line 195\n    Frag 4'.            [                          ]  Ch. line 196\n    frag has: di₂, eš.bar, gi₃\n  ✓ Frag 5'.            [ma, ri, šu                ]  Ch. line 197\n  ✓ Frag 6'.            [na                        ]  Ch. line 198\n  ✓ Frag 7'.            [na                        ]  Ch. line 199\n    Frag 8'.            [                          ]  Ch. line 200\n    Frag 9'.            [                          ]  Ch. line 201",
+    "alt_positions": [
+      {
+        "lines": "82–90",
+        "score": 0.4,
+        "consec": 3
+      },
+      {
+        "lines": "198–206",
+        "score": 0.3333333333333333,
+        "consec": 3
+      }
+    ],
+    "notes": "Esarhaddon? [EJ]",
+    "refs": "esarhaddon? [ej]"
+  },
+  {
+    "fragment_id": "K.20817",
+    "tablet": "VII",
+    "description": "Marked, 82-3-23. Late Babylonian. Akkadian love poetry.",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.5263157894736842,
+    "shared": 10,
+    "total": 19,
+    "consecutive": 3,
+    "frag_lines": 7,
+    "best_start": "204",
+    "best_end": "210",
+    "visual": "  VISUAL ALIGNMENT — Tablet VII, lines 204–210\n  Score: 53% (10/19 tokens)\n  Consecutive matching lines: 3/7\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 204\n  ✓ Frag 1'.            [na, ri                    ]  Ch. line 205\n  ✓ Frag 2'.            [an, mu, ni, ra            ]  Ch. line 206\n  ✓ Frag 3'.            [an, ma, qa                ]  Ch. line 207\n    Frag 4'.            [                          ]  Ch. line 208\n    frag has: bi, lib₃, na, šu\n  ✓ Frag 5'.            [te                        ]  Ch. line 209\n    Frag 6'.            [                          ]  Ch. line 210",
+    "alt_positions": [
+      {
+        "lines": "88–94",
+        "score": 0.3684210526315789,
+        "consec": 2
+      },
+      {
+        "lines": "163–169",
+        "score": 0.3684210526315789,
+        "consec": 2
+      }
+    ],
+    "notes": "Bab. script; “82-3-23”. Aluzinnu [EJ]",
+    "refs": "babylonian tablet, poetry (love poetry) (1)rn2766 bab. script; “82-3-23”. aluzinnu [ej]"
+  },
+  {
+    "fragment_id": "K.21117",
+    "tablet": "XI",
+    "description": "Literary? Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.5,
+    "shared": 7,
+    "total": 14,
+    "consecutive": 3,
+    "frag_lines": 5,
+    "best_start": "47",
+    "best_end": "51",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 47–51\n  Score: 50% (7/14 tokens)\n  Consecutive matching lines: 3/5\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1'.            [u₂                        ]  Ch. line 47\n  ✓ Frag 2'.            [ri, u₂, še                ]  Ch. line 48\n  ✓ Frag 3'.            [ma, pa                    ]  Ch. line 49\n    Frag 4'.            [na                        ]  Ch. line 50\n    Frag 5'.            [                          ]  Ch. line 51",
+    "alt_positions": [
+      {
+        "lines": "102–106",
+        "score": 0.35714285714285715,
+        "consec": 3
+      },
+      {
+        "lines": "70–74",
+        "score": 0.42857142857142855,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "rn1013a ctl 1 54 ctl 1 n54 ctl 1 no. 54 ctl 1 nr. 54 ctl 1, 54 ctl 1, n54 ctl 1, no. 54 ctl 1, nr. 54 "
+  },
+  {
+    "fragment_id": "Sm.2094",
+    "tablet": "XI",
+    "description": "Fragment of a clay cylinder, 7 lines of inscription, Neo-Assyrian. Fragment out ",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.4117647058823529,
+    "shared": 7,
+    "total": 17,
+    "consecutive": 3,
+    "frag_lines": 8,
+    "best_start": "162",
+    "best_end": "169",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 162–169\n  Score: 41% (7/17 tokens)\n  Consecutive matching lines: 3/8\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 162\n    Frag 2'.            [                          ]  Ch. line 163\n  ✓ Frag 3'.            [di, ka, ša₂               ]  Ch. line 164\n  ✓ Frag 4'.            [ši                        ]  Ch. line 165\n  ✓ Frag 5'.            [an, nu                    ]  Ch. line 166\n  ✓ Frag 6'.            [ši                        ]  Ch. line 167\n    Frag 7'.            [                          ]  Ch. line 168\n    frag has: ger, ia, ri\n    Frag 8'.            [                          ]  Ch. line 169\n    frag has: man, um, šu₂",
+    "alt_positions": [
+      {
+        "lines": "86–93",
+        "score": 0.23529411764705882,
+        "consec": 3
+      },
+      {
+        "lines": "207–214",
+        "score": 0.35294117647058826,
+        "consec": 2
+      }
+    ],
+    "notes": "Sargon? R.B. [WGL]",
+    "refs": "(+) sm 2107. {fwg c 23.} siehe biw£a p342.borgerkat prisma b/d 23rn54 rn1823a biwa 86-121, 204-257 biwa, 86-121, 204-257 rinap ashurbanipal 003 (prism"
+  },
+  {
+    "fragment_id": "SU-1951.18.A",
+    "tablet": "XI",
+    "description": "",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.4117647058823529,
+    "shared": 7,
+    "total": 17,
+    "consecutive": 3,
+    "frag_lines": 10,
+    "best_start": "296",
+    "best_end": "305",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 296–305\n  Score: 41% (7/17 tokens)\n  Consecutive matching lines: 3/10\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1'.            [bi, šu₂                   ]  Ch. line 296\n  ✓ Frag 2'.            [lu                        ]  Ch. line 297\n  ✓ Frag 3'.            [lu                        ]  Ch. line 298\n    Frag 4'.            [                          ]  Ch. line 299\n    Frag 5'.            [                          ]  Ch. line 300\n    Frag 1'.            [                          ]  Ch. line 301\n    frag has: ar\n    Frag 2'.            [                          ]  Ch. line 302\n    frag has: li, ti\n  ✓ Frag 3'.            [ka, u₂                    ]  Ch. line 303\n    Frag 4'.            [na                        ]  Ch. line 304\n    Frag 5'.            [                          ]  Ch. line 305",
+    "alt_positions": [
+      {
+        "lines": "160–169",
+        "score": 0.35294117647058826,
+        "consec": 3
+      },
+      {
+        "lines": "239–248",
+        "score": 0.29411764705882354,
+        "consec": 3
+      }
+    ],
+    "notes": "Yes, this is Nergal and Ereškigal [TM]",
+    "refs": "rn2069 also the small fragments stt 113 and 114 probably belong to ms. a (stt 28) but their place in the composition is uncertain. borger (hkl 2, 92f "
+  },
+  {
+    "fragment_id": "BM.39112",
+    "tablet": "XI",
+    "description": "Unidentified.",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.4090909090909091,
+    "shared": 9,
+    "total": 22,
+    "consecutive": 3,
+    "frag_lines": 19,
+    "best_start": "200",
+    "best_end": "218",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 200–218\n  Score: 41% (9/22 tokens)\n  Consecutive matching lines: 3/19\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 200\n  ✓ Frag 2'.            [niš                       ]  Ch. line 201\n    Frag 3'.            [                          ]  Ch. line 202\n    frag has: nim\n  ✓ Frag 4'.            [lu                        ]  Ch. line 203\n    Frag 5'.            [                          ]  Ch. line 204\n    frag has: lak\n    Frag 6'.            [                          ]  Ch. line 205\n    frag has: ra, tar\n  ✓ Frag 7'.            [ma                        ]  Ch. line 206\n    Frag 8'.            [                          ]  Ch. line 207\n    Frag 9'.            [                          ]  Ch. line 208\n    frag has: ti\n    Frag 1'.            [                          ]  Ch. line 209\n    Frag 2'.            [                          ]  Ch. line 210\n    frag has: mu\n    Frag 3'.            [                          ]  Ch. line 211\n  ✓ Frag 4'.            [mu, zi                    ]  Ch. line 212\n    Frag 5'.            [                          ]  Ch. line 213\n    Frag 6'.            [                          ]  Ch. line 214\n    frag has: mi\n  ✓ Frag 7'.            [ša₂                       ]  Ch. line 215\n  ✓ Frag 8'.            [su, us                    ]  Ch. line 216\n  ✓ Frag 9'.            [ra                        ]  Ch. line 217\n    Frag 10'.           [                          ]  Ch. line 218\n    frag has: lu",
+    "alt_positions": [
+      {
+        "lines": "46–64",
+        "score": 0.2727272727272727,
+        "consec": 3
+      },
+      {
+        "lines": "99–117",
+        "score": 0.2727272727272727,
+        "consec": 3
+      }
+    ],
+    "notes": "",
+    "refs": "unidentified.rn3551 "
+  },
+  {
+    "fragment_id": "K.19276",
+    "tablet": "X",
+    "description": "Uncertain. Neo-Assyrian.",
+    "already_known_gilgamesh": true,
+    "level": "HIGH",
+    "score": 0.4074074074074074,
+    "shared": 11,
+    "total": 27,
+    "consecutive": 3,
+    "frag_lines": 13,
+    "best_start": "67",
+    "best_end": "79",
+    "visual": "  VISUAL ALIGNMENT — Tablet X, lines 67–79\n  Score: 41% (11/27 tokens)\n  Consecutive matching lines: 3/13\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 67\n    Frag 2'.            [                          ]  Ch. line 68\n    frag has: dgiš, gim₂, maš\n  ✓ Frag 3'.            [ša₂                       ]  Ch. line 69\n    Frag 4'.            [                          ]  Ch. line 70\n    frag has: aš, maš, u₂\n  ✓ Frag 5'.            [ar, ri                    ]  Ch. line 71\n  ✓ Frag 6'.            [ana, ar₂, dgiš, gim₂, maš, mu]  Ch. line 72\n  ✓ Frag 7'.            [mi, na                    ]  Ch. line 73\n    Frag 8'.            [                          ]  Ch. line 74\n    Frag 9'.            [                          ]  Ch. line 75\n    Frag 1'.            [                          ]  Ch. line 76\n    frag has: ki\n    Frag 2'.            [                          ]  Ch. line 77\n    frag has: ga, gišeren, gištir, mu\n    Frag 3'.            [                          ]  Ch. line 78\n    frag has: ina\n    Frag 4'.            [                          ]  Ch. line 79",
+    "alt_positions": [
+      {
+        "lines": "87–99",
+        "score": 0.2962962962962963,
+        "consec": 3
+      },
+      {
+        "lines": "211–223",
+        "score": 0.2962962962962963,
+        "consec": 3
+      }
+    ],
+    "notes": "cf. K.19260, K.19267, K.19334",
+    "refs": "george bge t35.borgerkat kuyunjik ms zzrn117 kuyunjik ms zzrn117 bge 373-374 bge, 373-374 bge pl. 35 bge, pl. 35 cf. k.19260, k.19267, k.19334"
+  },
+  {
+    "fragment_id": "K.15679",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; from middle. letter. 6 lines of inscription, Late Bab",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.3888888888888889,
+    "shared": 7,
+    "total": 18,
+    "consecutive": 3,
+    "frag_lines": 6,
+    "best_start": "271",
+    "best_end": "276",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 271–276\n  Score: 39% (7/18 tokens)\n  Consecutive matching lines: 3/6\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 271\n  ✓ Frag 2'.            [la, nu, u₂                ]  Ch. line 272\n  ✓ Frag 3'.            [ka, na                    ]  Ch. line 273\n  ✓ Frag 4'.            [na, šu                    ]  Ch. line 274\n    Frag 5'.            [                          ]  Ch. line 275\n    frag has: dutu, ir, nu, sur, ur\n    Frag 6'.            [                          ]  Ch. line 276",
+    "alt_positions": [
+      {
+        "lines": "89–94",
+        "score": 0.3333333333333333,
+        "consec": 3
+      },
+      {
+        "lines": "83–88",
+        "score": 0.3888888888888889,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "ct0054 ct 54 321.borgerkat babylonian tablet, the babylonian archival texts letters (1009) babylonian letters to the king (681) letters to ashurbanipa"
+  },
+  {
+    "fragment_id": "Sm.464",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet, report, 21 + 4 lines of inscription, Late Babylonian.",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.38095238095238093,
+    "shared": 8,
+    "total": 21,
+    "consecutive": 3,
+    "frag_lines": 4,
+    "best_start": "213",
+    "best_end": "216",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 213–216\n  Score: 38% (8/21 tokens)\n  Consecutive matching lines: 3/4\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [ša₂                       ]  Ch. line 213\n  ✓ Frag 2'.            [ba, ma                    ]  Ch. line 214\n  ✓ Frag 3'.            [ma, mu, u₂                ]  Ch. line 215\n  ✓ Frag 4'.            [ma, pu                    ]  Ch. line 216",
+    "alt_positions": [
+      {
+        "lines": "1–4",
+        "score": 0.3333333333333333,
+        "consec": 3
+      },
+      {
+        "lines": "41–44",
+        "score": 0.3333333333333333,
+        "consec": 3
+      }
+    ],
+    "notes": "\"ganz verwaschen und kaum [?] mehr zu entziffern; babylonische Schrift, 21 + 4 Zeilen, beginnt nach ",
+    "refs": "“too poorly preserved to be copied”ct0054 babylonian tablet, the babylonian archival texts letters (1009) babylonian private letters (16)rn2766 \"ganz "
+  },
+  {
+    "fragment_id": "Rm.411",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet, 11 lines of inscription, Neo-Assyrian. Portion out of",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.3684210526315789,
+    "shared": 7,
+    "total": 19,
+    "consecutive": 3,
+    "frag_lines": 15,
+    "best_start": "241",
+    "best_end": "255",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 241–255\n  Score: 37% (7/19 tokens)\n  Consecutive matching lines: 3/15\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 241\n    Frag 2'.            [                          ]  Ch. line 242\n    Frag 3'.            [                          ]  Ch. line 243\n    Frag 4'.            [                          ]  Ch. line 244\n    frag has: nu\n    Frag 5'.            [                          ]  Ch. line 245\n    frag has: hu, ša₂\n    Frag 6'.            [                          ]  Ch. line 246\n    frag has: pa\n    Frag 7'.            [                          ]  Ch. line 247\n    frag has: mir\n    Frag 8'.            [                          ]  Ch. line 248\n    frag has: ina, sag\n  ✓ Frag 9'.            [du, ša₂                   ]  Ch. line 249\n    Frag 10'.           [                          ]  Ch. line 250\n    frag has: am, ki\n    Frag 11'.           [                          ]  Ch. line 251\n    frag has: hul\n  ✓ Frag 12'.           [meš, šu₂                  ]  Ch. line 252\n  ✓ Frag 13'.           [ma, ur                    ]  Ch. line 253\n  ✓ Frag 14'.           [ki                        ]  Ch. line 254\n    Frag 15'.           [                          ]  Ch. line 255",
+    "alt_positions": [
+      {
+        "lines": "242–256",
+        "score": 0.2631578947368421,
+        "consec": 3
+      },
+      {
+        "lines": "7–21",
+        "score": 0.21052631578947367,
+        "consec": 3
+      }
+    ],
+    "notes": "",
+    "refs": "{fwg ab 31.}borgerkat "
+  },
+  {
+    "fragment_id": "1902,0510.32",
+    "tablet": "VI",
+    "description": "Fragment of a clay tablet, 5 lines of inscription, Neo-Assyrian. Part of a legen",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.34782608695652173,
+    "shared": 8,
+    "total": 23,
+    "consecutive": 3,
+    "frag_lines": 6,
+    "best_start": "154",
+    "best_end": "159",
+    "visual": "  VISUAL ALIGNMENT — Tablet VI, lines 154–159\n  Score: 35% (8/23 tokens)\n  Consecutive matching lines: 3/6\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 154\n    Frag 2'.            [id, ma, na                ]  Ch. line 155\n  ✓ Frag 3'.            [lu, u₂                    ]  Ch. line 156\n  ✓ Frag 4'.            [ina, ki                   ]  Ch. line 157\n  ✓ Frag 5'.            [ri                        ]  Ch. line 158\n    Frag 6'.            [                          ]  Ch. line 159",
+    "alt_positions": [
+      {
+        "lines": "76–81",
+        "score": 0.30434782608695654,
+        "consec": 3
+      },
+      {
+        "lines": "153–158",
+        "score": 0.30434782608695654,
+        "consec": 3
+      }
+    ],
+    "notes": "",
+    "refs": "rn2604a bwl 176 und 185, t47. ct 34 18.borgerkat the ox and the horse ms grn432 the ox and the horse ms grn432 bwl 175-185 bwl, 175-185 bwl pl. 47 bwl"
+  },
+  {
+    "fragment_id": "BM.98741",
+    "tablet": "X",
+    "description": "Fragment of a clay tablet, 2 columns of inscription, Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.3333333333333333,
+    "shared": 7,
+    "total": 21,
+    "consecutive": 3,
+    "frag_lines": 11,
+    "best_start": "5",
+    "best_end": "15",
+    "visual": "  VISUAL ALIGNMENT — Tablet X, lines 5–15\n  Score: 33% (7/21 tokens)\n  Consecutive matching lines: 3/11\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 5\n    frag has: ir/sa/in\n    Frag 2'.            [                          ]  Ch. line 6\n    frag has: an/ti\n    Frag 3'.            [                          ]  Ch. line 7\n  ✓ Frag 1'.            [kar                       ]  Ch. line 8\n  ✓ Frag 2'.            [na                        ]  Ch. line 9\n  ✓ Frag 3'.            [na                        ]  Ch. line 10\n    Frag 4'.            [                          ]  Ch. line 11\n    frag has: iš, ul\n    Frag 5'.            [                          ]  Ch. line 12\n    frag has: lum, u₃\n  ✓ Frag 6'.            [an, ma, nu                ]  Ch. line 13\n    Frag 7'.            [                          ]  Ch. line 14\n    frag has: pid, tap, ul, ur₂\n  ✓ Frag 8'.            [bi                        ]  Ch. line 15",
+    "alt_positions": [
+      {
+        "lines": "87–97",
+        "score": 0.3333333333333333,
+        "consec": 3
+      },
+      {
+        "lines": "73–83",
+        "score": 0.23809523809523808,
+        "consec": 3
+      }
+    ],
+    "notes": "from Borger folio, not collated",
+    "refs": "from borger folio, not collated"
+  },
+  {
+    "fragment_id": "K.15404",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; from middle. letter (?) to the king. 9 lines of inscr",
+    "already_known_gilgamesh": false,
+    "level": "HIGH",
+    "score": 0.3181818181818182,
+    "shared": 7,
+    "total": 22,
+    "consecutive": 3,
+    "frag_lines": 9,
+    "best_start": "7",
+    "best_end": "15",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 7–15\n  Score: 32% (7/22 tokens)\n  Consecutive matching lines: 3/9\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 7\n    Frag 2'.            [na                        ]  Ch. line 8\n  ✓ Frag 3'.            [ni                        ]  Ch. line 9\n    Frag 4'.            [                          ]  Ch. line 10\n    frag has: dnin, gal, mu\n    Frag 5'.            [ša₂                       ]  Ch. line 11\n  ✓ Frag 6'.            [nu                        ]  Ch. line 12\n  ✓ Frag 7'.            [bu                        ]  Ch. line 13\n  ✓ Frag 8'.            [nu                        ]  Ch. line 14\n  ✓ Frag 9'.            [nu                        ]  Ch. line 15",
+    "alt_positions": [
+      {
+        "lines": "124–132-133a",
+        "score": 0.3181818181818182,
+        "consec": 3
+      },
+      {
+        "lines": "164–172",
+        "score": 0.2727272727272727,
+        "consec": 3
+      }
+    ],
+    "notes": "",
+    "refs": "ct0054 ct 54 315.borgerkat babylonian tablet, the babylonian archival texts letters (1009) babylonian letters to the king (681) letters to ashurbanipa"
+  },
+  {
+    "fragment_id": "K.12042",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet, 4 lines of inscription. Neo-Assyrian.",
+    "already_known_gilgamesh": true,
+    "level": "HIGH",
+    "score": 0.3157894736842105,
+    "shared": 6,
+    "total": 19,
+    "consecutive": 3,
+    "frag_lines": 6,
+    "best_start": "195",
+    "best_end": "200",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 195–200\n  Score: 32% (6/19 tokens)\n  Consecutive matching lines: 3/6\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1'.            [meš                       ]  Ch. line 195\n    Frag 2'.            [                          ]  Ch. line 196\n    frag has: in, ka, kal, nak, uzu\n  ✓ Frag 3'.            [ma, šu                    ]  Ch. line 197\n  ✓ Frag 4'.            [ma, šu                    ]  Ch. line 198\n  ✓ Frag 5'.            [bi                        ]  Ch. line 199\n    Frag 6'.            [                          ]  Ch. line 200\n    frag has: uq",
+    "alt_positions": [
+      {
+        "lines": "117–122",
+        "score": 0.2631578947368421,
+        "consec": 3
+      },
+      {
+        "lines": "261–266",
+        "score": 0.2631578947368421,
+        "consec": 3
+      }
+    ],
+    "notes": "Fable Ox and Horse? Gilgameš?",
+    "refs": "bwl 176 und 185, t47. {fwg a 136.}borgerkat the ascription of k.12042 (ms h) to ox and horse is, as recognized by lambert 1960a: 333, very provisional"
+  },
+  {
+    "fragment_id": "K.16131",
+    "tablet": "I",
+    "description": "Fragment of a clay tablet; letter. 15 lines of inscription, Late Babylonian.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.22580645161290322,
+    "shared": 7,
+    "total": 31,
+    "consecutive": 5,
+    "frag_lines": 23,
+    "best_start": "45",
+    "best_end": "67",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 45–67\n  Score: 23% (7/31 tokens)\n  Consecutive matching lines: 5/23\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 45\n  ✓ Frag 2'.            [u₂                        ]  Ch. line 46\n  ✓ Frag 3'.            [na                        ]  Ch. line 47\n    Frag 4'.            [                          ]  Ch. line 48\n    frag has: duh, hu\n    Frag 5'.            [                          ]  Ch. line 49\n    frag has: pi\n    Frag 6'.            [                          ]  Ch. line 50\n    frag has: ia\n    Frag 7'.            [                          ]  Ch. line 51\n    frag has: ki\n    Frag 8'.            [                          ]  Ch. line 52\n    Frag 9'.            [                          ]  Ch. line 53\n    frag has: ka, ni\n    Frag 10'.           [                          ]  Ch. line 54\n    frag has: ma\n    Frag 11'.           [                          ]  Ch. line 55\n    frag has: na, pi\n    Frag 12'.           [                          ]  Ch. line 56\n    frag has: bu, na\n    Frag 13'.           [                          ]  Ch. line 57\n    frag has: ina, uz\n    Frag 14'.           [                          ]  Ch. line 58\n    frag has: tu\n  ✓ Frag 15'.           [hi                        ]  Ch. line 59\n  ✓ Frag 16'.           [ki                        ]  Ch. line 60\n  ✓ Frag 1'.            [šu                        ]  Ch. line 61\n  ✓ Frag 2'.            [u₂                        ]  Ch. line 62\n  ✓ Frag 3'.            [ša₂                       ]  Ch. line 63\n    Frag 4'.            [                          ]  Ch. line 64\n    frag has: gab\n    Frag 5'.            [                          ]  Ch. line 65\n    frag has: di\n    Frag 6'.            [                          ]  Ch. line 66\n    Frag 1.             [                          ]  Ch. line 67\n    frag has: an, ia, is, li, na",
+    "alt_positions": [
+      {
+        "lines": "263–285",
+        "score": 0.22580645161290322,
+        "consec": 5
+      },
+      {
+        "lines": "114–136",
+        "score": 0.25806451612903225,
+        "consec": 4
+      }
+    ],
+    "notes": "",
+    "refs": "ct0054 ct 54 362.borgerkat babylonian tablet, the babylonian archival texts letters (1009) unidentified letters fragments (193)rn2766 texts possibly f"
+  },
+  {
+    "fragment_id": "BM.47977",
+    "tablet": "XI",
+    "description": "Incantation.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.26666666666666666,
+    "shared": 8,
+    "total": 30,
+    "consecutive": 4,
+    "frag_lines": 14,
+    "best_start": "200",
+    "best_end": "213",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 200–213\n  Score: 27% (8/30 tokens)\n  Consecutive matching lines: 4/14\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 200\n  ✓ Frag 2'.            [ia                        ]  Ch. line 201\n    Frag 3'.            [                          ]  Ch. line 202\n    frag has: da\n    Frag 4'.            [                          ]  Ch. line 203\n    frag has: be\n  ✓ Frag 5'.            [na                        ]  Ch. line 204\n  ✓ Frag 6'.            [meš                       ]  Ch. line 205\n  ✓ Frag 7'.            [ina, pi                   ]  Ch. line 206\n  ✓ Frag 8'.            [nu                        ]  Ch. line 207\n    Frag 9'.            [                          ]  Ch. line 208\n    frag has: genna\n    Frag 10'.           [                          ]  Ch. line 209\n    frag has: he, pi₂, te, uk, u₂\n  ✓ Frag 11'.           [bi                        ]  Ch. line 210\n    Frag 12'.           [šu₂                       ]  Ch. line 211\n    Frag 13'.           [                          ]  Ch. line 212\n    frag has: nu, u₂\n    Frag 14'.           [                          ]  Ch. line 213",
+    "alt_positions": [
+      {
+        "lines": "79–92",
+        "score": 0.36666666666666664,
+        "consec": 3
+      },
+      {
+        "lines": "4–17",
+        "score": 0.3333333333333333,
+        "consec": 3
+      }
+    ],
+    "notes": "",
+    "refs": "incantation.rn3551 "
+  },
+  {
+    "fragment_id": "K.19997",
+    "tablet": "XI",
+    "description": "Late Babylonian. Letter.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.35714285714285715,
+    "shared": 5,
+    "total": 14,
+    "consecutive": 3,
+    "frag_lines": 6,
+    "best_start": "319",
+    "best_end": "324",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 319–324\n  Score: 36% (5/14 tokens)\n  Consecutive matching lines: 3/6\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 319\n    frag has: be, li₂, lugal\n    Frag 2'.            [                          ]  Ch. line 320\n    frag has: ri\n  ✓ Frag 3'.            [bi, lib₃                  ]  Ch. line 321\n  ✓ Frag 4'.            [be, ša₂                   ]  Ch. line 322\n  ✓ Frag 5'.            [su                        ]  Ch. line 323\n    Frag 6'.            [                          ]  Ch. line 324\n    frag has: an",
+    "alt_positions": [
+      {
+        "lines": "65–70",
+        "score": 0.35714285714285715,
+        "consec": 2
+      },
+      {
+        "lines": "297–302",
+        "score": 0.2857142857142857,
+        "consec": 2
+      }
+    ],
+    "notes": "Bab.; letter",
+    "refs": "babylonian tablet, the babylonian archival texts letters (1009) babylonian letters to the king (681) addressee unknown (110)rn2766 bab.; letter"
+  },
+  {
+    "fragment_id": "K.15993",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; in sections. religious. 5 lines of inscription, Neo-A",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.3333333333333333,
+    "shared": 5,
+    "total": 15,
+    "consecutive": 3,
+    "frag_lines": 8,
+    "best_start": "178",
+    "best_end": "185",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 178–185\n  Score: 33% (5/15 tokens)\n  Consecutive matching lines: 3/8\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 178\n    Frag 2'.            [                          ]  Ch. line 179\n    frag has: da, num\n    Frag 3'.            [                          ]  Ch. line 180\n    frag has: d+en, lil₂\n  ✓ Frag 4'.            [de₂                       ]  Ch. line 181\n  ✓ Frag 5'.            [d+en, lil₂                ]  Ch. line 182\n  ✓ Frag 6'.            [dingir, meš               ]  Ch. line 183\n    Frag 7'.            [                          ]  Ch. line 184\n    frag has: im\n    Frag 8'.            [                          ]  Ch. line 185",
+    "alt_positions": [
+      {
+        "lines": "14–21",
+        "score": 0.26666666666666666,
+        "consec": 2
+      },
+      {
+        "lines": "39–46",
+        "score": 0.26666666666666666,
+        "consec": 2
+      }
+    ],
+    "notes": "compare Rm.261 etc.",
+    "refs": "wgl: vgl. ct 24 49 k 4349e.borgerkat rn1013ab ctl 2 633 ctl 2 n633 ctl 2 no. 633 ctl 2 nr. 633 ctl 2, 633 ctl 2, n633 ctl 2, no. 633 ctl 2, nr. 633 co"
+  },
+  {
+    "fragment_id": "K.15525",
+    "tablet": "I",
+    "description": "Fragment of a clay tablet; from middle. (?) mythological. 7 + 1 lines of inscrip",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.3333333333333333,
+    "shared": 5,
+    "total": 15,
+    "consecutive": 3,
+    "frag_lines": 7,
+    "best_start": "119",
+    "best_end": "125",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 119–125\n  Score: 33% (5/15 tokens)\n  Consecutive matching lines: 3/7\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 119\n    frag has: dx\n  ✓ Frag 2'.            [na                        ]  Ch. line 120\n  ✓ Frag 3'.            [lu, na                    ]  Ch. line 121\n  ✓ Frag 4'.            [na, ti                    ]  Ch. line 122\n    Frag 5'.            [                          ]  Ch. line 123\n    frag has: al, ka, ti\n    Frag 6'.            [                          ]  Ch. line 124\n    Frag 1'.            [                          ]  Ch. line 125\n    frag has: kuran.šar₂ki",
+    "alt_positions": [
+      {
+        "lines": "93–99",
+        "score": 0.4,
+        "consec": 2
+      },
+      {
+        "lines": "122–128",
+        "score": 0.4,
+        "consec": 2
+      }
+    ],
+    "notes": "double column ruling",
+    "refs": "sfs.rn2021 rn2604a ct 34 17.borgerkat **affiliation**: library — **type**: asb a (monumental) (?)asbcol ct 34 pl. 17 ct 34 pl. 17 ct 34 t17 ct 34 tf. "
+  },
+  {
+    "fragment_id": "K.7025",
+    "tablet": "VI",
+    "description": "Fragment of a clay tablet, 5 + 3 lines of inscription. Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.3333333333333333,
+    "shared": 5,
+    "total": 15,
+    "consecutive": 3,
+    "frag_lines": 10,
+    "best_start": "11",
+    "best_end": "20",
+    "visual": "  VISUAL ALIGNMENT — Tablet VI, lines 11–20\n  Score: 33% (5/15 tokens)\n  Consecutive matching lines: 3/10\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 11\n  ✓ Frag 2'.            [u₂                        ]  Ch. line 12\n  ✓ Frag 3'.            [ba                        ]  Ch. line 13\n  ✓ Frag 4'.            [bi, ina                   ]  Ch. line 14\n    Frag 5'.            [                          ]  Ch. line 15\n    frag has: ma, uh\n    Frag 6'.            [                          ]  Ch. line 16\n    frag has: ia, ti\n    Frag 1'.            [                          ]  Ch. line 17\n    Frag 2'.            [                          ]  Ch. line 18\n    frag has: na\n    Frag 3'.            [                          ]  Ch. line 19\n    frag has: mu, šu₂\n  ✓ Frag 4'.            [ka                        ]  Ch. line 20",
+    "alt_positions": [
+      {
+        "lines": "14–23",
+        "score": 0.3333333333333333,
+        "consec": 3
+      },
+      {
+        "lines": "137–146",
+        "score": 0.3333333333333333,
+        "consec": 3
+      }
+    ],
+    "notes": "",
+    "refs": ""
+  },
+  {
+    "fragment_id": "F.90",
+    "tablet": "I",
+    "description": "",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.3125,
+    "shared": 5,
+    "total": 16,
+    "consecutive": 3,
+    "frag_lines": 11,
+    "best_start": "8",
+    "best_end": "18",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 8–18\n  Score: 31% (5/16 tokens)\n  Consecutive matching lines: 3/11\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 8\n    frag has: ni\n    Frag 2'.            [                          ]  Ch. line 9\n    Frag 3'.            [                          ]  Ch. line 10\n    Frag 4'.            [                          ]  Ch. line 11\n    Frag 1'.            [                          ]  Ch. line 12\n    Frag 2'.            [                          ]  Ch. line 13\n    frag has: ana, di, ru\n  ✓ Frag 3'.            [lu                        ]  Ch. line 14\n  ✓ Frag 4'.            [tu, ul                    ]  Ch. line 15\n  ✓ Frag 5'.            [ru, ub                    ]  Ch. line 16\n    Frag 6'.            [                          ]  Ch. line 17\n    frag has: gi, na, ne₂\n    Frag 7'.            [                          ]  Ch. line 18",
+    "alt_positions": [
+      {
+        "lines": "114–124",
+        "score": 0.3125,
+        "consec": 2
+      },
+      {
+        "lines": "11–21",
+        "score": 0.25,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": ""
+  },
+  {
+    "fragment_id": "K.15969",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; prayers or incantations refers to Anu and Ea. 8 lines",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.29411764705882354,
+    "shared": 5,
+    "total": 17,
+    "consecutive": 3,
+    "frag_lines": 9,
+    "best_start": "37",
+    "best_end": "45",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 37–45\n  Score: 29% (5/17 tokens)\n  Consecutive matching lines: 3/9\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 37\n    frag has: ki\n  ✓ Frag 2'.            [nu                        ]  Ch. line 38\n  ✓ Frag 3'.            [an                        ]  Ch. line 39\n  ✓ Frag 4'.            [nu                        ]  Ch. line 40\n  ✓ Frag 5'.            [ina                       ]  Ch. line 41\n  ✓ Frag 6'.            [de₂                       ]  Ch. line 42\n    Frag 7'.            [                          ]  Ch. line 43\n    frag has: dingir, gal, meš\n    Frag 8'.            [                          ]  Ch. line 44\n    frag has: babbar, mul\n    Frag 9'.            [                          ]  Ch. line 45\n    frag has: an",
+    "alt_positions": [
+      {
+        "lines": "87–95",
+        "score": 0.29411764705882354,
+        "consec": 2
+      },
+      {
+        "lines": "112–120",
+        "score": 0.29411764705882354,
+        "consec": 2
+      }
+    ],
+    "notes": "Giskim Text / Organization of the universe [TM]",
+    "refs": "giskim text / organization of the universe [tm]"
+  },
+  {
+    "fragment_id": "BM.44306",
+    "tablet": "X",
+    "description": "Incantation.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.2857142857142857,
+    "shared": 6,
+    "total": 21,
+    "consecutive": 3,
+    "frag_lines": 10,
+    "best_start": "215",
+    "best_end": "224",
+    "visual": "  VISUAL ALIGNMENT — Tablet X, lines 215–224\n  Score: 29% (6/21 tokens)\n  Consecutive matching lines: 3/10\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 215\n    frag has: aš₂/i, u₂, šu\n  ✓ Frag 2'.            [ti                        ]  Ch. line 216\n    Frag 3'.            [u₂                        ]  Ch. line 217\n    Frag 4'.            [la                        ]  Ch. line 218\n    Frag 5'.            [                          ]  Ch. line 219\n    frag has: bat, ul\n    Frag 6'.            [                          ]  Ch. line 220\n  ✓ Frag 7'.            [u₂                        ]  Ch. line 221\n  ✓ Frag 8'.            [ia                        ]  Ch. line 222\n  ✓ Frag 9'.            [u₂                        ]  Ch. line 223\n    Frag 10'.           [                          ]  Ch. line 224",
+    "alt_positions": [
+      {
+        "lines": "257–266",
+        "score": 0.23809523809523808,
+        "consec": 3
+      },
+      {
+        "lines": "68–77",
+        "score": 0.19047619047619047,
+        "consec": 3
+      }
+    ],
+    "notes": "",
+    "refs": "incantation.rn3551 "
+  },
+  {
+    "fragment_id": "K.14632",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; from left side. letter, 7 lines of inscription, Neo-A",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.2857142857142857,
+    "shared": 4,
+    "total": 14,
+    "consecutive": 3,
+    "frag_lines": 7,
+    "best_start": "58",
+    "best_end": "64",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 58–64\n  Score: 29% (4/14 tokens)\n  Consecutive matching lines: 3/7\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 58\n    frag has: hi, ina, muh\n    Frag 2'.            [                          ]  Ch. line 59\n    frag has: gišx, ša\n    Frag 3'.            [                          ]  Ch. line 60\n    frag has: bi, ina, lib₃\n    Frag 4'.            [                          ]  Ch. line 61\n    frag has: mdiškur\n  ✓ Frag 5'.            [ap, ra                    ]  Ch. line 62\n  ✓ Frag 6'.            [ta                        ]  Ch. line 63\n  ✓ Frag 7'.            [u₂                        ]  Ch. line 64",
+    "alt_positions": [
+      {
+        "lines": "91–97",
+        "score": 0.2857142857142857,
+        "consec": 2
+      },
+      {
+        "lines": "119–125",
+        "score": 0.2857142857142857,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "ct0053 ct 53 555.borgerkat ct 53 555 ct 53 n555 ct 53 no. 555 ct 53 nr. 555 ct 53 pl. 136 n555 ct 53 pl. 136 n555 ct 53 pl. 136 no. 555 ct 53 pl. 136 "
+  },
+  {
+    "fragment_id": "K.15028",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; bottom edge. letter, 5 + 3 lines of inscription, Late",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.2777777777777778,
+    "shared": 5,
+    "total": 18,
+    "consecutive": 3,
+    "frag_lines": 8,
+    "best_start": "14",
+    "best_end": "21",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 14–21\n  Score: 28% (5/18 tokens)\n  Consecutive matching lines: 3/8\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1'.            [bi                        ]  Ch. line 14\n  ✓ Frag 2'.            [nu, šu₂                   ]  Ch. line 15\n  ✓ Frag 3'.            [nu, ra                    ]  Ch. line 16\n    Frag 1.             [                          ]  Ch. line 17\n    frag has: nimgir₂\n    Frag 2.             [                          ]  Ch. line 18\n    frag has: lu, meš\n    Frag 3.             [                          ]  Ch. line 19\n    frag has: i₃, li₂\n    Frag 4.             [                          ]  Ch. line 20\n    frag has: ra\n    Frag 5.             [                          ]  Ch. line 21\n    frag has: ka",
+    "alt_positions": [
+      {
+        "lines": "312–319",
+        "score": 0.2777777777777778,
+        "consec": 3
+      },
+      {
+        "lines": "163–170",
+        "score": 0.4444444444444444,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "ct0054 ct 54 284borgerkat babylonian tablet, the babylonian archival texts letters (1009) unidentified letters fragments (193)rn2766 texts possibly fr"
+  },
+  {
+    "fragment_id": "K.18028",
+    "tablet": "XI",
+    "description": "Uncertain. Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.2727272727272727,
+    "shared": 3,
+    "total": 11,
+    "consecutive": 3,
+    "frag_lines": 8,
+    "best_start": "175",
+    "best_end": "182",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 175–182\n  Score: 27% (3/11 tokens)\n  Consecutive matching lines: 3/8\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 175\n    Frag 2'.            [                          ]  Ch. line 176\n    frag has: lim, u₂, šat\n    Frag 3'.            [                          ]  Ch. line 177\n    frag has: par, ra, ul\n    Frag 4'.            [                          ]  Ch. line 178\n    frag has: ka, la\n  ✓ Frag 5'.            [man                       ]  Ch. line 179\n  ✓ Frag 6'.            [de                        ]  Ch. line 180\n  ✓ Frag 7'.            [pa                        ]  Ch. line 181\n    Frag 8'.            [                          ]  Ch. line 182",
+    "alt_positions": [
+      {
+        "lines": "111–118",
+        "score": 0.2727272727272727,
+        "consec": 2
+      },
+      {
+        "lines": "203–210",
+        "score": 0.2727272727272727,
+        "consec": 2
+      }
+    ],
+    "notes": "cf. K.18053",
+    "refs": "cf. k.18053"
+  },
+  {
+    "fragment_id": "K.15077",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; bottom left corner. letter, 6 + 5 lines of inscriptio",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.25925925925925924,
+    "shared": 7,
+    "total": 27,
+    "consecutive": 3,
+    "frag_lines": 18,
+    "best_start": "76",
+    "best_end": "93",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 76–93\n  Score: 26% (7/27 tokens)\n  Consecutive matching lines: 3/18\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 76\n    Frag 2'.            [                          ]  Ch. line 77\n  ✓ Frag 3'.            [ma                        ]  Ch. line 78\n    Frag 4'.            [                          ]  Ch. line 79\n    frag has: md+en/ag\n    Frag 5'.            [                          ]  Ch. line 80\n    frag has: u₃\n    Frag 6'.            [                          ]  Ch. line 81\n    frag has: ki\n    Frag 7'.            [                          ]  Ch. line 82\n    Frag 8'.            [                          ]  Ch. line 83\n    frag has: dx\n    Frag 9'.            [                          ]  Ch. line 84\n    frag has: ša₂\n    Frag 10'.           [                          ]  Ch. line 85\n    frag has: kur\n    Frag 11'.           [                          ]  Ch. line 86\n    frag has: man\n    Frag 1.             [                          ]  Ch. line 87\n    frag has: šal, šu, ṭa\n  ✓ Frag 2.             [u₂                        ]  Ch. line 88\n    Frag 3.             [                          ]  Ch. line 89\n    frag has: dingir, iš, meš\n  ✓ Frag 4.             [nu, u₂                    ]  Ch. line 90\n  ✓ Frag 5.             [li                        ]  Ch. line 91\n  ✓ Frag 6.             [bu, ša₂                   ]  Ch. line 92\n    Frag 7.             [                          ]  Ch. line 93",
+    "alt_positions": [
+      {
+        "lines": "153–170",
+        "score": 0.25925925925925924,
+        "consec": 3
+      },
+      {
+        "lines": "112–129",
+        "score": 0.37037037037037035,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "ct0054 ct 54 292.borgerkat babylonian tablet, the babylonian archival texts letters (1009) unidentified letters fragments (193)rn2766 rn205 texts poss"
+  },
+  {
+    "fragment_id": "BM.40035",
+    "tablet": "VII",
+    "description": "Incantation.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.4444444444444444,
+    "shared": 8,
+    "total": 18,
+    "consecutive": 2,
+    "frag_lines": 5,
+    "best_start": "199",
+    "best_end": "203",
+    "visual": "  VISUAL ALIGNMENT — Tablet VII, lines 199–203\n  Score: 44% (8/18 tokens)\n  Consecutive matching lines: 2/5\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1'.            [la                        ]  Ch. line 199\n    Frag 2'.            [hu                        ]  Ch. line 200\n  ✓ Frag 3'.            [dingir, gal, meš, ša₂     ]  Ch. line 201\n    Frag 4'.            [an, ta                    ]  Ch. line 202\n    Frag 5'.            [                          ]  Ch. line 203",
+    "alt_positions": [
+      {
+        "lines": "251–255",
+        "score": 0.3888888888888889,
+        "consec": 2
+      },
+      {
+        "lines": "184–188",
+        "score": 0.3333333333333333,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "incantation.rn3551 "
+  },
+  {
+    "fragment_id": "K.15172",
+    "tablet": "I",
+    "description": "Fragment of a clay tablet; from lower edge.historical, 2 lines of inscription, N",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.4375,
+    "shared": 7,
+    "total": 16,
+    "consecutive": 2,
+    "frag_lines": 4,
+    "best_start": "123",
+    "best_end": "126",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 123–126\n  Score: 44% (7/16 tokens)\n  Consecutive matching lines: 2/4\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [ša₂                       ]  Ch. line 123\n  ✓ Frag 1.             [it, ka, na, ta            ]  Ch. line 124\n  ✓ Frag 2.             [it, ti                    ]  Ch. line 125\n    Frag 3.             [                          ]  Ch. line 126",
+    "alt_positions": [
+      {
+        "lines": "150–153",
+        "score": 0.4375,
+        "consec": 2
+      },
+      {
+        "lines": "158–161",
+        "score": 0.375,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": ""
+  },
+  {
+    "fragment_id": "F.22",
+    "tablet": "II",
+    "description": "",
+    "already_known_gilgamesh": true,
+    "level": "MEDIUM",
+    "score": 0.4117647058823529,
+    "shared": 7,
+    "total": 17,
+    "consecutive": 2,
+    "frag_lines": 12,
+    "best_start": "223",
+    "best_end": "234",
+    "visual": "  VISUAL ALIGNMENT — Tablet II, lines 223–234\n  Score: 41% (7/17 tokens)\n  Consecutive matching lines: 2/12\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 223\n    frag has: e₂, kur\n    Frag 2'.            [                          ]  Ch. line 224\n    frag has: di, iš\n    Frag 3'.            [                          ]  Ch. line 225\n    Frag 4'.            [                          ]  Ch. line 226\n    frag has: di, iš, ri\n    Frag 5'.            [                          ]  Ch. line 227\n    frag has: ad, di\n    Frag 6'.            [                          ]  Ch. line 228\n    frag has: lu\n    Frag 7'.            [                          ]  Ch. line 229\n    Frag 1'.            [                          ]  Ch. line 230\n    Frag 2'.            [                          ]  Ch. line 231\n  ✓ Frag 3'.            [10, mi, na, ni            ]  Ch. line 232\n  ✓ Frag 4'.            [ka, pi, u₃                ]  Ch. line 233\n    Frag 5'.            [                          ]  Ch. line 234",
+    "alt_positions": [
+      {
+        "lines": "177–188",
+        "score": 0.29411764705882354,
+        "consec": 1
+      },
+      {
+        "lines": "214–223",
+        "score": 0.23529411764705882,
+        "consec": 1
+      }
+    ],
+    "notes": "Gilgameš?",
+    "refs": "gilgameš?"
+  },
+  {
+    "fragment_id": "HS.721",
+    "tablet": "I",
+    "description": "legal/administrative",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.4,
+    "shared": 4,
+    "total": 10,
+    "consecutive": 2,
+    "frag_lines": 4,
+    "best_start": "103",
+    "best_end": "106",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 103–106\n  Score: 40% (4/10 tokens)\n  Consecutive matching lines: 2/4\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 103\n  ✓ Frag 2'.            [nu, pu                    ]  Ch. line 104\n  ✓ Frag 3'.            [na, ti                    ]  Ch. line 105\n    Frag 4'.            [                          ]  Ch. line 106",
+    "alt_positions": [
+      {
+        "lines": "44–47",
+        "score": 0.5,
+        "consec": 1
+      },
+      {
+        "lines": "8–11",
+        "score": 0.3,
+        "consec": 1
+      }
+    ],
+    "notes": "",
+    "refs": "krueckmannneubabylonischerechtsund1933a tmh 2/3 277 tmh 2/3 n277 tmh 2/3 no. 277 tmh 2/3 nr. 277 tmh 2/3, 277 tmh 2/3, n277 tmh 2/3, no. 277 tmh 2/3, "
+  },
+  {
+    "fragment_id": "K.15615",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet; letter. 5 + 3 lines of inscription, Late Babylonian.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.36363636363636365,
+    "shared": 8,
+    "total": 22,
+    "consecutive": 2,
+    "frag_lines": 8,
+    "best_start": "229",
+    "best_end": "236",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 229–236\n  Score: 36% (8/22 tokens)\n  Consecutive matching lines: 2/8\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 229\n    frag has: na, ša₂\n  ✓ Frag 2'.            [bu                        ]  Ch. line 230\n  ✓ Frag 3'.            [mu, ša₂                   ]  Ch. line 231\n    Frag 4'.            [                          ]  Ch. line 232\n    frag has: at, ki, ta\n  ✓ Frag 5'.            [ta                        ]  Ch. line 233\n  ✓ Frag 1.             [ana, na                   ]  Ch. line 234\n  ✓ Frag 2.             [ma, um                    ]  Ch. line 235\n    Frag 3.             [                          ]  Ch. line 236\n    frag has: dx",
+    "alt_positions": [
+      {
+        "lines": "89–96",
+        "score": 0.3181818181818182,
+        "consec": 2
+      },
+      {
+        "lines": "217–224",
+        "score": 0.3181818181818182,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "ct0054 ct 54 318.borgerkat babylonian tablet, the babylonian archival texts letters (1009) unidentified letters fragments (193)rn2766 texts possibly f"
+  },
+  {
+    "fragment_id": "1891,0509.124",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet, 6 + 5 + 2 lines of inscription, Late Babylonian. Frag",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.36363636363636365,
+    "shared": 4,
+    "total": 11,
+    "consecutive": 2,
+    "frag_lines": 15,
+    "best_start": "190",
+    "best_end": "204",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 190–204\n  Score: 36% (4/11 tokens)\n  Consecutive matching lines: 2/15\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 190\n    Frag 2'.            [                          ]  Ch. line 191\n    Frag 3'.            [                          ]  Ch. line 192\n    frag has: gu\n    Frag 4'.            [                          ]  Ch. line 193\n    frag has: tu₂\n    Frag 5'.            [                          ]  Ch. line 194\n    frag has: du\n    Frag 6'.            [                          ]  Ch. line 195\n    Frag 7'.            [                          ]  Ch. line 196\n    Frag 1'.            [                          ]  Ch. line 197\n    Frag 2'.            [                          ]  Ch. line 198\n    Frag 3'.            [                          ]  Ch. line 199\n  ✓ Frag 4'.            [ia                        ]  Ch. line 200\n    Frag 5'.            [                          ]  Ch. line 201\n    frag has: u₂\n    Frag 6'.            [                          ]  Ch. line 202\n  ✓ Frag 1.             [me, na                    ]  Ch. line 203\n  ✓ Frag 2.             [mu                        ]  Ch. line 204",
+    "alt_positions": [
+      {
+        "lines": "13–27",
+        "score": 0.2727272727272727,
+        "consec": 2
+      },
+      {
+        "lines": "75–89",
+        "score": 0.2727272727272727,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "ct0054 ct 54 568.borgerkat babylonian tablet, the babylonian archival texts letters (1009) babylonian letters to the king (681) letters to sargon ii ("
+  },
+  {
+    "fragment_id": "K.17302",
+    "tablet": "I",
+    "description": "Omens in large, coarse script. Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.36363636363636365,
+    "shared": 4,
+    "total": 11,
+    "consecutive": 2,
+    "frag_lines": 12,
+    "best_start": "184",
+    "best_end": "195",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 184–195\n  Score: 36% (4/11 tokens)\n  Consecutive matching lines: 2/12\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 184\n    Frag 2'.            [                          ]  Ch. line 185\n    frag has: 15, kar, ša₂\n    Frag 3'.            [                          ]  Ch. line 186\n    frag has: e₃\n  ✓ Frag 4'.            [ša₂                       ]  Ch. line 187\n    Frag 5'.            [                          ]  Ch. line 188\n    Frag 6'.            [                          ]  Ch. line 189\n    Frag 1'.            [                          ]  Ch. line 190\n  ✓ Frag 2'.            [ugu, šu₂                  ]  Ch. line 191\n  ✓ Frag 3'.            [du₃                       ]  Ch. line 192\n    Frag 4'.            [                          ]  Ch. line 193\n    Frag 5'.            [                          ]  Ch. line 194\n    frag has: ga\n    Frag 6'.            [                          ]  Ch. line 195",
+    "alt_positions": [
+      {
+        "lines": "207–216",
+        "score": 0.36363636363636365,
+        "consec": 2
+      },
+      {
+        "lines": "189–200",
+        "score": 0.2727272727272727,
+        "consec": 2
+      }
+    ],
+    "notes": "Omens liver?\n\nBig coarse script",
+    "refs": "saa 4 p398, cf p398.borgerkat babylonian tablet, the divination corpus: library texts and divination reports, divination reports (289) oracle enquirie"
+  },
+  {
+    "fragment_id": "1881,0727.95",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet, 7 lines of inscription, Late Babylonian. Right half, ",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.34782608695652173,
+    "shared": 8,
+    "total": 23,
+    "consecutive": 2,
+    "frag_lines": 7,
+    "best_start": "101",
+    "best_end": "107",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 101–107\n  Score: 35% (8/23 tokens)\n  Consecutive matching lines: 2/7\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1'.            [meš, u₂                   ]  Ch. line 101\n    Frag 2'.            [na                        ]  Ch. line 102\n  ✓ Frag 3'.            [mi, ri                    ]  Ch. line 103\n  ✓ Frag 4'.            [pa, ti                    ]  Ch. line 104\n    Frag 5'.            [                          ]  Ch. line 105\n  ✓ Frag 1'.            [u₂                        ]  Ch. line 106\n    Frag 2'.            [                          ]  Ch. line 107\n    frag has: ir, kar",
+    "alt_positions": [
+      {
+        "lines": "124–130",
+        "score": 0.34782608695652173,
+        "consec": 2
+      },
+      {
+        "lines": "103–109",
+        "score": 0.30434782608695654,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "babylonian tablet, divination reports (18)rn2766 "
+  },
+  {
+    "fragment_id": "1891,0509.54",
+    "tablet": "XI",
+    "description": "Fragment of a clay tablet, 6 lines of inscription, Neo-Assyrian. Fragment of the",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.3333333333333333,
+    "shared": 5,
+    "total": 15,
+    "consecutive": 2,
+    "frag_lines": 8,
+    "best_start": "219",
+    "best_end": "226",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 219–226\n  Score: 33% (5/15 tokens)\n  Consecutive matching lines: 2/8\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 219\n    frag has: a/za, ne\n    Frag 2'.            [                          ]  Ch. line 220\n    frag has: ana, hi, ugu\n  ✓ Frag 3'.            [ina, šu₂                  ]  Ch. line 221\n  ✓ Frag 4'.            [it, ti                    ]  Ch. line 222\n    Frag 5'.            [                          ]  Ch. line 223\n    frag has: der₃, ra\n    Frag 6'.            [                          ]  Ch. line 224\n  ✓ Frag 7'.            [ku                        ]  Ch. line 225\n    Frag 8'.            [                          ]  Ch. line 226\n    frag has: pa",
+    "alt_positions": [
+      {
+        "lines": "221–228",
+        "score": 0.3333333333333333,
+        "consec": 2
+      },
+      {
+        "lines": "12–19",
+        "score": 0.26666666666666666,
+        "consec": 2
+      }
+    ],
+    "notes": "Erra V [PC]",
+    "refs": "+tk 91-5-9,240)borgerkat erra v [pc]"
+  },
+  {
+    "fragment_id": "1883,0118.826",
+    "tablet": "X",
+    "description": "Fragment of a clay tablet, letter, 10 lines of inscription, Late Babylonian. Fra",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.3333333333333333,
+    "shared": 6,
+    "total": 18,
+    "consecutive": 2,
+    "frag_lines": 7,
+    "best_start": "15",
+    "best_end": "21",
+    "visual": "  VISUAL ALIGNMENT — Tablet X, lines 15–21\n  Score: 33% (6/18 tokens)\n  Consecutive matching lines: 2/7\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 15\n  ✓ Frag 2'.            [u₂, šu₂                   ]  Ch. line 16\n  ✓ Frag 3'.            [u₂, za, šu                ]  Ch. line 17\n    Frag 4'.            [                          ]  Ch. line 18\n    frag has: it, ni, ti\n    Frag 5'.            [                          ]  Ch. line 19\n    frag has: lu, tu, u₂\n    Frag 6'.            [bi                        ]  Ch. line 20\n    Frag 7'.            [                          ]  Ch. line 21",
+    "alt_positions": [
+      {
+        "lines": "37–43",
+        "score": 0.2222222222222222,
+        "consec": 2
+      },
+      {
+        "lines": "275–281",
+        "score": 0.2222222222222222,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "ct0054 ct 54 546.borgerkat babylonian tablet, the babylonian archival texts letters (1009) unidentified letters fragments (193)rn2766 texts possibly f"
+  },
+  {
+    "fragment_id": "K.17554",
+    "tablet": "XI",
+    "description": "Omens? Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.2631578947368421,
+    "shared": 5,
+    "total": 19,
+    "consecutive": 2,
+    "frag_lines": 10,
+    "best_start": "128",
+    "best_end": "137",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 128–137\n  Score: 26% (5/19 tokens)\n  Consecutive matching lines: 2/10\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 128\n  ✓ Frag 2'.            [hu, me, u₂                ]  Ch. line 129\n  ✓ Frag 3'.            [bu                        ]  Ch. line 130\n    Frag 4'.            [                          ]  Ch. line 131\n    frag has: ibila\n    Frag 5'.            [                          ]  Ch. line 132-133a\n    frag has: kaskal\n    Frag 6'.            [                          ]  Ch. line 133b\n    frag has: nu, ti, šu₂\n  ✓ Frag 7'.            [pa                        ]  Ch. line 134\n    Frag 8'.            [                          ]  Ch. line 135\n    frag has: bi, iṣ, ka, pi₂, teš₂\n    Frag 9'.            [                          ]  Ch. line 136\n    frag has: an, ni\n    Frag 10'.           [                          ]  Ch. line 137",
+    "alt_positions": [
+      {
+        "lines": "108–117",
+        "score": 0.21052631578947367,
+        "consec": 2
+      },
+      {
+        "lines": "192–201",
+        "score": 0.3157894736842105,
+        "consec": 1
+      }
+    ],
+    "notes": "",
+    "refs": ""
+  },
+  {
+    "fragment_id": "K.19450",
+    "tablet": "V",
+    "description": "Literary/religious. Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.2631578947368421,
+    "shared": 5,
+    "total": 19,
+    "consecutive": 2,
+    "frag_lines": 6,
+    "best_start": "3",
+    "best_end": "8",
+    "visual": "  VISUAL ALIGNMENT — Tablet V, lines 3–8\n  Score: 26% (5/19 tokens)\n  Consecutive matching lines: 2/6\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 3\n    frag has: lu\n    Frag 2'.            [                          ]  Ch. line 4\n    frag has: u₂\n    Frag 3'.            [                          ]  Ch. line 5\n    frag has: du, me, ne\n  ✓ Frag 1.             [ma, u₂                    ]  Ch. line 6\n  ✓ Frag 2.             [dingir, meš               ]  Ch. line 7\n  ✓ Frag 3.             [ti                        ]  Ch. line 8",
+    "alt_positions": [
+      {
+        "lines": "197–202",
+        "score": 0.2631578947368421,
+        "consec": 2
+      },
+      {
+        "lines": "266–271",
+        "score": 0.2631578947368421,
+        "consec": 2
+      }
+    ],
+    "notes": "Small size tablet",
+    "refs": "small size tablet"
+  },
+  {
+    "fragment_id": "K.15069",
+    "tablet": "I",
+    "description": "Fragment of a clay tablet; from middle. historical ?, 4 lines of inscription, Ne",
+    "already_known_gilgamesh": false,
+    "level": "MEDIUM",
+    "score": 0.2222222222222222,
+    "shared": 2,
+    "total": 9,
+    "consecutive": 2,
+    "frag_lines": 5,
+    "best_start": "64",
+    "best_end": "68",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 64–68\n  Score: 22% (2/9 tokens)\n  Consecutive matching lines: 2/5\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1'.            [ki                        ]  Ch. line 64\n  ✓ Frag 2'.            [da                        ]  Ch. line 65\n    Frag 3'.            [                          ]  Ch. line 66\n    frag has: d+en, de₂, lil₂\n    Frag 4'.            [                          ]  Ch. line 67\n    frag has: piš, tu₄/geštin\n    Frag 5'.            [                          ]  Ch. line 68",
+    "alt_positions": [
+      {
+        "lines": "96–100",
+        "score": 0.2222222222222222,
+        "consec": 2
+      },
+      {
+        "lines": "97–101",
+        "score": 0.2222222222222222,
+        "consec": 2
+      }
+    ],
+    "notes": "Cf. Introduction to CH and Borger, Asarh. l.53",
+    "refs": "rn54 siehe biwa p338. unsicher.borgerkat biwa lobl 51 biwa, lobl 51 cf. introduction to ch and borger, asarh. l.53"
+  },
+  {
+    "fragment_id": "BM.38900",
+    "tablet": "XI",
+    "description": "Unidentified.",
+    "already_known_gilgamesh": false,
+    "level": "LOW",
+    "score": 0.1951219512195122,
+    "shared": 8,
+    "total": 41,
+    "consecutive": 3,
+    "frag_lines": 25,
+    "best_start": "152",
+    "best_end": "176",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 152–176\n  Score: 20% (8/41 tokens)\n  Consecutive matching lines: 3/25\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 152\n    Frag 2'.            [                          ]  Ch. line 153\n    frag has: dingir, meš\n    Frag 3'.            [                          ]  Ch. line 154\n    frag has: di₂, gi₃, ku\n  ✓ Frag 4'.            [ma, meš, ša₂              ]  Ch. line 155\n    Frag 5'.            [                          ]  Ch. line 156\n    frag has: an, ina\n    Frag 6'.            [                          ]  Ch. line 157\n    frag has: e₂, il₂, saĝ\n    Frag 7'.            [                          ]  Ch. line 158\n    Frag 8'.            [                          ]  Ch. line 159\n    Frag 9'.            [                          ]  Ch. line 160\n    frag has: mar.tu\n    Frag 10'.           [                          ]  Ch. line 161\n    frag has: kan/tu₄, mar.tu\n    Frag 11'.           [                          ]  Ch. line 162\n    frag has: ši\n  ✓ Frag 12'.           [meš                       ]  Ch. line 163\n  ✓ Frag 13'.           [šu₂                       ]  Ch. line 164\n  ✓ Frag 14'.           [nu                        ]  Ch. line 165\n    Frag 15'.           [                          ]  Ch. line 166\n    Frag 16'.           [                          ]  Ch. line 167\n    Frag 17'.           [                          ]  Ch. line 168\n    frag has: iš, kur\n    Frag 18'.           [                          ]  Ch. line 169\n    frag has: igi, ina, mu, un\n  ✓ Frag 19'.           [šu₂                       ]  Ch. line 170\n    Frag 20'.           [                          ]  Ch. line 171\n    frag has: din/hi\n    Frag 21'.           [                          ]  Ch. line 172\n    Frag 22'.           [                          ]  Ch. line 173\n    frag has: ba/ma, kur, uri\n  ✓ Frag 23'.           [ša₂                       ]  Ch. line 174\n    Frag 24'.           [                          ]  Ch. line 175\n    frag has: mu\n    Frag 25'.           [                          ]  Ch. line 176",
+    "alt_positions": [
+      {
+        "lines": "100–124",
+        "score": 0.14634146341463414,
+        "consec": 3
+      },
+      {
+        "lines": "3–27",
+        "score": 0.12195121951219512,
+        "consec": 3
+      }
+    ],
+    "notes": "",
+    "refs": "unidentified.rn3551 "
+  },
+  {
+    "fragment_id": "BM.39420",
+    "tablet": "III",
+    "description": "Bilingual incantation.",
+    "already_known_gilgamesh": false,
+    "level": "LOW",
+    "score": 0.1724137931034483,
+    "shared": 5,
+    "total": 29,
+    "consecutive": 3,
+    "frag_lines": 12,
+    "best_start": "51",
+    "best_end": "62",
+    "visual": "  VISUAL ALIGNMENT — Tablet III, lines 51–62\n  Score: 17% (5/29 tokens)\n  Consecutive matching lines: 3/12\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1.             [u₃                        ]  Ch. line 51\n  ✓ Frag 2.             [di                        ]  Ch. line 52\n  ✓ Frag 3.             [na, ru                    ]  Ch. line 53\n    Frag 4.             [ru                        ]  Ch. line 54\n    Frag 5.             [                          ]  Ch. line 55\n    frag has: ku, ru, ub\n    Frag 6.             [                          ]  Ch. line 56\n    frag has: ku, ru, ub\n    Frag 7.             [                          ]  Ch. line 57\n    frag has: ku, ru, ub\n    Frag 8.             [                          ]  Ch. line 58\n    Frag 9.             [                          ]  Ch. line 59\n    Frag 1'.            [                          ]  Ch. line 60\n    frag has: ša₂\n    Frag 2'.            [                          ]  Ch. line 61\n    frag has: ta/bit\n    Frag 3'.            [                          ]  Ch. line 62\n    frag has: bi",
+    "alt_positions": [
+      {
+        "lines": "35–46",
+        "score": 0.20689655172413793,
+        "consec": 2
+      },
+      {
+        "lines": "86–97",
+        "score": 0.1724137931034483,
+        "consec": 2
+      }
+    ],
+    "notes": "",
+    "refs": "bilingual incantation.rn3551 "
+  },
+  {
+    "fragment_id": "BM.37208",
+    "tablet": "XI",
+    "description": "Incantation.",
+    "already_known_gilgamesh": false,
+    "level": "LOW",
+    "score": 0.375,
+    "shared": 6,
+    "total": 16,
+    "consecutive": 1,
+    "frag_lines": 7,
+    "best_start": "10",
+    "best_end": "16",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 10–16\n  Score: 38% (6/16 tokens)\n  Consecutive matching lines: 1/7\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1.             [dingir, meš               ]  Ch. line 10\n    Frag 2.             [                          ]  Ch. line 11\n    Frag 1'.            [                          ]  Ch. line 12\n    Frag 2'.            [                          ]  Ch. line 13\n  ✓ Frag 3'.            [dingir, meš, na, ša₂      ]  Ch. line 14\n    Frag 4'.            [                          ]  Ch. line 15\n    frag has: aš/gal/me\n    Frag 5'.            [                          ]  Ch. line 16\n    frag has: nu₂",
+    "alt_positions": [
+      {
+        "lines": "125–131",
+        "score": 0.375,
+        "consec": 1
+      },
+      {
+        "lines": "165–171",
+        "score": 0.375,
+        "consec": 1
+      }
+    ],
+    "notes": "reverse described as going in a different direction [MJG], offset 90 degrees like MB school extracts",
+    "refs": "incantation.rn3551 reverse described as going in a different direction [mjg], offset 90 degrees like mb school extracts? yes!\n\ncf. bm.57532 r. 11 [fs]"
+  },
+  {
+    "fragment_id": "K.20178",
+    "tablet": "I",
+    "description": "Hymn or Neo-Assyrian royal inscription.",
+    "already_known_gilgamesh": false,
+    "level": "LOW",
+    "score": 0.3125,
+    "shared": 5,
+    "total": 16,
+    "consecutive": 1,
+    "frag_lines": 8,
+    "best_start": "28",
+    "best_end": "35",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 28–35\n  Score: 31% (5/16 tokens)\n  Consecutive matching lines: 1/8\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 28\n  ✓ Frag 2'.            [šu                        ]  Ch. line 29\n    Frag 3'.            [                          ]  Ch. line 30\n    frag has: har, mat, nap, sag.du, ṣal\n  ✓ Frag 4'.            [ni                        ]  Ch. line 31\n  ✓ Frag 5'.            [ku                        ]  Ch. line 32\n  ✓ Frag 6'.            [ri, šu₂                   ]  Ch. line 33\n    Frag 7'.            [                          ]  Ch. line 34\n    Frag 8'.            [                          ]  Ch. line 35",
+    "alt_positions": [
+      {
+        "lines": "42–49",
+        "score": 0.25,
+        "consec": 1
+      },
+      {
+        "lines": "60–67",
+        "score": 0.25,
+        "consec": 1
+      }
+    ],
+    "notes": "LA royal? // Marduk II? [WGL]",
+    "refs": "la royal? // marduk ii? [wgl]"
+  },
+  {
+    "fragment_id": "Sm.121",
+    "tablet": "XII",
+    "description": "Fragment of a clay tablet, 6 lines of inscription, Neo-Assyrian. Fragment out of",
+    "already_known_gilgamesh": false,
+    "level": "LOW",
+    "score": 0.29411764705882354,
+    "shared": 5,
+    "total": 17,
+    "consecutive": 1,
+    "frag_lines": 9,
+    "best_start": "7",
+    "best_end": "15",
+    "visual": "  VISUAL ALIGNMENT — Tablet XII, lines 7–15\n  Score: 29% (5/17 tokens)\n  Consecutive matching lines: 1/9\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 7\n    Frag 2'.            [                          ]  Ch. line 8\n    frag has: šu₂\n    Frag 3'.            [                          ]  Ch. line 9\n    Frag 4'.            [                          ]  Ch. line 10\n    frag has: bi, ra\n  ✓ Frag 5'.            [na                        ]  Ch. line 11\n  ✓ Frag 6'.            [ia₂, na                   ]  Ch. line 12\n    Frag 7'.            [                          ]  Ch. line 13\n    frag has: be, li₂\n    Frag 8'.            [                          ]  Ch. line 14\n    frag has: nu, ša\n  ✓ Frag 9'.            [bu, ša                    ]  Ch. line 15",
+    "alt_positions": [
+      {
+        "lines": "99–107",
+        "score": 0.29411764705882354,
+        "consec": 1
+      },
+      {
+        "lines": "145–153",
+        "score": 0.29411764705882354,
+        "consec": 1
+      }
+    ],
+    "notes": "",
+    "refs": "ct0053 ct 53 810.borgerkat saa_23 ct 53 810 ct 53 n810 ct 53 no. 810 ct 53 nr. 810 ct 53 pl. 176 n810 ct 53 pl. 176 n810 ct 53 pl. 176 no. 810 ct 53 p"
+  },
+  {
+    "fragment_id": "K.6489",
+    "tablet": "I",
+    "description": "Fragment of a clay tablet, 8 lines of inscription. Neo-Assyrian.",
+    "already_known_gilgamesh": false,
+    "level": "LOW",
+    "score": 0.2777777777777778,
+    "shared": 5,
+    "total": 18,
+    "consecutive": 1,
+    "frag_lines": 9,
+    "best_start": "179",
+    "best_end": "187",
+    "visual": "  VISUAL ALIGNMENT — Tablet I, lines 179–187\n  Score: 28% (5/18 tokens)\n  Consecutive matching lines: 1/9\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n    Frag 1'.            [                          ]  Ch. line 179\n    frag has: mul\n    Frag 2'.            [                          ]  Ch. line 180\n    frag has: ab/nab/ad/mul\n  ✓ Frag 3'.            [ki, ma                    ]  Ch. line 181\n    Frag 4'.            [                          ]  Ch. line 182\n    frag has: u₄.30.kam\n  ✓ Frag 5'.            [šu                        ]  Ch. line 183\n  ✓ Frag 6'.            [ša                        ]  Ch. line 184\n    Frag 7'.            [                          ]  Ch. line 185\n    frag has: lu, tu₂, u₃\n  ✓ Frag 8'.            [di                        ]  Ch. line 186\n    Frag 9'.            [                          ]  Ch. line 187\n    frag has: kar",
+    "alt_positions": [
+      {
+        "lines": "270–278",
+        "score": 0.2777777777777778,
+        "consec": 1
+      },
+      {
+        "lines": "3–11",
+        "score": 0.2222222222222222,
+        "consec": 1
+      }
+    ],
+    "notes": "",
+    "refs": ""
+  },
+  {
+    "fragment_id": "IM.61312",
+    "tablet": "XI",
+    "description": "",
+    "already_known_gilgamesh": false,
+    "level": "LOW",
+    "score": 0.2727272727272727,
+    "shared": 3,
+    "total": 11,
+    "consecutive": 1,
+    "frag_lines": 5,
+    "best_start": "17",
+    "best_end": "21",
+    "visual": "  VISUAL ALIGNMENT — Tablet XI, lines 17–21\n  Score: 27% (3/11 tokens)\n  Consecutive matching lines: 1/5\n\n  Fragment Line        Shared Tokens                  Chapter Line\n  ——————————————————   ————————————————————————————   ——————————————————\n  ✓ Frag 1.             [dnin, urta                ]  Ch. line 17\n    Frag 2.             [la                        ]  Ch. line 18\n    Frag 3.             [                          ]  Ch. line 19\n    frag has: den, lil₂\n    Frag 4.             [                          ]  Ch. line 20\n    frag has: ensi₂, gal\n    Frag 5.             [                          ]  Ch. line 21",
+    "alt_positions": [
+      {
+        "lines": "14–18",
+        "score": 0.18181818181818182,
+        "consec": 1
+      },
+      {
+        "lines": "37–41",
+        "score": 0.18181818181818182,
+        "consec": 1
+      }
+    ],
+    "notes": "",
+    "refs": ""
+  }
+]

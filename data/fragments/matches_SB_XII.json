@@ -1,0 +1,1952 @@
+[
+  {
+    "fragment_id": "K.21372",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.21039",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.18828",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.19438",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.19437",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "K.9552",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20449",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20474",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "2025,6001.3",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "BM.128092",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21093",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "Sm.476",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.18881",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.22198",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22193",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.121047",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21333",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "IM.124479.C",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "Sp-III.888",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.23111",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.15758",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "IM.124486.I",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.22980",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.98640",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "BM.98685",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "IM.124607.Q",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21495",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22615",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.22202",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.98837",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21142",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21166",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.98774",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.21625",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23097",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "BM.72099",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.16229",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "1880,1112.2177",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23083",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "1880,1112.2196",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21154",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "Sm.1602",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "Sm.834",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.21460",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21158",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "1880,1112.2210",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.21165",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23066",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.23279",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.23046",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.21643",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23040",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23019",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "Sm.441",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.7675",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "Sm.1576",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.7710",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.23076",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.18969",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.20456",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20423",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23039",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.18707",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "Sm.1285",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "1880,0617.2716",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.18240",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "BM.99373",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20683",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20698",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20688",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 2
+  },
+  {
+    "fragment_id": "K.18332",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21788",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20878",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22916",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.21799",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "IM.124607.J",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22258",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.22257",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.18262",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22899",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "BM.99297",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22826",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.22785",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22598",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.22255",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.21754",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "SU-1951.18.B",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.22611",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.19663",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22606",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.20812",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.43032",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20797",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "1883,0118.818",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.99311",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.99302",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "BM.98804",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "1881,0728.334",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "BM.98830",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.98773",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 2
+  },
+  {
+    "fragment_id": "K.20934",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20880",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20597",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.98810",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.21347",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "U.21386",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.98827",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20231",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21453",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.17788",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22949",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22259",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20678",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.17810",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "Sm.595",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.14929",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22937",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20938",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22213",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20626",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20651",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "BM.99300",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20859",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21642",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.121131.L",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.18401",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.21335",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22620",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.23034",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23047",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "BM.45998.B",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "1876,1117.2667",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20230",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.19180",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.23082",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.23120",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.22364",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "Sm.1774",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.21256",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20205",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21365",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21373",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23020",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "1880,0617.2727",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "1876,1117.2633",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.23005",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.23176",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "Sm.1698",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20293",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.5783",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "1880,0617.2706",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.20236",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21348",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20183",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.20224",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.16519",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.21327",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "1876,1117.2654",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "U.7770.A",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21323",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "K.20209",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "1876,1117.2651",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 2
+  },
+  {
+    "fragment_id": "K.21264",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "1876,1117.2677",
+    "tablet": "XII",
+    "score": 1.0,
+    "overlap_size": 1
+  },
+  {
+    "fragment_id": "K.21846",
+    "tablet": "XII",
+    "score": 0.9523809523809523,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.18955",
+    "tablet": "XII",
+    "score": 0.9166666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.19668",
+    "tablet": "XII",
+    "score": 0.875,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.19317",
+    "tablet": "XII",
+    "score": 0.875,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "BM.44079",
+    "tablet": "XII",
+    "score": 0.8461538461538461,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "1881,1103.1973",
+    "tablet": "XII",
+    "score": 0.8214285714285714,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "K.20841",
+    "tablet": "XII",
+    "score": 0.8163265306122449,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "K.22097",
+    "tablet": "XII",
+    "score": 0.8148148148148148,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.18634",
+    "tablet": "XII",
+    "score": 0.8125,
+    "overlap_size": 11
+  },
+  {
+    "fragment_id": "K.23025",
+    "tablet": "XII",
+    "score": 0.8076923076923077,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.22941",
+    "tablet": "XII",
+    "score": 0.803030303030303,
+    "overlap_size": 14
+  },
+  {
+    "fragment_id": "BM.44420",
+    "tablet": "XII",
+    "score": 0.7777777777777778,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "BM.39499",
+    "tablet": "XII",
+    "score": 0.75,
+    "overlap_size": 3
+  },
+  {
+    "fragment_id": "1884,0211.650",
+    "tablet": "XII",
+    "score": 0.75,
+    "overlap_size": 11
+  },
+  {
+    "fragment_id": "K.18519",
+    "tablet": "XII",
+    "score": 0.74,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "U.21234",
+    "tablet": "XII",
+    "score": 0.7291666666666666,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.19990",
+    "tablet": "XII",
+    "score": 0.717391304347826,
+    "overlap_size": 13
+  },
+  {
+    "fragment_id": "K.16142",
+    "tablet": "XII",
+    "score": 0.7142857142857143,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.21956",
+    "tablet": "XII",
+    "score": 0.7142857142857143,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.20641",
+    "tablet": "XII",
+    "score": 0.7142857142857143,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.19166",
+    "tablet": "XII",
+    "score": 0.7,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.18924",
+    "tablet": "XII",
+    "score": 0.6923076923076923,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.19300",
+    "tablet": "XII",
+    "score": 0.6923076923076923,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "IM.124470.B",
+    "tablet": "XII",
+    "score": 0.6923076923076923,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.21610",
+    "tablet": "XII",
+    "score": 0.6923076923076923,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "BM.98828",
+    "tablet": "XII",
+    "score": 0.6904761904761905,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.18118",
+    "tablet": "XII",
+    "score": 0.6785714285714286,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.22141",
+    "tablet": "XII",
+    "score": 0.6764705882352942,
+    "overlap_size": 15
+  },
+  {
+    "fragment_id": "K.18577",
+    "tablet": "XII",
+    "score": 0.675,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.21574",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.19186",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.21346",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 2
+  },
+  {
+    "fragment_id": "K.20450",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.21503",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 2
+  },
+  {
+    "fragment_id": "K.18338",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "1881,1103.2085",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.21784",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "1883,0118.894",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.18033",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.21696",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.17755",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "IM.124488.G",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 2
+  },
+  {
+    "fragment_id": "K.23104",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 2
+  },
+  {
+    "fragment_id": "Sm.722",
+    "tablet": "XII",
+    "score": 0.6666666666666666,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.19146",
+    "tablet": "XII",
+    "score": 0.6538461538461539,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.7362",
+    "tablet": "XII",
+    "score": 0.6507936507936508,
+    "overlap_size": 13
+  },
+  {
+    "fragment_id": "K.20116",
+    "tablet": "XII",
+    "score": 0.6481481481481481,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "ND.5553.G",
+    "tablet": "XII",
+    "score": 0.6428571428571429,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.21712",
+    "tablet": "XII",
+    "score": 0.64,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.19868",
+    "tablet": "XII",
+    "score": 0.64,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.19770",
+    "tablet": "XII",
+    "score": 0.6363636363636364,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "Sm.1769",
+    "tablet": "XII",
+    "score": 0.6363636363636364,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.21468",
+    "tablet": "XII",
+    "score": 0.631578947368421,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.20647",
+    "tablet": "XII",
+    "score": 0.6176470588235294,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.21769",
+    "tablet": "XII",
+    "score": 0.6176470588235294,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.21541",
+    "tablet": "XII",
+    "score": 0.6176470588235294,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.22220",
+    "tablet": "XII",
+    "score": 0.6170212765957447,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "K.19144",
+    "tablet": "XII",
+    "score": 0.6153846153846154,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.21123",
+    "tablet": "XII",
+    "score": 0.6153846153846154,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.17796",
+    "tablet": "XII",
+    "score": 0.6046511627906976,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "Sp.706",
+    "tablet": "XII",
+    "score": 0.6,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.19756",
+    "tablet": "XII",
+    "score": 0.6,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.15676",
+    "tablet": "XII",
+    "score": 0.59375,
+    "overlap_size": 15
+  },
+  {
+    "fragment_id": "Sm.1726",
+    "tablet": "XII",
+    "score": 0.5853658536585366,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.23116",
+    "tablet": "XII",
+    "score": 0.5833333333333334,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.10897",
+    "tablet": "XII",
+    "score": 0.5833333333333334,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "Sp-III.880",
+    "tablet": "XII",
+    "score": 0.5833333333333334,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "Sm.1690",
+    "tablet": "XII",
+    "score": 0.5833333333333334,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.19000",
+    "tablet": "XII",
+    "score": 0.5833333333333334,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.18988",
+    "tablet": "XII",
+    "score": 0.5833333333333334,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "1880,0617.2715",
+    "tablet": "XII",
+    "score": 0.5833333333333334,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.16192",
+    "tablet": "XII",
+    "score": 0.5813953488372093,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.21561",
+    "tablet": "XII",
+    "score": 0.5806451612903226,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "Sm.606",
+    "tablet": "XII",
+    "score": 0.5806451612903226,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "BM.39233",
+    "tablet": "XII",
+    "score": 0.5806451612903226,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "K.7657",
+    "tablet": "XII",
+    "score": 0.578125,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "K.19238",
+    "tablet": "XII",
+    "score": 0.578125,
+    "overlap_size": 16
+  },
+  {
+    "fragment_id": "K.20631",
+    "tablet": "XII",
+    "score": 0.575,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "K.7724",
+    "tablet": "XII",
+    "score": 0.5714285714285714,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.17160",
+    "tablet": "XII",
+    "score": 0.5714285714285714,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.18697",
+    "tablet": "XII",
+    "score": 0.5714285714285714,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "1880,0617.2073",
+    "tablet": "XII",
+    "score": 0.5714285714285714,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.19233",
+    "tablet": "XII",
+    "score": 0.5714285714285714,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.18265",
+    "tablet": "XII",
+    "score": 0.5714285714285714,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.21405",
+    "tablet": "XII",
+    "score": 0.5714285714285714,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.21494",
+    "tablet": "XII",
+    "score": 0.5714285714285714,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.18005",
+    "tablet": "XII",
+    "score": 0.5686274509803921,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "K.21480",
+    "tablet": "XII",
+    "score": 0.5666666666666667,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.18889",
+    "tablet": "XII",
+    "score": 0.5666666666666667,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "1881,1103.1970",
+    "tablet": "XII",
+    "score": 0.5666666666666667,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.19125",
+    "tablet": "XII",
+    "score": 0.5657894736842105,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "HS.2760.S",
+    "tablet": "XII",
+    "score": 0.5645161290322581,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "K.21716",
+    "tablet": "XII",
+    "score": 0.5636363636363636,
+    "overlap_size": 11
+  },
+  {
+    "fragment_id": "K.18673",
+    "tablet": "XII",
+    "score": 0.5632183908045977,
+    "overlap_size": 15
+  },
+  {
+    "fragment_id": "K.18405",
+    "tablet": "XII",
+    "score": 0.56,
+    "overlap_size": 11
+  },
+  {
+    "fragment_id": "K.20789",
+    "tablet": "XII",
+    "score": 0.5555555555555556,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.22244",
+    "tablet": "XII",
+    "score": 0.5555555555555556,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "N.7146",
+    "tablet": "XII",
+    "score": 0.5555555555555556,
+    "overlap_size": 14
+  },
+  {
+    "fragment_id": "K.22632",
+    "tablet": "XII",
+    "score": 0.5555555555555556,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "W.15016.BC",
+    "tablet": "XII",
+    "score": 0.5555555555555556,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.20219",
+    "tablet": "XII",
+    "score": 0.5555555555555556,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.23275",
+    "tablet": "XII",
+    "score": 0.5510204081632653,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.21771",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.21233",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "Sm.1169",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "IM.52246",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.5537",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.21709",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.21301",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.18520",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.20741",
+    "tablet": "XII",
+    "score": 0.55,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "BM.121131.M",
+    "tablet": "XII",
+    "score": 0.5454545454545454,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "BM.98696",
+    "tablet": "XII",
+    "score": 0.5416666666666666,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "Sp-III.897",
+    "tablet": "XII",
+    "score": 0.5384615384615384,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.15611",
+    "tablet": "XII",
+    "score": 0.5333333333333333,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.7448",
+    "tablet": "XII",
+    "score": 0.5333333333333333,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.23110",
+    "tablet": "XII",
+    "score": 0.5333333333333333,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "Sm.1967",
+    "tablet": "XII",
+    "score": 0.5303030303030303,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "K.21548",
+    "tablet": "XII",
+    "score": 0.5294117647058824,
+    "overlap_size": 6
+  },
+  {
+    "fragment_id": "K.23027",
+    "tablet": "XII",
+    "score": 0.5263157894736842,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "Sm.1181",
+    "tablet": "XII",
+    "score": 0.5263157894736842,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.22951",
+    "tablet": "XII",
+    "score": 0.5238095238095238,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "SU-1951.213",
+    "tablet": "XII",
+    "score": 0.5238095238095238,
+    "overlap_size": 5
+  },
+  {
+    "fragment_id": "K.18672",
+    "tablet": "XII",
+    "score": 0.5225225225225225,
+    "overlap_size": 16
+  },
+  {
+    "fragment_id": "K.18730",
+    "tablet": "XII",
+    "score": 0.5217391304347826,
+    "overlap_size": 10
+  },
+  {
+    "fragment_id": "K.16484",
+    "tablet": "XII",
+    "score": 0.52,
+    "overlap_size": 18
+  },
+  {
+    "fragment_id": "K.16580",
+    "tablet": "XII",
+    "score": 0.5185185185185185,
+    "overlap_size": 8
+  },
+  {
+    "fragment_id": "K.18789",
+    "tablet": "XII",
+    "score": 0.5185185185185185,
+    "overlap_size": 14
+  },
+  {
+    "fragment_id": "F.16",
+    "tablet": "XII",
+    "score": 0.5180722891566265,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "K.20971",
+    "tablet": "XII",
+    "score": 0.5178571428571429,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "K.21991",
+    "tablet": "XII",
+    "score": 0.5172413793103449,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "K.21920",
+    "tablet": "XII",
+    "score": 0.5151515151515151,
+    "overlap_size": 17
+  },
+  {
+    "fragment_id": "1876,1117.2693",
+    "tablet": "XII",
+    "score": 0.5142857142857142,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "Sm.1422",
+    "tablet": "XII",
+    "score": 0.5138888888888888,
+    "overlap_size": 12
+  },
+  {
+    "fragment_id": "IM.135445",
+    "tablet": "XII",
+    "score": 0.5137614678899083,
+    "overlap_size": 19
+  },
+  {
+    "fragment_id": "Sp.701",
+    "tablet": "XII",
+    "score": 0.5130434782608696,
+    "overlap_size": 20
+  },
+  {
+    "fragment_id": "Sm.121",
+    "tablet": "XII",
+    "score": 0.5123152709359606,
+    "overlap_size": 34
+  },
+  {
+    "fragment_id": "K.5646",
+    "tablet": "XII",
+    "score": 0.5111111111111111,
+    "overlap_size": 11
+  },
+  {
+    "fragment_id": "K.21172",
+    "tablet": "XII",
+    "score": 0.5111111111111111,
+    "overlap_size": 9
+  },
+  {
+    "fragment_id": "K.16954",
+    "tablet": "XII",
+    "score": 0.5068493150684932,
+    "overlap_size": 14
+  },
+  {
+    "fragment_id": "K.16117",
+    "tablet": "XII",
+    "score": 0.5047619047619047,
+    "overlap_size": 19
+  },
+  {
+    "fragment_id": "K.18453",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "1883,0118.859",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.20177",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.21275",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.22830",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.22897",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.21194",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 13
+  },
+  {
+    "fragment_id": "K.20592",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.20873",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.19048",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "1876,1117.2669",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "BM.98915",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.5818",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.21490",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 2
+  },
+  {
+    "fragment_id": "1876,1117.2645",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 11
+  },
+  {
+    "fragment_id": "K.18542",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.23090",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 7
+  },
+  {
+    "fragment_id": "K.21110",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.18315",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  },
+  {
+    "fragment_id": "K.19376",
+    "tablet": "XII",
+    "score": 0.5,
+    "overlap_size": 4
+  }
+]

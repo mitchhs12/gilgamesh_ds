@@ -1,0 +1,996 @@
+{
+  "genre": "L",
+  "category": 1,
+  "index": 4,
+  "name": "Poem of Gilgameš",
+  "hasDoi": true,
+  "numberOfVerses": 2400,
+  "approximateVerses": false,
+  "intro": "The *Epic of Gilgamesh* is the best-known ancient Mesopotamian text. According to the Mesopotamian tradition, Gilgameš was a king of Uruk who lived in the first half of the third millennium BC. It is unknown whether he was a historical figure; in any case, he was deified by the mid-third millennium BC.  \nThe most elaborate poem narrating the exploits of Gilgameš is the first-millennium version, traditionally referred to as “canonical” and attributed to an elusive figure called Sîn-lēqi-unninni. In this recension most of the episodes known in older versions are woven into a narrative framework in which king Gilgameš, confronted with mortality for the first time on the death of his friend, Enkidu, embarks on a series of adventures to achieve immortality, but fails and returns empty-handed to Uruk. This “canonical” version is known from some 75 manuscripts, the oldest from eighth-century BCE Assyria, the latest from second-century BCE Babylonia.  \nThe earliest tales about Gilgameš are represented by five Sumerian stories, possibly written at the end of the third millennium BCE, known in manuscripts from ca. 18ᵗʰ c. BCE. The Akkadian versions of this period are very miscellaneous, but the episodes they narrate, often overlapping with each other, have counterparts in the first-millennium recension, and in general seem compatible with its plot. In the second half of the second millennium BCE the *Epic* was at the peak of its popularity, and was exported to scribal centers in Anatolia (Ḫattuša), Syria (Emar, Ugarit), and Palestine (Megiddo), and translated into Hittite and Hurrian. However, in Mesopotamia proper only a few fragments of the *Epic* are known, many of them school tablets. In the first millennium, *Gilgameš* was only rarely copied on school manuscripts or cited in learned commentaries: the universal message it contains may have been at odds with the more local interests of scribal education of the period.  \nThe monumental edition of A. R. George (2003), the first of the *Epic* in over 70 years, brought *Gilgameš* into the new millennium. The eBL edition incorporates all discoveries since then, both large and small.",
+  "chapters": [
+    {
+      "stage": "Standard Babylonian",
+      "name": "I",
+      "uncertainFragments": [
+        {
+          "museumNumber": {
+            "prefix": "Sm",
+            "number": "1754",
+            "suffix": ""
+          }
+        },
+        {
+          "museumNumber": {
+            "prefix": "K",
+            "number": "16024",
+            "suffix": ""
+          }
+        }
+      ],
+      "title": [
+        {
+          "text": "[He Who Saw The Deep, The] Foundation Of The Country",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "II",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[Enkidu] Was Sitting Before Her, […] …",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "III",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘[Come Back In Safety] To [The Quay Of] Uruk!",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "IV",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[At Twenty] Leagues They Broke Bread",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "V",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "They Stood ",
+          "type": "StringPart"
+        },
+        {
+          "text": "Marvelling",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": " At The Forest",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "VI",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "He Washed His Matted Hair, He Cleaned His Equipment",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "VII",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘My Friend, For What Reason Were The Great Gods Taking Counsel?’",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "VIII",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "At The Very First Light Of Dawn",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "IX",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "For His Friend Enkidu Gilgameš",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "X",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "Šiduri Was An Ale-Wife Who Lived By The Sea-Shore",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "XI",
+      "uncertainFragments": [
+        {
+          "museumNumber": {
+            "prefix": "K",
+            "number": "16024",
+            "suffix": ""
+          }
+        }
+      ],
+      "title": [
+        {
+          "text": "Gilgameš Spoke To Him, To Ūta-Napišti The Far-Away",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Standard Babylonian",
+      "name": "XII",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "“Today, Had I Only Left The Ball In The Carpenter’s Workshop!",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "II",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "Gilgameš Arose To Reveal A Dream",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "III",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘[…] ",
+          "type": "StringPart"
+        },
+        {
+          "text": "Is Gripped",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": ", ",
+          "type": "StringPart"
+        },
+        {
+          "text": "My Friend",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": ", The Body ",
+          "type": "StringPart"
+        },
+        {
+          "text": "Palpitates",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": "",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "UM",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘[Why, My Friend, Did Your] Eyes [Brim With Tears,]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "Schøyen₁",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘[",
+          "type": "StringPart"
+        },
+        {
+          "text": "I",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": "] ",
+          "type": "StringPart"
+        },
+        {
+          "text": "Have Acquired A Friend, The Counsellor",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": " [",
+          "type": "StringPart"
+        },
+        {
+          "text": "That I Kept",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": "] ",
+          "type": "StringPart"
+        },
+        {
+          "text": "Seeing",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": " [",
+          "type": "StringPart"
+        },
+        {
+          "text": "In Dreams",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": ",]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "Schøyen₂",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "Gilgameš Was Lying Down At Rest",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "Schøyen₃",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "“[My Friend, I Have Seen A Third (Dream).]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "Nippur",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘My Friend, We Have Come Close To The Forest",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "Harmal₁",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘Go Up On To The Mountain Crag",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "Harmal₂",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "Ishchali",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…] Ḫuwawa",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "IM",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "VA+BM",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…] Wild Bulls, ",
+          "type": "StringPart"
+        },
+        {
+          "text": "The Aurochs Of",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": " […,]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "CUNES",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "Enkidu’s Legs Grew Weary, Whose [Herd Was] On [The Move]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Old Babylonian",
+      "name": "SM",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…] …",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Nippur",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘[Let] Them Summon [Aruru], The Great [One,]\t",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Ur",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "At The Very First Light Of Dawn",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Boğ₁",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[The Harlot Opened Her Mouth,]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Boğ₂",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘[…] … [",
+          "type": "StringPart"
+        },
+        {
+          "text": "My",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": "] ",
+          "type": "StringPart"
+        },
+        {
+          "text": "Friend",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": " […]\t",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Boğ₃",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…] … […]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Emar₁",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…] ",
+          "type": "StringPart"
+        },
+        {
+          "text": "Enkidu",
+          "type": "EmphasisPart"
+        },
+        {
+          "text": " [Opened] His Mouth [To Speak,]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Emar₂",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘[Doorway And Throne Shall] Kiss [Your] Hands",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Megiddo",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…] … […]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Priv₁",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[The Harlot Said To Him, To Ea (Enkidu):]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Ug₁",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "He Who Saw The Deep, The Foundation Of The Country",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Middle Babylonian",
+      "name": "Ug₂",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…] … And […]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Neo-Assyrian",
+      "name": "x",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "[…] … […]",
+          "type": "StringPart"
+        }
+      ]
+    },
+    {
+      "stage": "Neo-Assyrian",
+      "name": "y",
+      "uncertainFragments": [],
+      "title": [
+        {
+          "text": "‘[Only The Gods] Have Dwelled For [Ever In The Sunlight.]",
+          "type": "StringPart"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "RN117",
+      "type": "EDITION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "RN117",
+        "author": [
+          {
+            "family": "George",
+            "given": "Andrew R."
+          }
+        ],
+        "title": "The Babylonian Gilgamesh Epic. Introduction, Critical Edition and Cuneiform Texts",
+        "publisher": "Oxford University Press",
+        "publisher-place": "Oxford",
+        "container-title-short": "BGE",
+        "type": "book",
+        "citation-label": "RN117",
+        "issued": {
+          "date-parts": [
+            [
+              2003
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "fromebllab0010",
+      "type": "EDITION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "fromebllab0010",
+        "title": "New Fragments of Gilgameš Chiefly from the ‘Babylon Collection’",
+        "container-title": "Kaskal",
+        "type": "article-journal",
+        "issued": {
+          "date-parts": [
+            [
+              2020
+            ]
+          ]
+        },
+        "volume": "17",
+        "page": "236-246",
+        "author": [
+          {
+            "family": "Jiménez",
+            "given": "Enrique"
+          }
+        ],
+        "DOI": "10.1400/283204"
+      }
+    },
+    {
+      "id": "RN271",
+      "type": "EDITION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "RN271",
+        "author": [
+          {
+            "given": "Andrew R.",
+            "family": "George"
+          }
+        ],
+        "title": "The Gilgameš epic at Ugarit",
+        "container-title": "Aula Orientalis",
+        "page": "237-254",
+        "type": "article-journal",
+        "citation-label": "RN271",
+        "issued": {
+          "date-parts": [
+            [
+              2007
+            ]
+          ]
+        },
+        "volume": "25"
+      }
+    },
+    {
+      "id": "RN116",
+      "type": "EDITION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "RN116",
+        "author": [
+          {
+            "given": "Andrew R.",
+            "family": "George"
+          }
+        ],
+        "title": "The civilizing of Ea-Enkidu. An unusual Tablet of the Babylonian Gilgamesh Epic",
+        "container-title": "Revue d’Assyriologie",
+        "page": "59-80",
+        "type": "article-journal",
+        "citation-label": "RN116",
+        "issued": {
+          "date-parts": [
+            [
+              2007
+            ]
+          ]
+        },
+        "volume": "101",
+        "DOI": "10.3917/assy.101.0059"
+      }
+    },
+    {
+      "id": "al-rawi_back_2014",
+      "type": "EDITION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "al-rawi_back_2014",
+        "title": "Back to the Cedar Forest: The Beginning and End of Tablet V of the Standard Babylonian Epic of Gilgameš",
+        "volume": "66",
+        "container-title": "Journal of Cuneiform Studies",
+        "author": [
+          {
+            "family": "Rawi",
+            "given": "Farouk N.H.",
+            "non-dropping-particle": "al"
+          },
+          {
+            "family": "George",
+            "given": "Andrew R."
+          }
+        ],
+        "page": "69-90",
+        "type": "article-journal",
+        "citation-label": "al-rawi_back_2014",
+        "issued": {
+          "date-parts": [
+            [
+              2014
+            ]
+          ]
+        },
+        "DOI": "10.5615/jcunestud.66.2014.0069"
+      }
+    },
+    {
+      "id": "george2020epic",
+      "type": "TRANSLATION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "george2020epic",
+        "author": [
+          {
+            "family": "George",
+            "given": "Andrew R"
+          }
+        ],
+        "publisher-place": "London",
+        "edition": 2,
+        "issued": {
+          "date-parts": [
+            [
+              2020
+            ]
+          ]
+        },
+        "publisher": "The Penguin Press",
+        "title": "The Epic of Gilgamesh",
+        "type": "book"
+      }
+    },
+    {
+      "id": "foster2019epic",
+      "type": "TRANSLATION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "foster2019epic",
+        "author": [
+          {
+            "family": "Foster",
+            "given": "Benjamin R"
+          }
+        ],
+        "publisher-place": "New York",
+        "issued": {
+          "date-parts": [
+            [
+              2019
+            ]
+          ]
+        },
+        "publisher": "Norton",
+        "title": "The Epic of Gilgamesh. A New Translation, Analogues, Criticism. Second Edition",
+        "type": "book"
+      }
+    },
+    {
+      "id": "RN371",
+      "type": "TRANSLATION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "RN371",
+        "author": [
+          {
+            "family": "Maul",
+            "given": "Stefan M."
+          }
+        ],
+        "title": "Das Gilgamesch-Epos",
+        "publisher": "C.H. Beck oHG",
+        "publisher-place": "München",
+        "edition": "6ᵗʰ edition",
+        "type": "book",
+        "citation-label": "RN371",
+        "issued": {
+          "date-parts": [
+            [
+              2014
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "RN809",
+      "type": "DISCUSSION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "RN809",
+        "author": [
+          {
+            "given": "J.H.",
+            "family": "Tigay"
+          }
+        ],
+        "title": "The Evolution of the Gilgamesh Epic",
+        "publisher": "Bolchazy-Carducci Publishers",
+        "publisher-place": "Wauconda, Illinois",
+        "type": "book",
+        "citation-label": "RN809",
+        "issued": {
+          "date-parts": [
+            [
+              1982
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "steymans2010gilgamesch",
+      "type": "DISCUSSION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "steymans2010gilgamesch",
+        "author": [
+          {
+            "family": "Steymans",
+            "given": "Hans Ulrich"
+          }
+        ],
+        "publisher-place": "Göttingen",
+        "issued": {
+          "date-parts": [
+            [
+              2010
+            ]
+          ]
+        },
+        "publisher": "Academic Press Fribourg",
+        "collection-title": "Orbis Biblicus et Orientalis",
+        "title": "Gilgamesch. Ikonographie eines Helden",
+        "type": "book"
+      }
+    },
+    {
+      "id": "RN166",
+      "type": "DISCUSSION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "RN166",
+        "author": [
+          {
+            "given": "D.E.",
+            "family": "Fleming"
+          },
+          {
+            "given": "S.J.",
+            "family": "Milstein"
+          }
+        ],
+        "title": "The Buried Foundation of the Gilgamesh Epic. The Akkadian Huwawa Narrative",
+        "publisher": "Brill",
+        "publisher-place": "Leiden",
+        "collection-title": "Cuneiform Monographs",
+        "type": "book",
+        "citation-label": "RN166",
+        "issued": {
+          "date-parts": [
+            [
+              2010
+            ]
+          ]
+        },
+        "collection-number": "39",
+        "DOI": "10.1163/ej.9789004178489.i-228"
+      }
+    },
+    {
+      "id": "worthington2020ea",
+      "type": "DISCUSSION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "worthington2020ea",
+        "publisher-place": "London/New York",
+        "author": [
+          {
+            "family": "Worthington",
+            "given": "Martin"
+          }
+        ],
+        "collection-title": "The Ancient Word",
+        "type": "book",
+        "citation-label": "worthington2020ea",
+        "issued": {
+          "date-parts": [
+            [
+              2020
+            ]
+          ]
+        },
+        "publisher": "Routledge",
+        "title": "Ea’s Duplicity in the Gilgamesh Flood Story",
+        "DOI": "10.4324/9780429424274"
+      }
+    },
+    {
+      "id": "ziolkowski2011gilgamesh",
+      "type": "DISCUSSION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "ziolkowski2011gilgamesh",
+        "author": [
+          {
+            "family": "Ziolkowski",
+            "given": "Theodore"
+          }
+        ],
+        "publisher-place": "Ithaca",
+        "issued": {
+          "date-parts": [
+            [
+              2011
+            ]
+          ]
+        },
+        "publisher": "Cornell University Press",
+        "title": "Gilgamesh Among Us: Modern Encounters with the Ancient Epic",
+        "type": "book",
+        "DOI": "10.7591/cornell/9780801450358.001.0001"
+      }
+    },
+    {
+      "id": "RN970",
+      "type": "DISCUSSION",
+      "pages": "",
+      "notes": "",
+      "linesCited": [],
+      "document": {
+        "id": "RN970",
+        "author": [
+          {
+            "given": "Andrew R.",
+            "family": "George"
+          }
+        ],
+        "title": "The Epic of Gilgamesh: Thoughts on genre and meaning",
+        "container-title": "Gilgameš and the World of Assyria",
+        "editor": [
+          {
+            "given": "J.",
+            "family": "Azize"
+          },
+          {
+            "given": "N.",
+            "family": "Weeks"
+          }
+        ],
+        "publisher": "Peeters",
+        "publisher-place": "Leuven, Paris, Dudley MA",
+        "page": "37-65",
+        "type": "chapter",
+        "citation-label": "RN970",
+        "issued": {
+          "date-parts": [
+            [
+              2007
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "projects": []
+}
