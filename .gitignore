@@ -4,4 +4,4 @@ data/fragments/*_photo.jpg
 __pycache__/
 *.pyc
 *.pkl
-*.log
+logs/

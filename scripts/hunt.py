@@ -22,7 +22,9 @@ from tqdm import tqdm
 
 from ebl_ngrams import FragmentCorpus, ChapterModel
 
-LOG_FILE = Path(__file__).parent.parent / "hunt.log"
+LOG_DIR = Path(__file__).parent.parent / "logs"
+LOG_DIR.mkdir(exist_ok=True)
+LOG_FILE = LOG_DIR / "hunt.log"
 
 log = logging.getLogger("hunt")
 log.setLevel(logging.INFO)

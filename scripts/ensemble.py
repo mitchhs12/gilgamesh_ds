@@ -31,7 +31,9 @@ CACHE_DIR = DATA_DIR / "cache"
 
 BASE_URL = "https://www.ebl.lmu.de/api"
 
-LOG_FILE = Path(__file__).parent.parent / "ensemble.log"
+LOG_DIR = Path(__file__).parent.parent / "logs"
+LOG_DIR.mkdir(exist_ok=True)
+LOG_FILE = LOG_DIR / "ensemble.log"
 log = logging.getLogger("ensemble")
 log.setLevel(logging.INFO)
 for handler in [logging.FileHandler(LOG_FILE, mode="w"), logging.StreamHandler()]:

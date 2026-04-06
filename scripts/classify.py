@@ -26,7 +26,9 @@ FRAGMENTS_DIR = DATA_DIR / "fragments"
 OUTPUT_DIR = Path(__file__).parent.parent / "output"
 CACHE_DIR = DATA_DIR / "cache"
 
-LOG_FILE = Path(__file__).parent.parent / "classify.log"
+LOG_DIR = Path(__file__).parent.parent / "logs"
+LOG_DIR.mkdir(exist_ok=True)
+LOG_FILE = LOG_DIR / "classify.log"
 log = logging.getLogger("classify")
 log.setLevel(logging.INFO)
 for handler in [logging.FileHandler(LOG_FILE, mode="w"), logging.StreamHandler()]:

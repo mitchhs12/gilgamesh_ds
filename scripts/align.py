@@ -29,7 +29,9 @@ CACHE_DIR = DATA_DIR / "cache"
 BASE_URL = "https://www.ebl.lmu.de/api"
 SB_TABLETS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
 
-LOG_FILE = Path(__file__).parent.parent / "align.log"
+LOG_DIR = Path(__file__).parent.parent / "logs"
+LOG_DIR.mkdir(exist_ok=True)
+LOG_FILE = LOG_DIR / "align.log"
 log = logging.getLogger("align")
 log.setLevel(logging.INFO)
 for handler in [logging.FileHandler(LOG_FILE, mode="w"), logging.StreamHandler()]:
