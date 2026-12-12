@@ -8,18 +8,25 @@ For each candidate fragment:
 4. Score each position by consecutive sign matches
 5. Report the best-fit position with a confidence metric
 
-This is essentially Smith-Waterman style alignment adapted for cuneiform tablets.
+This sliding-window heuristic does not align gaps or infer new line positions.
 """
 
 import json
 import logging
-import pickle
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import requests
 from tqdm import tqdm
+
+if __package__:
+    from . import corpus, report
+    from .retrieval import configure_logging, shortlist
+else:
+    import corpus
+    import report
+    from retrieval import configure_logging, shortlist
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 FRAGMENTS_DIR = DATA_DIR / "fragments"
@@ -29,14 +36,7 @@ CACHE_DIR = DATA_DIR / "cache"
 BASE_URL = "https://www.ebl.lmu.de/api"
 SB_TABLETS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
 
-LOG_DIR = Path(__file__).parent.parent / "logs"
-LOG_DIR.mkdir(exist_ok=True)
-LOG_FILE = LOG_DIR / "align.log"
 log = logging.getLogger("align")
-log.setLevel(logging.INFO)
-for handler in [logging.FileHandler(LOG_FILE, mode="w"), logging.StreamHandler()]:
-    handler.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] %(message)s", datefmt="%H:%M:%S"))
-    log.addHandler(handler)
 
 MAX_WORKERS = 15
 
@@ -63,14 +63,7 @@ def fetch_chapter_signs(tablet: str) -> list[list[str]] | None:
     if cache_path.exists():
         return json.loads(cache_path.read_text())
 
-    # Load the cached ChapterModel which has manuscript signs in ABZ format
-    chapter_cache = CACHE_DIR / f"gilgamesh_SB_{tablet}.pkl"
-    if not chapter_cache.exists():
-        log.error("No cached chapter model for tablet %s", tablet)
-        return None
-
-    with open(chapter_cache, "rb") as f:
-        chapter = pickle.load(f)
+    chapter = corpus.chapters().documents.at[f"/L/1/4/SB/{tablet}"]
 
     # chapter.signs is a list of strings — one per manuscript
     # Each string has lines separated by \n, signs separated by spaces
@@ -211,8 +204,8 @@ def classify_confidence(best: dict, frag_lines: int) -> tuple[str, float]:
     matches = best["total_matches"]
 
     # Confidence heuristic:
-    # - High: >40% sign match AND >3 consecutive matching lines AND >10 total matches
-    # - Medium: >25% sign match AND >2 consecutive matching lines
+    # - High: >=40% sign match AND >=3 consecutive matching lines AND >=10 total matches
+    # - Medium: >=25% sign match AND >=2 consecutive matching lines
     # - Low: anything above threshold
     # - None: poor match
 
@@ -238,14 +231,7 @@ def main():
     # Load candidate fragments from hunt results
     hunt_path = FRAGMENTS_DIR / "all_candidates.json"
     hunt = json.loads(hunt_path.read_text())
-    candidates = hunt.get("new_discoveries", [])
-
-    # Focus on high-overlap candidates (5+ n-grams from hunt)
-    high_conf = [c for c in candidates if c.get("overlap_size", 0) >= 5]
-    # Filter to those that were literary/unclassified in gap_matcher
-    # For now, take top 100 by overlap size to keep runtime reasonable
-    high_conf.sort(key=lambda x: -x.get("overlap_size", 0))
-    top_candidates = high_conf[:100]
+    top_candidates = shortlist(hunt["new_discoveries"])
 
     log.info("Selected top %d candidates (by n-gram overlap) for alignment", len(top_candidates))
 
@@ -350,71 +336,10 @@ def main():
     log.info("Alignment complete: %d HIGH, %d MEDIUM, %d LOW confidence",
              len(high), len(medium), len(low))
 
-    # Step 4: Write report
-    log.info("STEP 4: Writing alignment report...")
-
-    lines = []
-    lines.append("=" * 72)
-    lines.append("  POSITIONAL SIGN ALIGNMENT — RESULTS")
-    lines.append(f"  Fragments analyzed: {len(alignments)}")
-    lines.append(f"  HIGH confidence: {len(high)}")
-    lines.append(f"  MEDIUM confidence: {len(medium)}")
-    lines.append(f"  LOW confidence: {len(low)}")
-    lines.append(f"  Runtime: {time.time() - t_start:.0f}s")
-    lines.append("=" * 72)
-    lines.append("")
-    lines.append("Method: Each fragment's ABZ sign sequence is slid across the")
-    lines.append("full sign sequence of its matched Gilgamesh tablet. The best-fit")
-    lines.append("position is scored by: % of fragment signs matching chapter signs,")
-    lines.append("number of consecutive matching lines, and total sign matches.")
-    lines.append("")
-
-    if high:
-        lines.append("=" * 72)
-        lines.append("  HIGH CONFIDENCE ALIGNMENTS")
-        lines.append("  Strong positional match — likely belongs to this section")
-        lines.append("=" * 72)
-        lines.append("")
-
-        for a in high:
-            lines.append(f"  {a['fragment_id']}  [{a['confidence_pct']:.0%} confidence]")
-            lines.append(f"    Best fit: Tablet {a['tablet']}, {a['best_position']}")
-            lines.append(f"    Sign match: {a['sign_matches']}/{a['total_signs']} ({a['align_score']:.0%})")
-            lines.append(f"    Consecutive matching lines: {a['consecutive_lines']}/{a['num_frag_lines']}")
-            lines.append(f"    Hunt n-gram overlap: {a['hunt_overlap']}")
-            if a["description"]:
-                lines.append(f"    Description: {a['description']}")
-            lines.append(f"    View: https://www.ebl.lmu.de/library/{a['fragment_id']}")
-            lines.append(f"    Alternative positions:")
-            for pos in a["top_3_positions"]:
-                lines.append(f"      lines {pos['lines']}: score={pos['score']:.3f}, matches={pos['matches']}, consec={pos['consecutive']}")
-            lines.append("")
-
-    if medium:
-        lines.append("-" * 72)
-        lines.append("  MEDIUM CONFIDENCE ALIGNMENTS")
-        lines.append("-" * 72)
-        lines.append("")
-
-        for a in medium:
-            lines.append(f"  {a['fragment_id']}  [{a['confidence_pct']:.0%}]")
-            lines.append(f"    Best fit: Tablet {a['tablet']}, {a['best_position']}")
-            lines.append(f"    Sign match: {a['sign_matches']}/{a['total_signs']} ({a['align_score']:.0%}), "
-                         f"consec: {a['consecutive_lines']}/{a['num_frag_lines']}")
-            if a["description"]:
-                lines.append(f"    Description: {a['description']}")
-            lines.append(f"    View: https://www.ebl.lmu.de/library/{a['fragment_id']}")
-            lines.append("")
-
-    lines.append("-" * 72)
-    lines.append(f"  LOW CONFIDENCE: {len(low)} fragments (weak positional match)")
-    lines.append(f"  Full data saved to: data/fragments/alignments.json")
-    lines.append("-" * 72)
-
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     output_path = OUTPUT_DIR / "alignments.md"
-    output_path.write_text("\n".join(lines))
+    output_path.write_text(report.render_alignments(alignments), encoding="utf-8")
 
-    # Save full data
     json_path = FRAGMENTS_DIR / "alignments.json"
     json_path.write_text(json.dumps(alignments, indent=2, ensure_ascii=False))
 
@@ -427,4 +352,5 @@ def main():
 
 
 if __name__ == "__main__":
+    configure_logging(log)
     main()

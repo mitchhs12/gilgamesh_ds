@@ -1,8 +1,18 @@
+# Gap analysis from the original search
+
+This historical export shows the text around each gap. The candidates shown
+for a gap are ranked against the **whole tablet**. Repeated lists do not
+indicate matches to individual missing lines. The genre checks used live
+metadata. Run `python scripts/gap_matcher.py` to repeat them against eBL.
+See [the final report](final_report.md) for the current reference checks.
+
+```text
 ========================================================================
   GILGAMESH GAP ANALYSIS
   67 gaps spanning 138 missing lines
   943 literary/unclassified candidate fragments
   95 non-literary fragments filtered out
+  8 of the 1,046 eligible fragments have no saved genre result
 ========================================================================
 
 ------------------------------------------------------------------------
@@ -20,7 +30,7 @@
     ina pukki šutbû rūʾūšu
     (EN: ‘Have you bred, indeed, a savage wild bull in Uruk-the-Sheepfold?)
 
-  Candidate fragments for this gap (195 for Tablet I):
+  Candidate fragments by tablet (195 for Tablet I):
 
     [UNID] K.6489 — overlap: 42 ngrams, score: 0.508, lines: 9
            desc: Fragment of a clay tablet, 8 lines of inscription. Neo-Assyr
@@ -81,7 +91,7 @@
     mitluk(u) ramānīšu ... [ ... ]
     (EN: be g[irt  with a waistband  …!])
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -142,7 +152,7 @@
     [nīl]ūnim-ma nāqidū [rab]ûtu
     (EN: His heart [ now wise …])
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -203,7 +213,7 @@
     u [...]
     (EN: King [ of Uruk the sheepfold  ...])
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -264,7 +274,7 @@
     iptaras alakta [ša gilgāmeš]
     (EN: [He stood] in the street of Uruk [the sheepfold.])
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -325,7 +335,7 @@
     ṣarpiš unamba? [ ... ]
     (EN: You hold […])
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -386,7 +396,7 @@
     ... itkupu [ ... ]
     (EN: Gilgameš opened his mouth to speak, saying to Enkidu:)
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -447,7 +457,7 @@
     ašamšât[u ... ]
     (EN: let [ me cut  …])
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -508,7 +518,7 @@
     pāšī sebe bilā ... [ ... ]
     (EN: They [were sitting] down exchanging views, to […])
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -569,7 +579,7 @@
     ... [ ... ]
     (EN: Their belts of one talent apiece,)
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -630,7 +640,7 @@
     agdapuš allak urha rū[qata ašar humbāba]
     (EN: ‘Listen to me, O young men (of Uruk the sheepfold!)  Scribal annotation:  five l)
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -686,7 +696,7 @@
     (EN: he looked and … Enkidu.)
   >>> 2 LINE(S) MISSING <<<
 
-  Candidate fragments for this gap (52 for Tablet II):
+  Candidate fragments by tablet (52 for Tablet II):
 
     [UNID] F.22 — overlap: 40 ngrams, score: 0.639, lines: 12
            view: https://www.ebl.lmu.de/library/F.22
@@ -747,7 +757,7 @@
     [ ... ] namāri
     (EN: […] to …,)
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -809,7 +819,7 @@
     ana ... [ ... ] tūṣâ ana māti
     (EN: … […] to shine.)
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -871,7 +881,7 @@
     [ ... ] ... kīma <taq>bû
     (EN: […] …  like  […])
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -933,7 +943,7 @@
     ugbakkātu ilqâ liqûta
     (EN: the priestesses, hierodules and temple girls.’)
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -995,7 +1005,7 @@
     [an]a abul erē[ni ... ]
     (EN: Gilgameš  to  […])
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -1057,7 +1067,7 @@
     u gilgāmeš ina bīt ... [ ... ]
     (EN: [To] the Gate of Cedar […])
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -1119,7 +1129,7 @@
     [...] ...
     (EN: […] road)
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -1181,7 +1191,7 @@
     [ina ū]mīšū-ma š[amaš ana šahṭi? liškun? pānīšu?]
     (EN: […] Gilgameš)
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -1238,7 +1248,7 @@
     (EN: a journey not for […])
   >>> 3 LINE(S) MISSING <<<
 
-  Candidate fragments for this gap (117 for Tablet III):
+  Candidate fragments by tablet (117 for Tablet III):
 
     [UNID] BM.39420 — overlap: 41 ngrams, score: 0.503, lines: 12
            desc: Bilingual incantation.
@@ -1300,7 +1310,7 @@
     [ ... ] ... rapaš qatnu
     (EN: [… was] Ḫumbaba.)
 
-  Candidate fragments for this gap (26 for Tablet IV):
+  Candidate fragments by tablet (26 for Tablet IV):
 
     [UNID] K.18405 — overlap: 14 ngrams, score: 1.000, lines: 9
            desc: Uncertain. Neo-Assyrian.
@@ -1362,7 +1372,7 @@
     [ana šalašā bēr iškunū nubatta]
     (EN: ‘[And in the morning we will see a favourable message from Šamaš.]’)
 
-  Candidate fragments for this gap (26 for Tablet IV):
+  Candidate fragments by tablet (26 for Tablet IV):
 
     [UNID] K.18405 — overlap: 14 ngrams, score: 1.000, lines: 9
            desc: Uncertain. Neo-Assyrian.
@@ -1424,7 +1434,7 @@
     hanšā bēr il[likū kal ūmu]
     (EN: At twenty leagues they [broke bread,])
 
-  Candidate fragments for this gap (26 for Tablet IV):
+  Candidate fragments by tablet (26 for Tablet IV):
 
     [UNID] K.18405 — overlap: 14 ngrams, score: 1.000, lines: 9
            desc: Uncertain. Neo-Assyrian.
@@ -1486,7 +1496,7 @@
     [ha]nšā bēr ill[ikū kal ūmi]
     (EN: [At twenty] leagues they [broke bread,])
 
-  Candidate fragments for this gap (26 for Tablet IV):
+  Candidate fragments by tablet (26 for Tablet IV):
 
     [UNID] K.18405 — overlap: 14 ngrams, score: 1.000, lines: 9
            desc: Uncertain. Neo-Assyrian.
@@ -1548,7 +1558,7 @@
     [ana] ešrā bēr iksupū kusāpa
     (EN: His […,] we shall stand there upon [him.])
 
-  Candidate fragments for this gap (26 for Tablet IV):
+  Candidate fragments by tablet (26 for Tablet IV):
 
     [UNID] K.18405 — overlap: 14 ngrams, score: 1.000, lines: 9
            desc: Uncertain. Neo-Assyrian.
@@ -1610,7 +1620,7 @@
     ina ūmīšū-ma [ ... ]
     (EN: ‘The one whose mouth […])
 
-  Candidate fragments for this gap (26 for Tablet IV):
+  Candidate fragments by tablet (26 for Tablet IV):
 
     [UNID] K.18405 — overlap: 14 ngrams, score: 1.000, lines: 9
            desc: Uncertain. Neo-Assyrian.
@@ -1667,7 +1677,7 @@
     (EN: […] to […’])
   >>> 3 LINE(S) MISSING <<<
 
-  Candidate fragments for this gap (26 for Tablet IV):
+  Candidate fragments by tablet (26 for Tablet IV):
 
     [UNID] K.18405 — overlap: 14 ngrams, score: 1.000, lines: 9
            desc: Uncertain. Neo-Assyrian.
@@ -1729,7 +1739,7 @@
     ha[ṣṣi]nnū litputū [ ... ]
     (EN: At once the swords…,)
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -1790,7 +1800,7 @@
     limtalkū lillū gilgāmeš nuʾû amēlu mīnâ tal[likam] adi mahrīya
     (EN: Ḫumbaba was [thundering] like the God of the Storm.)
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -1851,7 +1861,7 @@
     [ ... ]
     (EN: keep in your thoughts all the dreams that you had!’)
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -1912,7 +1922,7 @@
     imhaṣ qaqqaram-ma pīlu uštamhiršu
     (EN: [I shall] smite the ground so they fall to the Ocean Below!’)
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -1973,7 +1983,7 @@
     [ ... ]
     (EN: [Ḫumbaba lifted his head, weeping before Šamaš,])
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -2034,7 +2044,7 @@
     lū aššīka lū ālulka ina nēreb papalli qištīya
     (EN: ‘You are experienced in the ways of my forest, the ways […,])
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -2095,7 +2105,7 @@
     êšam [illakū atmūšu]
     (EN: Enkidu [opened his mouth to speak, saying to Gilgameš:])
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -2156,7 +2166,7 @@
     eli ibrīšu gilgāmeš enkīdu qēbira ai irši
     (EN: May they not […])
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -2217,7 +2227,7 @@
     [enkīdu p]âšu īpuš-ma iqabbi izakkara ana gilgāmeš
     (EN: Gilgameš went trampling [through the] forest,)
 
-  Candidate fragments for this gap (78 for Tablet V):
+  Candidate fragments by tablet (78 for Tablet V):
 
     [UNID] K.19450 — overlap: 41 ngrams, score: 0.504, lines: 6
            desc: Literary/religious. Neo-Assyrian.
@@ -2276,7 +2286,7 @@
     alka i[brī ... ]
     (EN: Enkidu [opened his mouth to speak,])
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2338,7 +2348,7 @@
     itti dalti [ī]tammâ kī [ ... ]
     (EN: in … […] … […])
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2400,7 +2410,7 @@
     [ša i]qbû ul itūr ul i[pšiṭ]
     (EN: ‘[My friend,] you must not give silver, you must not … gold, [you must] not […])
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2462,7 +2472,7 @@
     ša sūnšu ... [ ... ]
     (EN: ‘[…] purple raiment […])
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2524,7 +2534,7 @@
     [ṣ]abtanni ireddânni ana bīt eklēti šubat irkalla
     (EN: ‘[ He struck ]  me , he turned me into a dove.)
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2586,7 +2596,7 @@
     [ ... ] ...
     (EN: […] Ereškigal.)
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2648,7 +2658,7 @@
     [ ... ] ...
     (EN: ‘[…] I saw his person.’)
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2710,7 +2720,7 @@
     ibrī īmur šutta ša lā ... [ ... ]
     (EN: ‘(Me) who [endured] all hardships [with you,])
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2767,7 +2777,7 @@
     (EN: but I, [ I do not fall ] in [ combat, and shall make not my name .])
   >>> 1 LINE(S) MISSING <<<
 
-  Candidate fragments for this gap (57 for Tablet VII):
+  Candidate fragments by tablet (57 for Tablet VII):
 
     [UNID] K.20817 — overlap: 46 ngrams, score: 0.552, lines: 7
            desc: Marked, 82-3-23. Late Babylonian. Akkadian love poetry.
@@ -2829,7 +2839,7 @@
     ušeššebka [šubta nēhta šubat šumēli]
     (EN: ‘[I shall lay you out on a great bed,])
 
-  Candidate fragments for this gap (36 for Tablet VIII):
+  Candidate fragments by tablet (36 for Tablet VIII):
 
     [UNID] K.21645 — overlap: 30 ngrams, score: 0.584, lines: 4
            desc: Late Babylonian. Literary/religious?
@@ -2892,7 +2902,7 @@
     [ ... ] ... eteppuš(u)
     (EN: He undid its sealings, he inspected the jewellery:)
 
-  Candidate fragments for this gap (36 for Tablet VIII):
+  Candidate fragments by tablet (36 for Tablet VIII):
 
     [UNID] K.21645 — overlap: 30 ngrams, score: 0.584, lines: 4
            desc: Late Babylonian. Literary/religious?
@@ -2955,7 +2965,7 @@
     [ ... ] ... ištakan ana ibrīšu
     (EN: [… ] between them, mounted in thirty minas of gold,)
 
-  Candidate fragments for this gap (36 for Tablet VIII):
+  Candidate fragments by tablet (36 for Tablet VIII):
 
     [UNID] K.21645 — overlap: 30 ngrams, score: 0.584, lines: 4
            desc: Late Babylonian. Literary/religious?
@@ -3018,7 +3028,7 @@
     ana pān i[brīya] l[ū hadât-ma idāšu lillik]
     (EN: for Ereškigal, [the queen of the Netherworld, he displayed to Šamaš:])
 
-  Candidate fragments for this gap (36 for Tablet VIII):
+  Candidate fragments by tablet (36 for Tablet VIII):
 
     [UNID] K.21645 — overlap: 30 ngrams, score: 0.584, lines: 4
            desc: Late Babylonian. Literary/religious?
@@ -3081,7 +3091,7 @@
     [ana pān ibrīya lū hadât-ma idāšu lillik]
     (EN: for [Ḫušbišag, the stewardess of the Netherworld, he displayed to Šamaš:])
 
-  Candidate fragments for this gap (36 for Tablet VIII):
+  Candidate fragments by tablet (36 for Tablet VIII):
 
     [UNID] K.21645 — overlap: 30 ngrams, score: 0.584, lines: 4
            desc: Late Babylonian. Literary/religious?
@@ -3144,7 +3154,7 @@
     [ ... ] ... ša ... [ ... ]
     (EN: […of ] cedar)
 
-  Candidate fragments for this gap (36 for Tablet VIII):
+  Candidate fragments by tablet (36 for Tablet VIII):
 
     [UNID] K.21645 — overlap: 30 ngrams, score: 0.584, lines: 4
            desc: Late Babylonian. Literary/religious?
@@ -3207,7 +3217,7 @@
     [ ... d]ayyān anunnak[kī ... ]
     (EN: ‘[…] … which we … […])
 
-  Candidate fragments for this gap (36 for Tablet VIII):
+  Candidate fragments by tablet (36 for Tablet VIII):
 
     [UNID] K.21645 — overlap: 30 ngrams, score: 0.584, lines: 4
            desc: Late Babylonian. Literary/religious?
@@ -3265,7 +3275,7 @@
     (EN: He himself […])
   >>> 1 LINE(S) MISSING <<<
 
-  Candidate fragments for this gap (36 for Tablet VIII):
+  Candidate fragments by tablet (36 for Tablet VIII):
 
     [UNID] K.21645 — overlap: 30 ngrams, score: 0.584, lines: 4
            desc: Late Babylonian. Literary/religious?
@@ -3328,7 +3338,7 @@
     mūta u balāṭa [ ... ]
     (EN: ‘[I am seeking] the [road] of my forefather, Ūta-napišti.)
 
-  Candidate fragments for this gap (15 for Tablet IX):
+  Candidate fragments by tablet (15 for Tablet IX):
 
     [UNID] K.18529 — overlap: 18 ngrams, score: 0.534, lines: 7
            desc: Prayer? Neo-Assyrian.
@@ -3387,7 +3397,7 @@
     ... [ ... ]
     (EN: and you, how [will you …?])
 
-  Candidate fragments for this gap (15 for Tablet IX):
+  Candidate fragments by tablet (15 for Tablet IX):
 
     [UNID] K.18529 — overlap: 18 ngrams, score: 0.534, lines: 7
            desc: Prayer? Neo-Assyrian.
@@ -3446,7 +3456,7 @@
     ina tānēhi [ ... ]
     (EN: ‘Through sorrow […;])
 
-  Candidate fragments for this gap (15 for Tablet IX):
+  Candidate fragments by tablet (15 for Tablet IX):
 
     [UNID] K.18529 — overlap: 18 ngrams, score: 0.534, lines: 7
            desc: Prayer? Neo-Assyrian.
@@ -3505,7 +3515,7 @@
     [ ... ] ... [ ... ēd]il bābī
     (EN: […] in the wild.’)
 
-  Candidate fragments for this gap (75 for Tablet X):
+  Candidate fragments by tablet (75 for Tablet X):
 
     [UNID] K.19276 — overlap: 57 ngrams, score: 0.540, lines: 13
            desc: Uncertain. Neo-Assyrian.
@@ -3566,7 +3576,7 @@
     malāhu [ ... ]
     (EN: ‘No [man] of mine […,])
 
-  Candidate fragments for this gap (75 for Tablet X):
+  Candidate fragments by tablet (75 for Tablet X):
 
     [UNID] K.19276 — overlap: 57 ngrams, score: 0.540, lines: 13
            desc: Uncertain. Neo-Assyrian.
@@ -3627,7 +3637,7 @@
     ušērid-ma ... [ ... ]
     (EN: the pine … […]')
 
-  Candidate fragments for this gap (75 for Tablet X):
+  Candidate fragments by tablet (75 for Tablet X):
 
     [UNID] K.19276 — overlap: 57 ngrams, score: 0.540, lines: 13
            desc: Uncertain. Neo-Assyrian.
@@ -3688,7 +3698,7 @@
     [l]u[mm]un li[bb]a[ka q]atû [zīmūka]
     (EN: [Ūta-napišti spoke] to him, to [Gilgameš:])
 
-  Candidate fragments for this gap (75 for Tablet X):
+  Candidate fragments by tablet (75 for Tablet X):
 
     [UNID] K.19276 — overlap: 57 ngrams, score: 0.540, lines: 13
            desc: Uncertain. Neo-Assyrian.
@@ -3749,7 +3759,7 @@
     [dal]pū-ma ilū [ ... ]
     (EN: […] the moon and the gods [of the night …])
 
-  Candidate fragments for this gap (75 for Tablet X):
+  Candidate fragments by tablet (75 for Tablet X):
 
     [UNID] K.19276 — overlap: 57 ngrams, score: 0.540, lines: 13
            desc: Uncertain. Neo-Assyrian.
@@ -3810,7 +3820,7 @@
     [ ... ] ... amēlūta
     (EN: ‘[…] his heart,)
 
-  Candidate fragments for this gap (75 for Tablet X):
+  Candidate fragments by tablet (75 for Tablet X):
 
     [UNID] K.19276 — overlap: 57 ngrams, score: 0.540, lines: 13
            desc: Uncertain. Neo-Assyrian.
@@ -3871,7 +3881,7 @@
     [lā]m šamši rabê eleppu gamrat
     (EN: They were celebrating as on the feast-days of the New Year itself!)
 
-  Candidate fragments for this gap (214 for Tablet XI):
+  Candidate fragments by tablet (214 for Tablet XI):
 
     [UNID] BM.47977 — overlap: 62 ngrams, score: 0.514, lines: 14
            desc: Incantation.
@@ -3933,7 +3943,7 @@
     urakkis abnī kabtūt[i ina šēpīšu]
     (EN: When Gilgameš heard this,)
 
-  Candidate fragments for this gap (214 for Tablet XI):
+  Candidate fragments by tablet (214 for Tablet XI):
 
     [UNID] BM.47977 — overlap: 62 ngrams, score: 0.514, lines: 14
            desc: Incantation.
@@ -3995,7 +4005,7 @@
     š[a ... tāmur ātamar]
     (EN: ‘[Did you see] the one [who ... ?’ ‘I saw (him).])
 
-  Candidate fragments for this gap (6 for Tablet XII):
+  Candidate fragments by tablet (6 for Tablet XII):
 
     [UNID] IM.135445 — overlap: 19 ngrams, score: 0.514, lines: 4
            view: https://www.ebl.lmu.de/library/IM.135445
@@ -4029,7 +4039,7 @@
     ša mūt ilīš[u imūtu t]āmur ātama[r]
     (EN: ‘Did you see the one who was struck by a mooring-pole?’ ‘I [saw (him).])
 
-  Candidate fragments for this gap (6 for Tablet XII):
+  Candidate fragments by tablet (6 for Tablet XII):
 
     [UNID] IM.135445 — overlap: 19 ngrams, score: 0.514, lines: 4
            view: https://www.ebl.lmu.de/library/IM.135445
@@ -4050,7 +4060,7 @@
 
 ========================================================================
   TOP UNIDENTIFIED LITERARY FRAGMENTS
-  (Most likely to be undiscovered Gilgamesh text)
+  (Ranked by n-gram overlap before reference checks)
 ========================================================================
 
   BM.47977
@@ -4377,3 +4387,4 @@
       3'. [...]-x#-ti u a-na {m}{d}+AG-DUMU-x#-[...]
       4'. ($___$) a-na A.MEŠ x# [...]
     View: https://www.ebl.lmu.de/library/HS.721
+```

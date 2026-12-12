@@ -1,109 +1,85 @@
-# Gilgamesh Project
+# Searching for the Epic of Gilgamesh
 
-Computational textual criticism of the Standard Babylonian *Epic of Gilgamesh* using the [Electronic Babylonian Literature (eBL) Fragmentarium](https://www.ebl.lmu.de/).
+**Which fragments deserve a closer reading?** This Python project compares transliterated cuneiform fragments with the twelve Standard Babylonian tablets of the *Epic of Gilgamesh*. It uses shared sign sequences, distinctive vocabulary and catalogue evidence to rank possible matches for expert review.
 
-## What This Does
+[Read the results](output/final_report.md) · [Inspect the scores](output/ensemble.md) · [Compare line alignments](output/alignments_v2.md) · [Browse the composite text](epic_of_gilgamesh.txt)
 
-1. **Assembles a composite text** of the complete SB *Epic of Gilgamesh* (Tablets I–XII) from the eBL API, with a line-level preservation taxonomy based on quantified Leiden Convention bracket density.
+## What the search found
 
-2. **Searches 36,158 cuneiform fragments** for potential unidentified Gilgamesh manuscripts using an ensemble of four independent classification methods.
+The April 2026 snapshot screened **36,158 fragments** from [Electronic Babylonian Literature](https://www.ebl.lmu.de/). It produced **17 leads for closer reading**. A lead is a reason to examine the fragment. Establishing a manuscript identification requires independent scholarly review.
 
-## Key Finding
+| Stage | Records | How the set changed |
+| --- | ---: | --- |
+| First pass | 1,306 | Deduplicated 5,594 matches across twelve tablets at an overlap threshold of 0.50. |
+| Selection | 100 | Set aside 10 existing corpus links, required five shared n-grams and selected the top 100 by overlap count. |
+| Reranking | 99 | Compared each available fragment with 198 chapters. One selected record has no saved score. |
+| Automated screen | 20 | Required a score of at least 0.500, three supporting signals and no prior or negative reference flag. |
+| Reading list | 17 | Separated three records with competing attributions for further review. |
 
-The commonly cited "~95% recovered" figure for Gilgamesh includes substantial scholarly reconstruction. Our line-level analysis shows:
+**Why a high score can be misleading.** Both overlap methods ranked a Gilgamesh chapter first for [K.18518](https://www.ebl.lmu.de/library/K.18518). Three signals supported the match, giving it a score of 0.606. But its catalogue note argues against the identification. The reference check excludes it from the reading list. The [full report](output/final_report.md) preserves that decision alongside the candidates.
 
-| Metric | Lines | Percent |
-|--------|-------|---------|
-| Directly attested (readable on clay) | 1,071 | **40%** |
-| Total coverage (incl. reconstruction) | 2,545 | 95% |
-| Full lacunae (no text at all) | 138 | 5% |
+## Try the saved search offline
 
-The 55% gap between 40% and 95% represents 1,474 lines of scholarly restoration — the primary opportunity zone for new fragment identifications.
+From a fresh checkout with Python 3.11 or later, these commands use only the standard library. No network requests, downloads or model caches are needed.
 
-## Classification Methods
-
-The fragment search uses four independent methods in ensemble:
-
-- **M1: Standard n-gram overlap** — length-weighted overlap coefficient against all 198 literary chapters in the eBL corpus
-- **M2: TF-IDF weighted n-gram** — downweights common cuneiform signs, upweights rare ones
-- **M3: Gilgamesh-distinctive vocabulary** — signs statistically overrepresented in Gilgamesh (log-likelihood ratio)
-- **M4: Metadata scoring** — provenance, script type, genre, cataloguer's description
-
-Only fragments where **3+ methods independently agree** are flagged as candidates.
-
-## Project Structure
-
-```
-gilgamesh/
-  scripts/
-    fetch.py          # Pull all Gilgamesh data from eBL API
-    assemble.py        # Parse and build composite text with preservation taxonomy
-    hunt.py            # N-gram matching against 36k fragments
-    classify.py        # All-corpus ranking (single method)
-    ensemble.py        # 4-method ensemble classification
-    align.py           # ABZ sign positional alignment (v1)
-    align_v2.py        # ATF transliteration alignment (v2)
-    gap_matcher.py     # Map gaps and match candidates to specific lacunae
-    report.py          # Generate summary reports
-  data/
-    raw/               # Raw JSON from eBL API (39 chapters)
-    cache/             # Cached corpus models (pickle)
-    fragments/         # Fragment match results and classification data
-  output/
-    epic_of_gilgamesh.txt    # Composite text with preservation status per line
-    final_report.md          # Full research report
-    ensemble.md              # Ensemble classification results
-    classification.md        # Single-method classification
-    alignments_v2.md         # Positional alignment results
-    gap_analysis.md          # Gap mapping
-    fragment_candidates.md   # Raw hunt results
+```bash
+python3 scripts/explore.py
+python3 scripts/explore.py --fragment K.18518
+python3 scripts/explore.py --html output/explorer.html
 ```
 
-## Setup
+Open `output/explorer.html` in a browser to search all 100 selected records, filter by review status and inspect the evidence behind each score. The [latest successful workflow](https://github.com/mitchhs12/gilgamesh_ds/actions/workflows/ci.yml) also provides the explorer as a downloadable artifact for signed-in GitHub users.
+
+Check for report drift with the first command. The other two rebuild the text and reports from the committed data.
+
+```bash
+python3 scripts/report.py --check
+python3 scripts/assemble.py
+python3 scripts/report.py
+```
+
+These commands recount the lines and render the saved search. Repeating the original live search is a separate operation.
+
+## Classification methods
+
+An n-gram is a sequence of signs. The [first pass](scripts/hunt.py) compares each fragment against the twelve tablets, keeping its highest-scoring match. The [baseline](scripts/classify.py) and [four-signal ranker](scripts/ensemble.py) then compare the selected fragments to chapters outside the epic as well.
+
+| Signal | Weight | What counts as support |
+| --- | ---: | --- |
+| Length-weighted n-gram overlap | 25% | A Gilgamesh chapter ranks in the top five. |
+| TF-IDF overlap | 30% | A Gilgamesh chapter ranks in the top five after downweighting common sequences. |
+| Distinctive vocabulary | 25% | At least three hits on signs overrepresented in the epic. |
+| Catalogue metadata | 20% | A metadata score of at least 0.20 from provenance, script, description and genre. |
+
+The [scoring code](scripts/retrieval.py) gives a 15% bonus for four signals and a 30% penalty for zero or one. Both overlap measures use the same source text, so they are correlated. The weights and thresholds are heuristics. A score of 0.606 is not a 60.6% probability.
+
+The separate [preservation analysis](output/final_report.md#preservation-across-the-twelve-tablets) counts **2,683 lines** by the share of alphabetic characters inside editorial brackets. This describes the markup of the first reconstruction variant. It cannot establish how much of a physical tablet survives.
+
+## Run a new search
+
+The live pipeline reads [eBL](https://www.ebl.lmu.de/corpus/L/1/4) and uses the [eBL n-gram matcher](https://github.com/ElectronicBabylonianLiterature/ngram-matcher). The pinned environment was tested with Python 3.13. Install Git and use a separate checkout for a new study because these commands replace the saved analysis files.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install requests pandas tqdm
-pip install git+https://github.com/ElectronicBabylonianLiterature/ngram-matcher
-```
+python -m pip install -r requirements.txt
 
-Requires Python 3.8+. No GPU needed — runs on a laptop.
-
-## Usage
-
-```bash
-# Step 1: Fetch all Gilgamesh data from eBL (39 chapters, ~40 seconds)
-python scripts/fetch.py
-
-# Step 2: Assemble composite text with preservation taxonomy
-python scripts/assemble.py
-
-# Step 3: Hunt for candidate fragments (uses cached data after first run)
 python scripts/hunt.py
-
-# Step 4: Ensemble classification against full corpus
+python scripts/classify.py
 python scripts/ensemble.py
+python scripts/report.py
 ```
 
-Logs are written to `*.log` files in the project root. Watch progress with:
+The first run can make more than a thousand catalogue requests. The [corpus loader](scripts/corpus.py) caches JSON responses under `data/cache/` and rebuilds matcher objects locally. Individual scripts write logs under `logs/`. A fresh checkout needs no previous cache. Today's corpus and rankings can differ from the April snapshot.
+
+- **Missing records.** The original classification run recorded HTTP 403 for IM.124479.G. No score is available for that ID. Ranking stops on retrieval errors by default. To proceed past an individual fragment returning HTTP 403 or 404, add `--skip-unavailable` to each ranking command. Skipped IDs are logged, and no lower-ranked fragment takes their place.
+- **Text and alignment.** The saved chapter displays and alignments are separate inputs. `python scripts/fetch.py` fills missing chapter displays. `python scripts/assemble.py` rebuilds the reading copies. To refresh the optional positional analyses, use `scripts/align.py` and `scripts/align_v2.py` before generating the reports.
+- **Provenance.** The [saved inputs](data/fragments/) include per-tablet matches, the deduplicated pool and component scores. The historical JSON field `new_discoveries` means that the initial search found no structured Gilgamesh link. The [field notes](output/discovery_report.md) describe the earlier alignment review.
+
+## Tests
+
 ```bash
-tail -f ensemble.log
+python -m unittest discover -s tests -v
 ```
 
-## Data Source
-
-All data is sourced from the eBL Fragmentarium API (`https://www.ebl.lmu.de/api/`), which is publicly readable without authentication. The Gilgamesh corpus is at path `L/1/4`.
-
-The eBL project is led by Prof. Dr. Enrique Jimenez at Ludwig-Maximilians-Universitat Munchen (LMU), funded by the Alexander von Humboldt Foundation.
-
-## References
-
-- George, A.R. (2003). *The Babylonian Gilgamesh Epic*. Oxford University Press.
-- Simonjetz, F. et al. (2024). "Reconstruction of Cuneiform Literary Texts as Text Matching." *LREC-COLING 2024*.
-- Worthington, M. (2012). *Principles of Akkadian Textual Criticism*. De Gruyter.
-- Jimenez, E. et al. (2023). "Transliterated Cuneiform Tablets of the eBL Platform." *JOHD* 9(1).
-
-## License
-
-This project uses data from the eBL Fragmentarium and the open-source `ebl-ngram-matcher` (MIT license). The analysis code in `scripts/` is original work.
+The offline checks compare all twelve sets of matches with the deduplicated pool, recompute the saved scores within the published rounding precision, check the reading list and reference exclusions, and verify the generated reports. Installing the pinned dependencies also enables a synthetic end-to-end run with the real matcher and simulated eBL responses. No test contacts the live corpus.

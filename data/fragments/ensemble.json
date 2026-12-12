@@ -115,7 +115,7 @@
     "ensemble_score": 0.606,
     "level": "HIGH",
     "methods_agreeing": 3,
-    "already_known": true,
+    "already_known": false,
     "ruled_out": true,
     "m1_standard": {
       "gilg_rank": 1,

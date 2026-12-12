@@ -1,3 +1,6 @@
-requests
-pandas
-tqdm
+# Versions used for the April 2026 run (Python 3.11–3.14).
+ebl-ngram-matcher @ git+https://github.com/ElectronicBabylonianLiterature/ngram-matcher@e8918de873668e844a914cea4e204cd9c32096d9
+numpy==2.4.4
+pandas==3.0.2
+requests==2.33.1
+tqdm==4.67.3

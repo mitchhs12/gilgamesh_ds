@@ -1,39 +1,29 @@
-"""
-Fragment Classifier — Match candidates against ALL 198 literary texts in the eBL corpus.
+"""Rank shortlisted fragments against the eBL chapter corpus by n-gram overlap.
 
-For each candidate fragment:
-1. Match it against every chapter in the corpus (not just Gilgamesh)
-2. Rank all 198 chapters by similarity
-3. Calculate: what % of the top matches are Gilgamesh?
-4. Produce a proper probability score
-
-If a fragment's top matches are dominated by Gilgamesh chapters,
-it's likely Gilgamesh. If other texts rank higher, it's probably not.
+The legacy JSON field "probability" stores a heuristic ranking score. It is
+uncalibrated and should only be used to prioritise manual review.
 """
 
 import json
 import logging
-import pickle
 import time
 from pathlib import Path
 
 from tqdm import tqdm
 
-from ebl_ngrams import ChapterCorpus, FragmentModel, FragmentCorpus
+if __package__:
+    from . import corpus, report
+    from .retrieval import configure_logging, ranking_options, shortlist
+else:
+    import corpus
+    import report
+    from retrieval import configure_logging, ranking_options, shortlist
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 FRAGMENTS_DIR = DATA_DIR / "fragments"
 OUTPUT_DIR = Path(__file__).parent.parent / "output"
-CACHE_DIR = DATA_DIR / "cache"
 
-LOG_DIR = Path(__file__).parent.parent / "logs"
-LOG_DIR.mkdir(exist_ok=True)
-LOG_FILE = LOG_DIR / "classify.log"
 log = logging.getLogger("classify")
-log.setLevel(logging.INFO)
-for handler in [logging.FileHandler(LOG_FILE, mode="w"), logging.StreamHandler()]:
-    handler.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] %(message)s", datefmt="%H:%M:%S"))
-    log.addHandler(handler)
 
 GILGAMESH_PREFIX = "/L/1/4/"
 
@@ -43,11 +33,11 @@ def is_gilgamesh_chapter(chapter_id: str) -> bool:
 
 
 def classify_fragment(frag_model, ch_corpus, frag_id: str) -> dict:
-    """Match a fragment against all chapters and compute Gilgamesh probability."""
+    """Match a fragment against all chapters and compute a Gilgamesh ranking score."""
     results = ch_corpus.match(frag_model, length_weighting=True)
 
     total_chapters = len(results)
-    ranked = list(results.items())
+    ranked = sorted(results.items(), key=lambda x: (-x[1], x[0]))
 
     # Top match
     top_id, top_score = ranked[0] if ranked else ("?", 0)
@@ -78,9 +68,9 @@ def classify_fragment(frag_model, ch_corpus, frag_id: str) -> dict:
             gilg_in_top20 += 1
 
     if best_gilg_rank is None:
-        best_gilg_rank = total_chapters
+        raise ValueError("The corpus contains no Gilgamesh chapters")
 
-    # Compute probability metrics
+    # Combine ranking signals
     # 1. Rank-based: where does the best Gilgamesh chapter fall?
     rank_score = 1.0 - (best_gilg_rank - 1) / total_chapters
 
@@ -90,7 +80,7 @@ def classify_fragment(frag_model, ch_corpus, frag_id: str) -> dict:
     # 3. Dominance: what fraction of top-10 are Gilgamesh?
     dominance = gilg_in_top10 / 10
 
-    # Combined probability (weighted)
+    # Weighted, uncalibrated ranking score
     probability = (
         0.40 * rank_score +        # Is Gilgamesh the top match?
         0.30 * score_ratio +        # How close to top?
@@ -132,138 +122,35 @@ def classify_fragment(frag_model, ch_corpus, frag_id: str) -> dict:
     }
 
 
-def main():
+def main(*, skip_unavailable=False):
     t_start = time.time()
     log.info("=" * 50)
     log.info("FRAGMENT CLASSIFIER — ALL-CORPUS RANKING")
     log.info("=" * 50)
 
-    # Load chapter corpus
-    log.info("Loading chapter corpus...")
-    with open(CACHE_DIR / "chapter_corpus.pkl", "rb") as f:
-        ch_corpus = pickle.load(f)
-    log.info("Loaded %d chapters", len(ch_corpus))
-
-    # Load fragment corpus (for loading individual fragments)
-    log.info("Loading fragment corpus...")
-    with open(CACHE_DIR / "fragment_corpus.pkl", "rb") as f:
-        frag_corpus = pickle.load(f)
-
-    # Load our candidates
+    ch_corpus = corpus.chapters()
     hunt = json.loads((FRAGMENTS_DIR / "all_candidates.json").read_text())
-    candidates = hunt.get("new_discoveries", [])
-    high_conf = [c for c in candidates if c.get("overlap_size", 0) >= 5]
-    high_conf.sort(key=lambda x: -x.get("overlap_size", 0))
-    top = high_conf[:100]
+    top = shortlist(hunt["new_discoveries"])
+    log.info("Classifying %d fragments against %d chapters", len(top), len(ch_corpus))
 
-    log.info("Classifying %d candidates against all %d literary texts...", len(top), len(ch_corpus))
-
-    # First, validate with known Gilgamesh fragment
-    log.info("VALIDATION: K.19276 (known Gilgamesh)...")
-    try:
-        validation_frag = FragmentModel.load("K.19276")
-        validation_result = classify_fragment(validation_frag, ch_corpus, "K.19276")
-        log.info("  K.19276: probability=%.2f, level=%s, gilg_rank=#%d, top_match=%s",
-                 validation_result["probability"], validation_result["level"],
-                 validation_result["best_gilg_rank"], validation_result["top_match_id"])
-        log.info("  Gilgamesh in top-5: %d/5, top-10: %d/10",
-                 validation_result["gilg_in_top5"], validation_result["gilg_in_top10"])
-    except Exception as e:
-        log.error("Validation failed: %s", e)
-        validation_result = None
-
-    # Classify all candidates
+    records = corpus.load_selected(top, skip_unavailable=skip_unavailable)
     results = []
-    for candidate in tqdm(top, desc="Classifying"):
+    for candidate, model, _ in tqdm(records, desc="Classifying"):
         fid = candidate["fragment_id"]
-        try:
-            frag_model = FragmentModel.load(fid)
-            result = classify_fragment(frag_model, ch_corpus, fid)
-            result["hunt_overlap"] = candidate.get("overlap_size", 0)
-            result["hunt_tablet"] = candidate.get("tablet", "?")
-            results.append(result)
+        result = classify_fragment(model, ch_corpus, fid)
+        result["hunt_overlap"] = candidate["overlap_size"]
+        result["hunt_tablet"] = candidate["tablet"]
+        results.append(result)
 
-            if result["level"] in ("VERY HIGH", "HIGH"):
-                log.info("  %s [%s %.0f%%] gilg_rank=#%d, top=%s (%.3f), gilg_score=%.3f",
-                         fid, result["level"], result["probability"]*100,
-                         result["best_gilg_rank"], result["top_match_id"],
-                         result["top_match_score"], result["best_gilg_score"])
-        except Exception as e:
-            log.warning("  %s: error — %s", fid, str(e)[:60])
-
-    results.sort(key=lambda r: -r["probability"])
-
-    very_high = [r for r in results if r["level"] == "VERY HIGH"]
-    high = [r for r in results if r["level"] == "HIGH"]
-    medium = [r for r in results if r["level"] == "MEDIUM"]
-    low = [r for r in results if r["level"] == "LOW"]
-    very_low = [r for r in results if r["level"] == "VERY LOW"]
-
-    log.info("RESULTS: %d VERY HIGH, %d HIGH, %d MEDIUM, %d LOW, %d VERY LOW",
-             len(very_high), len(high), len(medium), len(low), len(very_low))
-
-    # Write report
-    lines = []
-    lines.append("=" * 72)
-    lines.append("  FRAGMENT CLASSIFICATION — ALL-CORPUS PROBABILITY RANKING")
-    lines.append(f"  Fragments classified: {len(results)}")
-    lines.append(f"  Literary texts in corpus: {len(ch_corpus)}")
-    lines.append(f"  Runtime: {time.time() - t_start:.0f}s")
-    lines.append("=" * 72)
-    lines.append("")
-    lines.append("Method: Each fragment is matched against ALL 198 literary chapters")
-    lines.append("in the eBL corpus (not just Gilgamesh). The probability reflects")
-    lines.append("whether Gilgamesh ranks as the best match vs all other known texts.")
-    lines.append("")
-    lines.append("Probability = weighted combination of:")
-    lines.append("  - Rank position (is Gilgamesh #1 or #50?)")
-    lines.append("  - Score ratio (how close to the top match?)")
-    lines.append("  - Top-10 dominance (how many of top 10 are Gilgamesh?)")
-    lines.append("")
-
-    if validation_result:
-        lines.append("-" * 72)
-        lines.append("  VALIDATION: K.19276 (confirmed Gilgamesh, Andrew George BGE 2003)")
-        lines.append(f"  Probability: {validation_result['probability']:.0%}")
-        lines.append(f"  Gilgamesh rank: #{validation_result['best_gilg_rank']} of {validation_result['total_chapters']}")
-        lines.append(f"  Gilgamesh in top-5: {validation_result['gilg_in_top5']}/5")
-        lines.append(f"  Top match: {validation_result['top_match_id']} ({validation_result['top_match_score']:.3f})")
-        lines.append("-" * 72)
-        lines.append("")
-
-    for r in results:
-        if r["level"] in ("VERY LOW",):
-            continue
-
-        lines.append("-" * 72)
-        tag = "★" if r["level"] in ("VERY HIGH", "HIGH") else " "
-        lines.append(f"  {tag} {r['fragment_id']}   Probability: {r['probability']:.0%}   [{r['level']}]")
-        lines.append(f"    Gilgamesh rank: #{r['best_gilg_rank']} of {r['total_chapters']} texts")
-        lines.append(f"    Best Gilgamesh match: {r['best_gilg_chapter']} (score: {r['best_gilg_score']:.3f})")
-        lines.append(f"    #1 overall match: {r['top_match_id']} (score: {r['top_match_score']:.3f})")
-        lines.append(f"    Gilgamesh in top-5: {r['gilg_in_top5']}/5 | top-10: {r['gilg_in_top10']}/10")
-        lines.append(f"    Hunt: matched Tablet {r['hunt_tablet']}, overlap={r['hunt_overlap']} ngrams")
-        lines.append(f"    Top 10 matches:")
-        for m in r["top_10"]:
-            gilg_marker = " ← GILGAMESH" if m["is_gilgamesh"] else ""
-            lines.append(f"      #{m['rank']:>2}  {m['score']:.4f}  {m['id']}{gilg_marker}")
-        lines.append("")
-
-    lines.append("-" * 72)
-    lines.append(f"  VERY LOW confidence (Gilgamesh not in top 30): {len(very_low)} fragments")
-    lines.append("-" * 72)
-
-    output_path = OUTPUT_DIR / "classification.md"
-    output_path.write_text("\n".join(lines))
-
+    results.sort(key=lambda r: (-r["probability"], r["fragment_id"]))
     json_path = FRAGMENTS_DIR / "classification.json"
     json_path.write_text(json.dumps(results, indent=2, ensure_ascii=False))
-
-    log.info("Report: %s", output_path)
-    log.info("Done in %.1fs", time.time() - t_start)
-    print(f"\nVERY HIGH: {len(very_high)} | HIGH: {len(high)} | MEDIUM: {len(medium)} | LOW: {len(low)} | VERY LOW: {len(very_low)}")
-    print(f"Report: {output_path}")
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    (OUTPUT_DIR / "classification.md").write_text(report.render_classification(results))
+    log.info("Classified %d fragments in %.1fs", len(results), time.time() - t_start)
 
 
 if __name__ == "__main__":
-    main()
+    args = ranking_options(__doc__)
+    configure_logging(log)
+    main(skip_unavailable=args.skip_unavailable)

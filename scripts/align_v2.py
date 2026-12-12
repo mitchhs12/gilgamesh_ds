@@ -19,6 +19,13 @@ from urllib.parse import quote
 import requests
 from tqdm import tqdm
 
+if __package__:
+    from . import report
+    from .retrieval import configure_logging, reference_flags, shortlist
+else:
+    import report
+    from retrieval import configure_logging, reference_flags, shortlist
+
 DATA_DIR = Path(__file__).parent.parent / "data"
 FRAGMENTS_DIR = DATA_DIR / "fragments"
 OUTPUT_DIR = Path(__file__).parent.parent / "output"
@@ -27,14 +34,7 @@ CACHE_DIR = DATA_DIR / "cache"
 BASE_URL = "https://www.ebl.lmu.de/api"
 SB_TABLETS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"]
 
-LOG_DIR = Path(__file__).parent.parent / "logs"
-LOG_DIR.mkdir(exist_ok=True)
-LOG_FILE = LOG_DIR / "align_v2.log"
 log = logging.getLogger("align_v2")
-log.setLevel(logging.INFO)
-for handler in [logging.FileHandler(LOG_FILE, mode="w"), logging.StreamHandler()]:
-    handler.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] %(message)s", datefmt="%H:%M:%S"))
-    log.addHandler(handler)
 
 MAX_WORKERS = 10
 
@@ -50,7 +50,7 @@ def tokenize_atf(atf_line: str) -> set[str]:
     line = re.sub(r'%\w+', '', line)                # language shifts
 
     # Remove brackets and damage markers but keep the readings
-    line = re.sub(r'[[\](){}?!#*°\\]', '', line)
+    line = re.sub(r'[\[\](){}?!#*°\\]', '', line)
     line = re.sub(r'\.\.\.\s*', '', line)           # ellipsis
 
     # Split into tokens
@@ -237,10 +237,7 @@ def main():
     # Load candidates
     hunt_path = FRAGMENTS_DIR / "all_candidates.json"
     hunt = json.loads(hunt_path.read_text())
-    candidates = hunt.get("new_discoveries", [])
-    high_conf = [c for c in candidates if c.get("overlap_size", 0) >= 5]
-    high_conf.sort(key=lambda x: -x.get("overlap_size", 0))
-    top = high_conf[:50]  # Top 50
+    top = shortlist(hunt["new_discoveries"])[:50]
 
     log.info("Top %d candidates selected", len(top))
 
@@ -303,7 +300,7 @@ def main():
             [r.get("notes", "") + r.get("id", "") for r in refs]
             + trad_refs + [notes_text]
         ).lower()
-        already_gilg = any(term in all_ref_text for term in ["gilgam", "bge", "george gilg"])
+        already_gilg, _ = reference_flags(all_ref_text)
 
         alignments = align_fragment(frag_lines, chapters[tablet])
         if not alignments:
@@ -345,7 +342,7 @@ def main():
         })
 
         if level in ("HIGH", "MEDIUM"):
-            tag = " [ALREADY KNOWN]" if already_gilg else ""
+            tag = " [PRIOR REFERENCE]" if already_gilg else ""
             log.info("  %s [%s] → Tablet %s lines %s–%s (%.0f%%, %d consec)%s",
                      fid, level, tablet, best["start_line"], best["end_line"],
                      best["score"]*100, best["max_consecutive"], tag)
@@ -361,43 +358,9 @@ def main():
 
     log.info("Results: %d HIGH, %d MEDIUM, %d LOW", len(high), len(medium), len(low))
 
-    # Step 4: Write report with visual alignments
-    log.info("STEP 4: Writing report...")
-
-    out = []
-    out.append("=" * 72)
-    out.append("  ATF ALIGNMENT REPORT v2 — VISUAL INSPECTION")
-    out.append(f"  Fragments analyzed: {len(results)}")
-    out.append(f"  HIGH: {len(high)} | MEDIUM: {len(medium)} | LOW: {len(low)}")
-    out.append(f"  Runtime: {time.time() - t_start:.0f}s")
-    out.append("=" * 72)
-    out.append("")
-    out.append("Method: Fragment ATF transliterations aligned against chapter ATF")
-    out.append("readings at each text line position. Tokens = syllabic readings")
-    out.append("extracted from manuscript attestations, properly mapped to line numbers.")
-    out.append("")
-
-    for r in results:
-        if r["level"] == "LOW":
-            continue
-
-        known_tag = " *** ALREADY IDENTIFIED AS GILGAMESH ***" if r["already_known_gilgamesh"] else ""
-        out.append("-" * 72)
-        out.append(f"  {r['fragment_id']} [{r['level']}]{known_tag}")
-        out.append(f"  Description: {r['description']}")
-        if r["notes"]:
-            out.append(f"  Notes: {r['notes']}")
-        out.append(f"  Link: https://www.ebl.lmu.de/library/{r['fragment_id']}")
-        out.append("")
-        out.append(r["visual"])
-        out.append("")
-
-    out.append("-" * 72)
-    out.append(f"  LOW confidence: {len(low)} fragments (not shown)")
-    out.append("-" * 72)
-
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     output_path = OUTPUT_DIR / "alignments_v2.md"
-    output_path.write_text("\n".join(out))
+    output_path.write_text(report.render_visual_alignments(results), encoding="utf-8")
 
     json_path = FRAGMENTS_DIR / "alignments_v2.json"
     json_path.write_text(json.dumps(results, indent=2, ensure_ascii=False))
@@ -409,4 +372,5 @@ def main():
 
 
 if __name__ == "__main__":
+    configure_logging(log)
     main()

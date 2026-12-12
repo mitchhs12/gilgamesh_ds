@@ -1,40 +1,30 @@
-########################################################################
-#                        THE EPIC OF GILGAMESH                         #
-#                     Standard Babylonian Version                      #
-#                                                                      #
-#      Assembled from the Electronic Babylonian Literature (eBL)       #
-#                      Fragmentarium — ebl.lmu.de                      #
-########################################################################
+THE EPIC OF GILGAMESH
+Standard Babylonian version
+Electronic Babylonian Literature (eBL) Fragmentarium
+https://www.ebl.lmu.de/corpus/L/1/4
 
-COMPLETENESS (two-tier):
-  Directly attested (readable on clay):  1071/2683 lines (40%)
-  Total coverage (incl. reconstruction): 2545/2683 lines (95%)
-  Full lacunae (no text at all):         138/2683 lines
+In the first reconstruction variant, 2,545 of 2,683 lines (94.9%)
+contain alphabetic text. Of these, 1,071 have no bracketed letters
+and 1,474 contain at least one bracketed letter.
 
-The difference between 40% and 95% is the 1474 lines
-where scholars have reconstructed text [in square brackets] based on
-parallel passages, repetitive patterns, and contextual inference.
-These restorations range from near-certain to speculative.
+The symbols describe the share of letters within square brackets.
+The markup cannot measure the physical condition of the tablets.
 
-LEGEND:
-  █  Directly attested — readable on the clay tablet
-  ▓  Partially attested — some text direct, some [reconstructed]
-  ▒  Mostly reconstructed — predominantly [brackets]
-  ░  Fully reconstructed — entirely [scholarly restoration]
-  [LACUNA] — text missing, no reconstruction available
-
-Source: Electronic Babylonian Literature (eBL) Fragmentarium
-        Ludwig-Maximilians-Universität München
-        https://www.ebl.lmu.de/corpus/L/1/4
+  █  Complete         No bracketed letters
+  ▓  Partial          Up to half the letters in brackets
+  ▒  Fragmentary      More than half but less than all in brackets
+  ░  Reconstructed    Every letter in brackets
+  [LACUNA]            No alphabetic text in this variant
 
 
 ========================================================================
   TABLET I — "He Who Saw the Deep"
   Lines: 300
-  Directly attested:     161 (54%)  █ readable on clay
-  Partially attested:    138        ▓ mix of direct + [brackets]
-  Fully reconstructed:     0        ░ entirely [scholarly restoration]
-  Missing (lacunae):       1        ▁ no text at all
+  █ Complete         161
+  ▓ Partial          113
+  ▒ Fragmentary       25
+  ░ Reconstructed      0
+    Missing            1
 ========================================================================
 ▒    1. [ša nagba īmuru i]šdī māti
         [He who saw the Deep, the] foundation of the country,
@@ -641,10 +631,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET II — "The Coming of Enkidu"
   Lines: 187
-  Directly attested:      74 (40%)  █ readable on clay
-  Partially attested:     90        ▓ mix of direct + [brackets]
-  Fully reconstructed:     3        ░ entirely [scholarly restoration]
-  Missing (lacunae):      20        ▁ no text at all
+  █ Complete          74
+  ▓ Partial           64
+  ▒ Fragmentary       26
+  ░ Reconstructed      3
+    Missing           20
 ========================================================================
 ▒    1. [enkīdu] aš[ib] maharša [ittaš]qū?
         [Enkidu] was sitting before her, […] …
@@ -1017,10 +1008,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET III — "Preparations for the Journey"
   Lines: 209
-  Directly attested:      87 (42%)  █ readable on clay
-  Partially attested:     95        ▓ mix of direct + [brackets]
-  Fully reconstructed:     0        ░ entirely [scholarly restoration]
-  Missing (lacunae):      27        ▁ no text at all
+  █ Complete          87
+  ▓ Partial           71
+  ▒ Fragmentary       24
+  ░ Reconstructed      0
+    Missing           27
 ========================================================================
 ▒    1. [ana kāri ša] uruk [ṭihâ ina šulmi]
         ‘[Come back in safety] to [the quay of] Uruk!
@@ -1417,10 +1409,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET IV — "The Journey to the Cedar Forest"
   Lines: 175
-  Directly attested:      12 (7%)  █ readable on clay
-  Partially attested:     96        ▓ mix of direct + [brackets]
-  Fully reconstructed:    55        ░ entirely [scholarly restoration]
-  Missing (lacunae):      12        ▁ no text at all
+  █ Complete          12
+  ▓ Partial           66
+  ▒ Fragmentary       30
+  ░ Reconstructed     55
+    Missing           12
 ========================================================================
 ▓    1. [ana ešrā] bēr iksupū kusāpa
         [At twenty] leagues they broke bread,
@@ -1773,10 +1766,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET V — "The Combat with Humbaba"
   Lines: 274
-  Directly attested:      91 (33%)  █ readable on clay
-  Partially attested:    156        ▓ mix of direct + [brackets]
-  Fully reconstructed:     3        ░ entirely [scholarly restoration]
-  Missing (lacunae):      24        ▁ no text at all
+  █ Complete          91
+  ▓ Partial          139
+  ▒ Fragmentary       17
+  ░ Reconstructed      3
+    Missing           24
 ========================================================================
 █    1. izzizzū-ma inappatū qišta
         They stood  marvelling  at the forest,
@@ -2309,10 +2303,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET VI — "Ishtar and the Bull of Heaven"
   Lines: 183
-  Directly attested:      97 (53%)  █ readable on clay
-  Partially attested:     85        ▓ mix of direct + [brackets]
-  Fully reconstructed:     1        ░ entirely [scholarly restoration]
-  Missing (lacunae):       0        ▁ no text at all
+  █ Complete          97
+  ▓ Partial           75
+  ▒ Fragmentary       10
+  ░ Reconstructed      1
+    Missing            0
 ========================================================================
 █    1. imsi malêšu ubbib tillêšu
         He washed his matted hair, he cleaned his equipment,
@@ -2684,10 +2679,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET VII — "The Death of Enkidu"
   Lines: 219
-  Directly attested:      50 (23%)  █ readable on clay
-  Partially attested:    145        ▓ mix of direct + [brackets]
-  Fully reconstructed:     0        ░ entirely [scholarly restoration]
-  Missing (lacunae):      24        ▁ no text at all
+  █ Complete          50
+  ▓ Partial          130
+  ▒ Fragmentary       15
+  ░ Reconstructed      0
+    Missing           24
 ========================================================================
 █    1. ibrī aššu mīnâ-ma imtallikū ilū rabûtu
         ‘My friend, for what reason were the great gods taking counsel?’
@@ -3110,10 +3106,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET VIII — "The Mourning of Enkidu"
   Lines: 206
-  Directly attested:      77 (37%)  █ readable on clay
-  Partially attested:    115        ▓ mix of direct + [brackets]
-  Fully reconstructed:     3        ░ entirely [scholarly restoration]
-  Missing (lacunae):      11        ▁ no text at all
+  █ Complete          77
+  ▓ Partial           90
+  ▒ Fragmentary       25
+  ░ Reconstructed      3
+    Missing           11
 ========================================================================
 █    1. mimmû šēri ana namāri
         At the very first light of dawn,
@@ -3533,10 +3530,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET IX — "The Wanderings of Gilgamesh"
   Lines: 137
-  Directly attested:      48 (35%)  █ readable on clay
-  Partially attested:     82        ▓ mix of direct + [brackets]
-  Fully reconstructed:     2        ░ entirely [scholarly restoration]
-  Missing (lacunae):       5        ▁ no text at all
+  █ Complete          48
+  ▓ Partial           56
+  ▒ Fragmentary       26
+  ░ Reconstructed      2
+    Missing            5
 ========================================================================
 █    1. gilgāmeš ana enkīdu ibrīšu
         For his friend Enkidu Gilgameš
@@ -3815,10 +3813,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET X — "At the Edge of the World"
   Lines: 325
-  Directly attested:      96 (30%)  █ readable on clay
-  Partially attested:    192        ▓ mix of direct + [brackets]
-  Fully reconstructed:    30        ░ entirely [scholarly restoration]
-  Missing (lacunae):       7        ▁ no text at all
+  █ Complete          96
+  ▓ Partial          129
+  ▒ Fragmentary       63
+  ░ Reconstructed     30
+    Missing            7
 ========================================================================
 █    1. šiduri sābītu ša ina sapan tâmti ašbat
         Šiduri was an ale-wife who lived by the sea-shore.
@@ -4478,10 +4477,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET XI — "The Flood"
   Lines: 329
-  Directly attested:     242 (74%)  █ readable on clay
-  Partially attested:     85        ▓ mix of direct + [brackets]
-  Fully reconstructed:     0        ░ entirely [scholarly restoration]
-  Missing (lacunae):       2        ▁ no text at all
+  █ Complete         242
+  ▓ Partial           82
+  ▒ Fragmentary        3
+  ░ Reconstructed      0
+    Missing            2
 ========================================================================
 █    1. gilgāmeš ana šâšū-ma izakkara ana ūta-napišti rūqi
         Gilgameš spoke to him, to Ūta-napišti the Far-Away.
@@ -5147,10 +5147,11 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 ========================================================================
   TABLET XII — "Enkidu and the Netherworld"
   Lines: 139
-  Directly attested:      36 (26%)  █ readable on clay
-  Partially attested:     94        ▓ mix of direct + [brackets]
-  Fully reconstructed:     4        ░ entirely [scholarly restoration]
-  Missing (lacunae):       5        ▁ no text at all
+  █ Complete          36
+  ▓ Partial           56
+  ▒ Fragmentary       38
+  ░ Reconstructed      4
+    Missing            5
 ========================================================================
 ▓    1. ūma pukku ina bīt nagāri lū ēz[ib]
         “Today, had I only left the ball in the carpenter’s workshop!
@@ -5427,31 +5428,19 @@ Source: Electronic Babylonian Literature (eBL) Fragmentarium
 █  153. šukkulāt diqāri kusīpāt akali ša ina sūqi nadâ ikkal
         He eats the scrapings from the pot (and) crusts of bread that are thrown away in the street.’
 
+LINE COUNTS BY BRACKET DENSITY
 
-========================================================================
-  COMPLETENESS SUMMARY
-========================================================================
-
-  Tablet  | Lines | Attested |  Partial | Reconstr | Missing | Clay %% | Total %%
-  --------|-------|----------|----------|----------|---------|---------|--------
-        I |   300 |      161 |      138 |        0 |       1 |    54%  |   100%
-       II |   187 |       74 |       90 |        3 |      20 |    40%  |    89%
-      III |   209 |       87 |       95 |        0 |      27 |    42%  |    87%
-       IV |   175 |       12 |       96 |       55 |      12 |     7%  |    93%
-        V |   274 |       91 |      156 |        3 |      24 |    33%  |    91%
-       VI |   183 |       97 |       85 |        1 |       0 |    53%  |   100%
-      VII |   219 |       50 |      145 |        0 |      24 |    23%  |    89%
-     VIII |   206 |       77 |      115 |        3 |      11 |    37%  |    95%
-       IX |   137 |       48 |       82 |        2 |       5 |    35%  |    96%
-        X |   325 |       96 |      192 |       30 |       7 |    30%  |    98%
-       XI |   329 |      242 |       85 |        0 |       2 |    74%  |    99%
-      XII |   139 |       36 |       94 |        4 |       5 |    26%  |    96%
-  --------|-------|----------|----------|----------|---------|---------|--------
-    TOTAL |  2683 |     1071 |     1373 |      101 |     138 |    40%  |    95%
-
-  "Clay %%"  = lines directly readable on extant tablet fragments
-  "Total %%" = all lines including scholarly [reconstructions]
-
-  The gap between these two numbers (95% - 40% = 55%) represents
-  1474 lines of scholarly restoration that new fragment
-  discoveries could either confirm or correct.
+ Tablet |    Lines | Complete |  Partial |    Frag. |   Recon. |  Missing
+      I |      300 |      161 |      113 |       25 |        0 |        1
+     II |      187 |       74 |       64 |       26 |        3 |       20
+    III |      209 |       87 |       71 |       24 |        0 |       27
+     IV |      175 |       12 |       66 |       30 |       55 |       12
+      V |      274 |       91 |      139 |       17 |        3 |       24
+     VI |      183 |       97 |       75 |       10 |        1 |        0
+    VII |      219 |       50 |      130 |       15 |        0 |       24
+   VIII |      206 |       77 |       90 |       25 |        3 |       11
+     IX |      137 |       48 |       56 |       26 |        2 |        5
+      X |      325 |       96 |      129 |       63 |       30 |        7
+     XI |      329 |      242 |       82 |        3 |        0 |        2
+    XII |      139 |       36 |       56 |       38 |        4 |        5
+  TOTAL |     2683 |     1071 |     1071 |      302 |      101 |      138

@@ -1,52 +1,28 @@
-# Candidate Gilgamesh Fragment Identifications
-## Report for the Electronic Babylonian Literature (eBL) Team
+# Field notes from the first sign alignment
 
-**Date:** 2026-04-05
-**Author:** Mitchell Spencer
-**Method:** Automated n-gram matching + positional ABZ sign alignment
-**Tools:** eBL Fragmentarium API, ebl-ngram-matcher (Simonjetz et al., LREC-COLING 2024)
+**Mitchell Spencer · 5 April 2026 · Historical observations**
 
----
+These notes preserve the initial inspection of catalogue records and
+transliterations. Some readings changed during later reference checks. Use the
+[final report](final_report.md) for the current reading list. The excerpts
+below document what prompted a closer look at each fragment.
 
-## Summary
+## What the offsets mean
 
-Using the eBL's own n-gram matching algorithm and a custom positional sign alignment
-pipeline, we searched **36,158 transliterated fragments** in the Fragmentarium against
-all 12 tablets of the Standard Babylonian Epic of Gilgamesh.
+The original run aligned sign sequences in sliding windows over a composite
+tablet. It aligned 75 fragments, of which 64 met all three cutoffs for high
+overlap (at least 40% of signs, three consecutive lines and ten matches).
+Offsets in these notes index a composite sign sequence. They do not establish a
+line number in a critical edition. The [transliteration comparison](alignments_v2.md)
+can place the same fragment elsewhere. For example, ND.5513 matched positions
+13–27 by signs and 108–122 by transliteration.
 
-After filtering by sign match quality, consecutive line alignment, and genre exclusion,
-we identified **64 fragments at high confidence** that positionally align to specific
-sections of the Gilgamesh text but are **not currently catalogued as Gilgamesh manuscripts**.
+A strong overlap alone cannot establish an attribution. K.19276 had a prior
+reference, while the note on K.18518 argues against a Gilgamesh attribution.
+The [reference checks](final_report.md) explain why these
+two examples do not appear on the reading list.
 
-Several of these are particularly noteworthy and are presented below for expert review.
-
----
-
-## Methodology
-
-1. **N-gram matching**: Used `ebl-ngram-matcher` (length-weighted overlap coefficient,
-   threshold 0.5) to compare each SB Gilgamesh tablet against all 36,158 fragments.
-   This identified 1,306 candidate fragments.
-
-2. **Genre filtering**: Excluded fragments already classified as letters, administrative,
-   or legal texts (95 removed, 943 literary/unclassified retained).
-
-3. **Positional sign alignment**: For the top 100 candidates by n-gram overlap, we
-   extracted their ABZ sign sequences and performed sliding-window alignment against
-   the composite sign sequence of each Gilgamesh tablet (merged from all known manuscripts).
-   Each position was scored by: percentage of fragment signs matching chapter signs,
-   number of consecutive matching lines, and total sign matches.
-
-4. **Confidence classification**: HIGH confidence requires >40% sign match AND >3
-   consecutive matching lines AND >10 total sign matches.
-
----
-
-## Tier 1: Strongest Candidates (Unidentified, High Alignment)
-
-These fragments have NO corpus links, NO assigned genre, and strong positional
-alignment to Gilgamesh. They are the most likely to be undiscovered Gilgamesh manuscripts.
-
+## Case notes
 
 ### K.19276 — TABLET X, lines 32-44
 - **Collection:** Kuyunjik (Library of Ashurbanipal)
@@ -55,7 +31,7 @@ alignment to Gilgamesh. They are the most likely to be undiscovered Gilgamesh ma
 - **Genre:** NONE
 - **Has photo:** Yes
 - **Sign match:** 22/34 signs (65%), 6 consecutive matching lines
-- **KEY EVIDENCE:** Line 2' contains `{d}GIŠ-gim₂-maš` — Gilgamesh's name in cuneiform
+- **KEY EVIDENCE:** Line 7' contains `{d}GIŠ-gim₂-maš` — Gilgamesh's name in cuneiform
 - **ATF:**
 ```
 @obverse
@@ -72,7 +48,7 @@ $ single ruling
 - **Assessment:** Fragment explicitly names Gilgamesh TWICE (lines 7'-8') and contains
   dialogue structure ("secondly he speaks to Gilgamesh" / "Gilgamesh to him says").
   This aligns with Tablet X where Gilgamesh is in dialogue with Urshanabi/Siduri.
-  **This is almost certainly a Gilgamesh manuscript.**
+  The later reference check flagged a prior identification.
 - **Link:** https://www.ebl.lmu.de/library/K.19276
 
 
@@ -93,8 +69,9 @@ $ single ruling
 5'. [...] lu
 6'. [...] x
 ```
-- **Assessment:** Perfect sign match at the opening of Tablet XI (the Flood narrative).
-  Small fragment but every sign matches. Needs expert visual inspection.
+- **Assessment:** All 11 signs matched in this window. The catalogue note reads
+  “probably not Gilgameš X 230ff. [ZsF]”. The automated reference filter
+  therefore excludes this fragment despite the high sign overlap.
 - **Link:** https://www.ebl.lmu.de/library/K.18518
 
 
@@ -106,9 +83,9 @@ $ single ruling
 - **Has photo:** Yes
 - **Sign match:** 29/44 signs (66%), 14 out of 15 consecutive matching lines
 - **ATF:** 15 lines of fragmentary text on obverse
-- **Assessment:** 14 consecutive matching lines is exceptionally strong positional evidence.
-  This is a substantial fragment (15 lines) aligning to the early part of Tablet XI.
-  **Strong candidate for an unrecognized Gilgamesh XI manuscript.**
+- **Assessment:** The first alignment found a long sequence of matching lines.
+  The later token comparison places the highest-scoring window elsewhere.
+  Neither method establishes a physical join.
 - **Link:** https://www.ebl.lmu.de/library/ND.5513
 
 
@@ -132,7 +109,7 @@ $ single ruling
   (line 3'), "the gods" (DINGIR-MEŠ, lines 2', 4'), and heaven (AN-e, line 5').
   This vocabulary is consistent with the flood narrative in Tablet XI where the gods
   are described watching the flood. Explicitly marked "Unidentified" in the catalogue.
-  **Strong candidate.**
+  The later ensemble score falls below the review threshold.
 - **Link:** https://www.ebl.lmu.de/library/BM.38900
 
 
@@ -173,10 +150,10 @@ $ single ruling
 
 ---
 
-## Tier 2: Strong Candidates (Already Classified, But Not As Gilgamesh)
+## Comparing other genres
 
-These fragments have existing genre/text classifications that may be incorrect,
-given their strong sign alignment to Gilgamesh.
+Related vocabulary and formulaic language can explain apparent overlap. Retain
+the catalogue readings when assessing the alternatives.
 
 
 ### K.18674 — TABLET VII, lines 28-34
@@ -184,8 +161,7 @@ given their strong sign alignment to Gilgamesh.
 - **Corpus links:** Maqlû (incantation series)
 - **Sign match:** 14/14 (100%), 5 consecutive lines
 - **Note:** Currently linked to Maqlû. The 100% sign match with Gilgamesh VII
-  suggests this fragment may have been misattributed, or it may contain a
-  passage shared between texts. Worth reviewing.
+  warrants a check for shared formulas in the two texts.
 - **Link:** https://www.ebl.lmu.de/library/K.18674
 
 
@@ -212,7 +188,7 @@ given their strong sign alignment to Gilgamesh.
 - **Genre:** Aluzinnu Text
 - **Sign match:** 20/24 (83%), 6 consecutive lines
 - **Note:** Classified as love poetry, but 83% sign match with Tablet VII (Death of
-  Enkidu) across 6 consecutive lines is remarkable. Possible misclassification.
+  Enkidu) across 6 consecutive lines warrants comparing the actual passages.
 - **Link:** https://www.ebl.lmu.de/library/K.20817
 
 
@@ -226,7 +202,7 @@ given their strong sign alignment to Gilgamesh.
 
 ---
 
-## Tier 3: Notable Mentions
+## Additional observations from the first pass
 
 | Fragment | Tablet | Position | Match | Consec | Description |
 |----------|--------|----------|-------|--------|-------------|
@@ -242,37 +218,7 @@ given their strong sign alignment to Gilgamesh.
 
 ---
 
-## Recommendation
-
-**K.19276** should be examined first — it contains Gilgamesh's name twice and dialogue
-structure consistent with Tablet X. This is, in our assessment, almost certainly an
-unrecognized Gilgamesh manuscript.
-
-**ND.5513**, **BM.38900**, and **BM.39059** are all unidentified fragments with strong
-multi-line alignment to Tablet XI and should be high priority for expert review.
-
-We would welcome the opportunity to discuss these findings with the eBL team and
-provide the full alignment data for further analysis.
-
----
-
-## Contact
-
-This analysis was conducted using the publicly available eBL API and the open-source
-ebl-ngram-matcher. Full code and data available on request.
-
-**eBL Project Contact:**
-- Prof. Dr. Enrique Jiménez, Ludwig-Maximilians-Universität München
-- Website: https://www.ebl.lmu.de
-- Email: ebl@lmu.de (project contact)
-
----
-
-## Technical Appendix
-
-- Fragments searched: 36,158
-- N-gram threshold: 0.5 (length-weighted overlap coefficient)
-- Alignment method: Sliding-window ABZ sign matching against composite manuscript signs
-- Confidence criteria: >40% sign match, >3 consecutive lines, >10 total matches
-- Pipeline runtime: ~4 minutes total
-- All data sourced from eBL API (https://www.ebl.lmu.de/api/)
+The [saved sign alignments](alignments.md) include competing positions and
+[the first-pass results](fragment_candidates.md) include catalogue links.
+The original observations above are historical and are not regenerated by the
+report command.

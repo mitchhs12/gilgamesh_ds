@@ -35,7 +35,7 @@ def fetch_chapter_listing():
 def fetch_chapter_display(stage: str, name: str):
     """Fetch the display data for a single chapter (includes ATF, translations, manuscripts)."""
     encoded_stage = quote(stage)
-    encoded_name = quote(name)
+    encoded_name = quote(name, safe="")
     url = f"{BASE_URL}/texts/{GILGAMESH_PATH}/chapters/{encoded_stage}/{encoded_name}/display"
     resp = requests.get(url, timeout=60)
     resp.raise_for_status()
@@ -44,7 +44,7 @@ def fetch_chapter_display(stage: str, name: str):
 
 def safe_filename(stage: str, name: str) -> str:
     """Create a filesystem-safe filename from stage and chapter name."""
-    stage_clean = stage.replace(" ", "_")
+    stage_clean = stage.replace(" ", "_").replace("/", "_")
     name_clean = name.replace("/", "_").replace("₁", "1").replace("₂", "2").replace("₃", "3")
     return f"{stage_clean}_{name_clean}.json"
 
@@ -55,8 +55,6 @@ def main():
     # Step 1: Get chapter listing
     listing = fetch_chapter_listing()
     listing_path = RAW_DIR / "chapter_listing.json"
-    listing_path.write_text(json.dumps(listing, indent=2, ensure_ascii=False))
-    print(f"Saved chapter listing to {listing_path}")
 
     # Extract chapters from the listing
     chapters = []
@@ -93,7 +91,7 @@ def main():
         print(f"  [{i+1}/{len(chapters)}] Fetching: {stage} / {name} ...", end=" ", flush=True)
         try:
             data = fetch_chapter_display(stage, name)
-            filepath.write_text(json.dumps(data, indent=2, ensure_ascii=False))
+            filepath.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
             print(f"OK ({len(data.get('lines', []))} lines)")
             success += 1
         except requests.RequestException as e:
@@ -108,6 +106,9 @@ def main():
         print("Failed chapters:")
         for stage, name, err in failed:
             print(f"  {stage} / {name}: {err}")
+        sys.exit(1)
+    listing_path.write_text(json.dumps(listing, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Saved chapter listing to {listing_path}")
 
 
 if __name__ == "__main__":

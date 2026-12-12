@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gilgamesh · Fragment explorer</title>
+<style>
+:root{color-scheme:light;--ink:#1a302f;--paper:#faf8f2;--rule:#ced6ca;--accent:#11665b}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main,header>div{width:min(92%,1040px);margin:auto}
+header{background:#102f31;color:#fffef6;padding:34px 0}
+small{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:#f4bd84}
+h1{font:clamp(30px,5vw,56px)/1.15 Georgia,serif;letter-spacing:-.035em;margin:12px 0}
+h2{font:30px Georgia,serif;margin:0}
+p{max-width:78ch;margin:6px 0 12px}
+header p{color:#c9dfd9}
+dl{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding:23px 0;margin:0 0 22px;border-bottom:1px solid var(--rule)}
+dt{font-size:14px}dd{font-size:clamp(21px,3vw,30px);margin:0;font-weight:620;color:var(--accent)}
+form{display:flex;gap:15px;align-items:end;flex-wrap:wrap;margin:24px 0 8px}
+label{font-weight:600;font-size:14px;flex:1;min-width:min(260px,100%)}
+label:first-child{flex:2}
+input,select,button{height:43px;font:16px system-ui;border:1px solid #80948b;color:var(--ink);display:block;width:100%;background:white;border-radius:6px;margin-top:5px;padding:8px 12px}
+button{width:auto;cursor:pointer;background:var(--accent);color:white}
+output{display:block;margin:13px 0;font-size:14px}
+details{border-top:1px solid var(--rule)}
+summary{cursor:pointer;display:grid;gap:8px;align-items:center;grid-template-columns:1fr .8fr 1fr 1.1fr 16px;padding:15px 8px;font-variant-numeric:tabular-nums}
+summary:after{content:'+';font-size:21px}
+details[open] summary:after{content:'−'}
+summary:hover,details[open]{background:#ecf1e9}
+details[data-status="Reading list"] strong{color:var(--accent)}
+.body{padding:0 20px 14px}.body dl{grid-template-columns:repeat(4,1fr);padding:8px 0 12px;margin:0 0 13px}
+.body dd{font-size:21px}
+a{color:var(--accent);text-underline-offset:3px}
+footer{padding:24px 0 50px;border-top:1px solid var(--rule);font-size:14px}
+@media(max-width:680px){dl{grid-template-columns:repeat(3,1fr)}summary{grid-template-columns:1fr 1fr 20px;font-size:14px}summary:after{grid-area:1/3/3/4}.body dl{grid-template-columns:1fr 1fr}}
+</style>
+<header><div><small>Mitchell Spencer · eBL snapshot · $date</small>
+<h1>Searching for Gilgamesh</h1>
+<p>Which clay fragments merit a closer reading? Compare sign sequences, vocabulary and catalogue evidence, including records set aside because of earlier identifications.</p></div></header>
+<main>
+<dl>$numbers</dl>
+<h2>Inspect a fragment</h2>
+<p>Open a row to read its evidence. A rank of 1 means a Gilgamesh chapter came first.
+The screen requires a score of at least 0.500 and three supporting signals out of four.
+Scores rank leads for human review. They do not measure the probability of a match.</p>
+<p>Check the catalogue notes before interpreting a high score.
+The reading list excludes competing attributions. An unscored fragment has no saved result.</p>
+<form id="filter" hidden>
+<label>Search fragments and notes<input type="search" placeholder="Fragment ID, sign or text" id="q" autocomplete="off"></label>
+<label>Review status<select id="status"><option value="">All records</option>$options</select></label>
+<button type="reset">Reset</button>
+</form>
+<output id="matches" aria-live="polite"></output>
+<section aria-label="Selected fragments">$cards</section>
+<footer>Source: <a href="https://www.ebl.lmu.de/corpus/L/1/4">Electronic Babylonian Literature</a> ·
+<a href="https://github.com/mitchhs12/gilgamesh_ds">Project and methods</a>. All records are embedded. External links open online.</footer>
+</main>
+<script>
+const form = document.getElementById('filter');
+const rows = Array.from(document.querySelectorAll('details'));
+const items = rows.map(row => [row, row.textContent.toLowerCase()]);
+function apply() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const status = document.getElementById('status').value;
+  let count = 0;
+  for (const [row, text] of items) {
+    row.hidden = !text.includes(q) || Boolean(status && status !== row.dataset.status);
+    if (!row.hidden) count++;
+  }
+  document.getElementById('matches').textContent = count ? count + ' of ' + rows.length + ' records' : 'No matches. Clear the search or change the status.';
+}
+form.addEventListener('input', apply);
+form.addEventListener('reset', () => { for (const row of rows) row.open = false; setTimeout(apply, 0); });
+form.addEventListener('submit', event => event.preventDefault());
+form.hidden = false;
+apply();
+</script>
+</html>
