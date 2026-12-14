@@ -40,6 +40,63 @@ python3 scripts/report.py
 
 These commands recount the lines and render the saved search. Repeating the original live search is a separate operation.
 
+## Evaluate known manuscript readings
+
+Two offline pilots use manuscript readings from the saved editions. The first tests whether the system can locate a known line using other copies. The second ranks anonymous readings from Gilgamesh and four other works. Each pilot withholds manuscript groups from the reference index. The April fragment leads still require independent review.
+
+```bash
+python3 -B -S scripts/benchmark.py --html output/passages.html
+python3 -B -S scripts/controls.py
+```
+
+The [matched study protocol](data/controls/README.md) explains how the 64 pairs were selected, how to generate a blind review packet and how to compare two independent reviews. The panel contains editorial labels. Keep it separate from the review packet.
+
+### Learn to distinguish readings without an indexed parallel
+
+The [machine learning study](data/ml/README.md) trains a character classifier and a local context classifier, then learns to rank readings using their scores alongside overlap and BM25. It compares all five methods on the original readings, new matched pairs and additional manuscript holdouts. It needs NumPy from `requirements.txt` and runs offline.
+
+```bash
+python3 -B scripts/ml_study.py --csv output/ml_scores.csv --html output/ml_explorer.html
+```
+
+The command prints the study report. Both exports disclose the edition labels. On the original 42 pairs without a corresponding reference line, the combined ranker won 26. On 54 additional single-group pairs with listed parallels excluded, it won 34 and overlap earned 35 wins counting ties as half. Neither method consistently led across samples. The original search and the 17 leads remain unchanged.
+
+### Test contrastive learning and neighboring lines
+
+The [passage study](data/ml/CONTRASTIVE.md) keeps the manuscript splits and compares the same center readings with and without context. It also tests whether ordered neighboring matches can locate an absent line. The paired explorer discloses the edition labels.
+
+```bash
+python3 -B scripts/window_study.py --csv output/window_scores.csv --html output/window_explorer.html
+```
+
+On the 42 original uncovered pairs, the earlier learned ranker won 26 comparisons using the center alone and 33 when adjacent text was included where available. On 30 disjoint new pairs it went from 13 to 19 wins. The contrastive model went from 14 to 13 on those new pairs. These are exploratory results on selected, known works. The historical search stays unchanged.
+
+## Test specific gaps
+
+The [rediscovery study](data/gaps/README.md) masks a known passage across all reference copies and withholds its manuscript group. It asks whether the two surrounding readings recover the correct fragment among 100 candidates and locate it across the twelve tablets. These commands run offline with the standard library.
+
+```bash
+python3 -B -S scripts/gap_dossier.py --html output/gaps.html --csv output/gap_comparisons.csv
+python3 -B -S scripts/gap_dossier.py --trials output/rediscovery.csv
+```
+
+The correct fragment and position both reached the top ten in 328 of 916 simulations, including 328 of 457 with both boundaries indexed. The conservative screen raised five false flags in 916 pools with the true answer removed. Among the April leads, only four fragments supplied even one continuous three-row window at the benchmark minimum. None passed the screen for a specific gap. The explorer opens at printed XI 286 and separates manuscript evidence from editorial context.
+
+## Search beyond the shortlist
+
+The [expanded survey](data/survey/README.md) screens a current sign index of 40,021 records and a separate, overlapping archive of 23,288 distinct transliterations. The live full-text feed timed out. The sign screen is provisional because coded rows can contain restorations and omit physical breaks. The team’s earlier ML ranker was applied to the archive’s 393 forward matches.
+
+The 38 new dossiers include competing editions, surrounding readings and individual catalogue checks. No proposed restoration survived this review. Replay the frozen evidence offline with the standard library.
+
+```bash
+python3 -B -S scripts/survey.py --html output/survey.html --cases output/cases.csv --gaps output/gaps.csv
+python3 -B -S scripts/neighbor_review.py --html output/all_dossiers.html --csv output/all_cases.csv
+```
+
+The second command adds 27 follow-up comparisons for a total of 65 placements on 64 objects. Requiring a new matching sign pair on a neighboring line retained 184 of 215 correct flags and reduced false flags in answer-absent trials from five to one. Neither of the two surviving catalogue matches supports a restoration.
+
+The saved extracts adapt readings from the [Electronic Babylonian Library](https://www.ebl.lmu.de/about/library/) and the [2023 transliteration archive](https://zenodo.org/records/10018951). Credit goes to the eBL editors and contributors listed in the source editions and study protocols. The adapted eBL readings are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Changes include filtering damaged signs, grouping readings and adding research annotations. No photographs are included.
+
 ## Classification methods
 
 An n-gram is a sequence of signs. The [first pass](scripts/hunt.py) compares each fragment against the twelve tablets, keeping its highest-scoring match. The [baseline](scripts/classify.py) and [four-signal ranker](scripts/ensemble.py) then compare the selected fragments to chapters outside the epic as well.

@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gilgamesh · Manuscript comparisons</title>
+<style>
+:root{--ink:#183d3e;--muted:#586964;--rule:#d8d7c9;--paper:#f7f5ee;--clay:#9b4428;--mint:#dbece5;--white:#fffefa;--serif:Baskerville,"Iowan Old Style",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,select,input{font:inherit;color:inherit;background:var(--white);border:1px solid var(--rule);border-radius:5px;padding:7px 10px;min-width:0}
+button,select,input[type=checkbox]{cursor:pointer}
+button:hover,select:hover{background:#efeee6}
+:focus-visible{outline:3px solid #b47822;outline-offset:1px}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+a{color:inherit;text-underline-offset:3px}
+header{background:var(--ink);color:var(--white)}
+.wrap{max-width:1450px;margin:auto;padding:0 clamp(18px,4vw,68px)}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header .wrap{min-height:68px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;gap:14px;align-items:center;font:26px var(--serif)}
+.brand small{border-left:1px solid #648180;padding-left:16px;margin-left:6px;color:#ccdbd5;font:14px system-ui}
+header button{background:transparent;border-color:#74928c;color:white;font-size:14px;padding:8px 14px}
+header button:hover{background:#325953}
+.eyebrow{font:600 11px/1.5 system-ui;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
+#tablets{display:flex;gap:6px;align-items:center;padding:20px 0}
+#tablets span{margin-right:12px}
+#tablets button{flex:1;font:17px/1.35 var(--serif);padding:7px 0}
+main{display:grid;grid-template-columns:minmax(295px,34%) minmax(0,1fr);align-items:start;gap:22px}
+nav,.sheet{background:var(--white);border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+nav{position:sticky;top:8px}
+.tools{padding:15px 16px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;font-size:14px;border-bottom:1px solid var(--rule)}
+.tools .flex{grid-column:1/-1}
+#list{overflow-y:auto;height:clamp(386px,calc(100vh - 323px),950px);scrollbar-gutter:stable}
+.row{border:0;display:grid;width:100%;text-align:left;grid-template-columns:32px minmax(0,1fr);gap:8px;padding:13px 16px;border-bottom:1px solid #e7e6dd;border-radius:0;overflow-wrap:anywhere}
+.row[aria-current=true]{background:#e6efe9;box-shadow:inset 4px 0 #267260}
+.row .no{font:13px/1.85 ui-monospace,monospace;color:var(--muted)}
+.row .text{font:18px/1.3 var(--serif);display:block}
+.row .gloss{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:4px}
+small,.note,.gloss{font-size:13px;color:var(--muted);line-height:1.5}
+.restore{color:var(--clay)}
+.lead{padding:23px 28px 20px;background:#fdfaf1;border-bottom:1px solid var(--rule)}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(26px,2.35vw,38px)/1.2 var(--serif);margin:12px 0 5px;overflow-wrap:anywhere}
+h2{font:normal 25px/1.2 var(--serif)}
+h3{font:normal 21px/1.25 var(--serif)}
+#translation{font:italic 19px/1.4 var(--serif);color:#525e57}
+#details{padding:22px 28px}
+section+section{margin-top:20px}
+.details-label{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px}
+.tokens{font:21px/1.65 var(--serif);display:flex;flex-wrap:wrap;column-gap:7px;row-gap:3px;margin:6px 0;overflow-wrap:anywhere}
+mark{background:var(--mint);color:var(--ink);border-radius:3px;padding:0 3px}
+.cut{color:var(--clay)}
+input[type=checkbox]{accent-color:var(--ink);width:16px;height:16px;margin:0;vertical-align:middle}
+.query{border-left:3px solid #c4945b;padding-left:14px;margin:15px 0}
+.ranks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:13px 0 8px}
+.ranks button{text-align:left;padding:10px 14px}
+.ranks strong{display:block;font-size:16px;font-weight:550}
+.ranks span{font-size:13px}
+.ranks button[aria-pressed=true] span{color:#cae3da}
+.result{padding:13px 0 8px;border-top:1px solid var(--rule)}
+.result:first-of-type{margin-top:12px}
+.result .tokens{font-size:19px}
+.result summary{font-size:13px;cursor:pointer;color:var(--muted)}
+.result details p{margin:6px 0;font:17px/1.4 var(--serif)}
+.badge{color:#245c49;font-size:12px;padding:3px 7px;background:var(--mint);border-radius:4px}
+.why{background:#f5f2e6;border-radius:5px;padding:10px 14px;margin:12px 0;font-size:14px}
+footer{padding:19px 0 24px}
+dialog{max-width:min(720px,94vw);width:100%;border:1px solid var(--rule);background:var(--white);padding:25px;color:var(--ink);border-radius:10px}
+dialog::backdrop{background:#0e2829a6}
+dialog p{margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 3px;text-align:right;border-bottom:1px solid var(--rule)}
+th:first-child,td:first-child{text-align:left}
+caption{font-weight:600;text-align:left;margin:12px 0 3px}
+@media(max-width:940px){.wrap{padding-left:16px;padding-right:16px}main{gap:12px}.lead,#details{padding:18px}.tools{padding:12px}.tools input{grid-column:1/-1}.tools select{grid-column:1/-1}}
+@media(max-width:735px){main{display:block}nav{position:static;margin-bottom:14px}#list{height:204px}.brand small{display:none}#tablets{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding:12px 0}#tablets span{display:none}#tablets button{font-size:16px}.tools input,.tools select{grid-column:auto}.row{padding:9px 12px}.ranks button{padding:9px}.wrap{padding-left:12px;padding-right:12px}.lead,#details{padding:15px}.tokens{font-size:19px}.brand{font-size:22px;gap:8px}header button{font-size:13px;padding:7px}dialog{padding:14px;font-size:14px}table{font-size:12px}}
+</style>
+<header><div class="wrap flex">
+<div class="brand"><svg width="33" height="33" viewBox="0 0 36 36" fill="#e5b77d" aria-hidden="true"><path d="M2 3h14l-6 7-1 21-2-21ZM16 12h17l-11 3 11 4H16l2-4ZM16 23h17l-11 3 11 4H16l2-4Z"/></svg>Gilgamesh<small>Standard Babylonian manuscripts</small></div>
+<button id="method">Results &amp; method ↗</button>
+</div></header>
+<div class="wrap">
+<div id="tablets" role="group" aria-label="Tablet"></div>
+<main>
+<nav aria-label="Browse display rows">
+<div class="tools">
+<div class="flex"><span id="tabletName" class="eyebrow"></span><small id="count" aria-live="polite"></small></div>
+<input id="search" type="search" placeholder="Search text or row" aria-label="Search this tablet by text or row">
+<select id="filter" aria-label="Filter rows">
+<option value="all">All rows</option><option value="tested">Tested</option><option value="missing">Gaps</option><option value="restored">Bracketed</option>
+</select></div>
+<div id="list"></div>
+</nav>
+<article id="sheet" class="sheet">
+<div class="lead">
+<div class="flex"><span class="eyebrow" id="position"></span><small>First variant · <span class="restore">[brackets] mark restoration</span></small></div>
+<h1 id="text"></h1><p id="translation"></p>
+</div>
+<div id="details"></div>
+</article>
+</main>
+<footer class="note flex"><span>Display rows follow the saved edition order and can differ from printed line numbers.</span>
+<a href="https://www.ebl.lmu.de/corpus/L/1/4" target="_blank" rel="noreferrer">Source · Electronic Babylonian Literature ↗</a></footer>
+</div>
+<dialog id="results" aria-labelledby="resultsTitle">
+<div class="flex"><h2 id="resultsTitle">Can we locate a known line?</h2><form method="dialog"><button>Close</button></form></div>
+<div id="summary"></div>
+<p>Each query comes from one manuscript. Its entire group is removed before searching other copies across the twelve tablets. The edition supplies the target row. All variants at the same row count together. The composite always shows the first variant, which can differ from the query. It and the English translations provide context only.</p>
+<p>Groups combine shared museum numbers and related local sigla as a precaution against matching the same manuscript to itself. Some physical joins may remain unknown. Queries from a prolific manuscript contribute more to the totals.</p>
+<p>Both methods use single transliteration tokens and adjacent pairs. Overlap counts the fraction of distinct query terms found. BM25 weights rare terms more heavily and adjusts for document length. Each position takes its best witness score.</p>
+<p>Hit@10 means that the assigned position ranked in the first ten, counting a tie at its last rank. MRR averages reciprocal rank. Missing and zero-score targets earn zero. Masking removes the middle third of retained tokens to simulate further damage.</p>
+<p class="why">This experiment tests line placement within Gilgamesh. It cannot identify an unknown fragment or establish how often another work would be mistaken for the epic.</p>
+</dialog>
+<script type="application/json" id="payload"><!--BENCHMARK_DATA--></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const {tablets, readings, trials, minimum} = JSON.parse($("payload").textContent);
+const names = Object.keys(tablets);
+const escapeText = s => String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const text = s => s ? escapeText(s).replace(/\[[^\]]*\]?/g, s => '<span class="restore">'+s+'</span>') : "No composite reading";
+const n = v => v.toLocaleString("en-US");
+const locationKey = r => r.tablet+"/"+r.line;
+const byRow = new Map(), cases = new Map();
+readings.forEach((r,i) => {
+  const key = locationKey(r);
+  if (!byRow.has(key)) byRow.set(key,[]);
+  byRow.get(key).push(i);
+});
+for (const row of trials) {
+  if (!cases.has(row.query)) cases.set(row.query,{});
+  cases.get(row.query)[row.masked] = row;
+}
+const at = (name,line) => byRow.get(name+"/"+line) || [];
+const eligible = (name,line) => at(name,line).filter(i=>cases.has(i));
+let tablet = names[0], pos = null, selected = null, masked = false, method = "bm25";
+function results() {
+  const full = trials.filter(r=>!r.masked);
+  let out = '<p>'+n(full.length)+' queries met the minimum of '+minimum+' retained tokens. Another group had a reading at the assigned position for '+n(full.filter(r=>r.covered).length)+' queries.</p>';
+  for (const [title, subset] of [["All queries",trials],["With another reference at the target",trials.filter(r=>r.covered)]]) {
+    if (!subset.length) continue;
+    out += '<table><caption>'+title+'</caption><thead><tr><th>Input / method</th><th>Hit@1</th><th>Hit@10</th><th>Hit@20</th><th>MRR</th></tr></thead><tbody>';
+    for (const cut of [false,true]) for (const m of ["overlap","bm25"]) {
+      const ranks = subset.filter(r=>r.masked===cut).map(r=>r[m].rank || Infinity);
+      const rate = k => (100*ranks.filter(v=>v<=k).length/ranks.length).toFixed(1)+"%";
+      const mrr = ranks.reduce((a,b)=>a+1/b,0)/ranks.length;
+      out += '<tr><td>'+(cut?"Masked":"Original")+" / "+(m==="bm25"?"BM25":"Overlap")+'</td>'+[1,10,20].map(k=>'<td>'+rate(k)+'</td>').join("")+'<td>'+mrr.toFixed(3)+'</td></tr>';
+    }
+    out += '</tbody></table>';
+  }
+  $("summary").innerHTML = out;
+  $("results").showModal();
+}
+function chooseTablet(t) {
+  tablet = t;
+  pos = null;
+  $("search").value="";
+  $("tablets").innerHTML = '<span class="eyebrow">Tablet</span>'+names.map(name =>
+    '<button aria-label="Tablet '+name+'" aria-pressed="'+(tablet===name)+'">'+name+'</button>').join("");
+  $("tabletName").textContent = "Tablet "+tablet;
+  drawList();
+}
+function drawList() {
+  const term = $("search").value.trim().toLowerCase(), filter = $("filter").value;
+  const rows = tablets[tablet].map((line,i)=>[line,i+1]).filter(([line,j])=>{
+    if (filter==="tested" && !eligible(tablet,j).length) return false;
+    if (filter==="missing" && line.status!=="missing") return false;
+    if (filter==="restored" && !line.transliteration.includes("[")) return false;
+    return !term || term===String(j) || (line.transliteration+" "+line.translation).toLowerCase().includes(term);
+  });
+  $("count").textContent = rows.length+" of "+tablets[tablet].length+" rows";
+  $("list").innerHTML = rows.map(([line,j])=>'<button class="row" data-pos="'+j+'"><span class="no">'+j+'</span><span style="min-width:0"><span class="text">'+text(line.transliteration)+'</span><span class="gloss">'+escapeText(line.translation || "No English translation")+'</span></span></button>').join("");
+  $("sheet").hidden = !rows.length;
+  if (!rows.length) {
+    $("list").innerHTML = '<p style="padding:16px">No rows match. Try a different search or filter.</p>';
+    return;
+  }
+  // Start with a comparison that has another witness, without filtering on the rank.
+  const choice = rows.find(([,j])=>j===pos) ||
+    rows.find(([,j])=>eligible(tablet,j).some(i=>cases.get(i).false.covered)) ||
+    rows.find(([,j])=>eligible(tablet,j).length) || rows[0];
+  chooseRow(choice[1]);
+  const button = $("list").querySelector('[aria-current="true"]');
+  const head = button.previousElementSibling || button;
+  $("list").scrollTop += head.getBoundingClientRect().top - $("list").getBoundingClientRect().top;
+}
+function chooseRow(j) {
+  pos = j;
+  const line = tablets[tablet][pos-1];
+  for (const el of $("list").querySelectorAll(".row")) el.setAttribute("aria-current",String(+el.dataset.pos===pos));
+  $("position").textContent = "Tablet "+tablet+"  /  Row "+pos;
+  $("text").innerHTML = text(line.transliteration);
+  $("translation").textContent = line.translation;
+  const options = eligible(tablet,pos);
+  selected = options.find(i=>cases.get(i).false.covered) ?? options[0];
+  compare();
+}
+function tokens(items,shared=[]) {
+  return '<div class="tokens">'+items.map(t=>!t ? '<span class="cut">…</span>' :
+    shared.includes(t) ? '<mark>'+escapeText(t)+'</mark>' : '<span>'+escapeText(t)+'</span>').join("")+'</div>';
+}
+function rankLabel(pred) {
+  if (!pred.rank) return "No match";
+  return "Rank "+(pred.first===pred.rank ? n(pred.rank) : n(pred.first)+"–"+n(pred.rank));
+}
+function candidate(pair,row,answer=false) {
+  const [i,score]=pair, r=readings[i], line=tablets[r.tablet][r.line-1];
+  const correct = r.tablet===tablet && r.line===pos;
+  return '<div class="result"><div class="flex"><strong>'+ (answer?"Target · ":"")+'Tablet '+r.tablet+' · Row '+r.line+'</strong>'+
+    (correct?'<span class="badge">Assigned position</span>':'')+
+    '<small>'+escapeText(r.witness)+' · '+score.toFixed(3)+'</small></div>'+tokens(r.tokens,row.tokens)+
+    '<details><summary>Read the first variant</summary><p>'+text(line.transliteration)+'</p><p>'+escapeText(line.translation)+'</p></details></div>';
+}
+function compare() {
+  const options=eligible(tablet,pos), panel=$("details");
+  if (!options.length) {
+    const other=at(tablet,pos);
+    panel.innerHTML='<h2>Manuscript evidence</h2><p class="why">'+(other.length ?
+      "No individual reading reaches the "+minimum+"-token minimum for this experiment." :
+      "No retained manuscript reading is available here. The experiment cannot rank a blank query.")+'</p>'+
+      other.map(i=>'<div class="result"><strong>'+escapeText(readings[i].witness)+'</strong>'+tokens(readings[i].tokens)+'</div>').join("");
+    return;
+  }
+  const row=cases.get(selected)[masked], pred=row[method];
+  const picker = '<select id="witness" aria-label="Held-out manuscript">'+options.map(i=>'<option value="'+i+'" '+(i===selected?'selected':'')+'>'+escapeText(readings[i].witness)+'</option>').join("")+'</select>';
+  const explanation = method==="bm25"?"BM25 gives rare terms more weight and adjusts for length.":"Overlap measures the fraction of query terms found.";
+  let out='<section><div class="flex"><h2>Held-out reading</h2><label class="details-label"><input type="checkbox" id="mask" '+(masked?'checked':'')+'>Mask middle third</label></div>'+
+    '<div class="query"><label class="details-label">Manuscript '+picker+'</label>'+tokens(row.tokens)+'</div>'+
+    '<p class="note">The search excludes this manuscript group. An ellipsis marks a break in the retained readings.</p></section>'+
+    '<section><h2>Where did the assigned row rank?</h2><div class="ranks">'+["bm25","overlap"].map(m=>'<button data-method="'+m+'" aria-pressed="'+(m===method)+'"><span>'+(m==="bm25"?"BM25":"Overlap")+'</span><strong>'+(row.covered?rankLabel(row[m]):"No reference")+'</strong></button>').join("")+'</div>';
+  if (!row.covered) out+='<p class="why">No other group supplies a reading for this position. Both methods count this query as a miss.</p>';
+  else if (!pred.rank) out+='<p class="why">The reference at this position shares no indexed terms with the query.</p>';
+  else if (pred.rank!==pred.first) out+='<p class="why">The target ties with other rows. The experiment counts it at rank '+n(pred.rank)+'.</p>';
+  out+='<p class="note">'+explanation+' The scores use different scales.</p></section><section><div class="flex"><h3>Leading positions</h3><small><mark>Shared token</mark> · witness and score</small></div>';
+  if (pred.top.length && pred.top[0][1]===pred.top[1]?.[1]) out+='<p class="note">Several positions tie for first place. The preview orders tied positions by source order.</p>';
+  if (pred.answer && !pred.top.some(([i])=>i===pred.answer[0])) out+='<details class="why"><summary>Show assigned position outside this preview</summary>'+candidate(pred.answer,row,true)+'</details>';
+  out+=pred.top.map(pair=>candidate(pair,row)).join("") || "<p>No positive scores.</p>";
+  panel.innerHTML = out+'</section>';
+  $("witness").onchange=e=>{selected=+e.target.value;compare();$("witness").focus({preventScroll:true});};
+  $("mask").onchange=e=>{masked=e.target.checked;compare();$("mask").focus({preventScroll:true});};
+  for (const el of panel.querySelectorAll("[data-method]")) el.onclick=()=>{
+    method=el.dataset.method;compare();panel.querySelector('[data-method="'+method+'"]').focus({preventScroll:true});
+  };
+}
+$("method").onclick=results;
+$("tablets").onclick=e=>{if(e.target.tagName==="BUTTON")chooseTablet(e.target.textContent);};
+$("list").onclick=e=>{const row=e.target.closest("button");if(row)chooseRow(+row.dataset.pos);};
+$("search").oninput=drawList;
+$("filter").onchange=drawList;
+chooseTablet(tablet);
+</script>
+</html>

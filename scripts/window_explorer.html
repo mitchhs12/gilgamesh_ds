@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gilgamesh · Neighboring lines</title>
+<style>
+:root{--ink:#183d3e;--muted:#586964;--rule:#d8d7c9;--paper:#f7f5ee;--clay:#9b4428;--mint:#dbece5;--white:#fffefa;--serif:Baskerville,"Iowan Old Style",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1270px;margin:auto;padding-inline:clamp(14px,3.6vw,54px)}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{background:var(--ink);color:var(--white)}
+header .wrap{min-height:66px;padding-block:10px}
+.brand{display:flex;gap:14px;align-items:center;font:26px var(--serif)}
+.brand small{border-left:1px solid #648180;padding-left:16px;color:#ccdbd5;font:14px system-ui}
+.label,label{font:600 11px/1.5 system-ui;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted)}
+header .label{color:#f4cc99}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font:normal clamp(27px,3vw,38px)/1.2 var(--serif)}
+h2{font:normal 24px/1.2 var(--serif)}
+h3,caption{font:normal 21px/1.25 var(--serif)}
+small,.note,dt{font-size:13px;line-height:1.45;color:var(--muted)}
+button,select{font:14px/1.4 system-ui;cursor:pointer;color:inherit;background:var(--white);border:1px solid #c6c8ba;border-radius:5px;padding:8px 10px;min-width:0}
+select{width:100%;margin-top:4px}
+button:disabled{opacity:.45;cursor:default}
+button:enabled:hover,select:hover{background:#efeee6}
+:focus-visible{outline:3px solid #b47822;outline-offset:2px}
+.intro{display:grid;grid-template-columns:1fr minmax(210px,24%) minmax(175px,19%);align-items:center;gap:16px;padding:19px 0 9px}
+main{display:grid;grid-template-columns:minmax(278px,29%) minmax(0,1fr);gap:18px;align-items:start;margin:16px 0}
+aside,article{background:var(--white);border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+aside,.pair,.inside{padding:18px clamp(15px,1.7vw,24px)}
+.pair{background:#fdfaf1;border-bottom:1px solid var(--rule)}
+.rate{margin-top:14px}
+.rate strong{font-size:20px;font-weight:550}
+.track{height:7px;background:#e8e5d9;position:relative;border-radius:2px;margin:5px 0}
+.track::after{content:"";height:11px;border-left:1px solid #836334;position:absolute;left:50%;top:-2px}
+.track span{display:block;height:100%;background:#70918b;border-radius:2px}
+.rate+.rate .track span{background:#226755}
+#change{margin:12px 0 7px;font-weight:550}
+.browse{border-top:1px solid var(--rule);margin-top:16px;padding-top:13px;display:grid;gap:9px}
+#texts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;overflow-wrap:anywhere}
+.source{padding:0 9px 8px}
+.source small{display:block;margin-top:3px}
+.line{padding:8px 10px;border-left:3px solid #e4e0d2;color:var(--muted);background:#f8f7f1}
+.line.center{color:var(--ink);background:#e6f1eb;border-color:#39806a}
+.line.center.control{background:#f7e9dc;border-color:#b57742}
+.line.center .label{color:inherit}
+.tokens{display:flex;flex-wrap:wrap;gap:0 7px;font:19px/1.4 var(--serif);margin-top:3px}
+.center .tokens{font-size:22px}
+.loss,.gap{color:var(--clay)}
+.win{color:#20624c}
+.legend{margin:7px 0 16px}
+table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}
+caption{text-align:left;padding-bottom:6px}
+th,td{text-align:right;overflow-wrap:anywhere;padding:7px 4px;border-bottom:1px solid var(--rule)}
+th:first-child{text-align:left;width:31%}
+th:last-child{width:16%}
+tbody th{font-weight:500}
+td:last-child{font-weight:600}
+table+p{margin:7px 0 17px}
+#ranks{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:9px 0}
+#ranks div{background:var(--paper);padding:9px 10px;border-radius:4px}
+#ranks div:nth-child(3){background:var(--mint)}
+dd{font-size:18px}
+footer{padding-bottom:22px}
+@media(max-width:915px){.intro{grid-template-columns:1fr 1fr;gap:10px}.intro h1{grid-column:1/-1}main{gap:12px}.wrap{padding-inline:14px}.source{padding-inline:3px}th,td{padding:8px 2px}table{font-size:13px}.line{padding:7px}.tokens,.center .tokens{font-size:18px}#ranks div{padding:7px}}
+@media(max-width:770px){main{display:block}aside{margin-bottom:12px}.brand{font-size:22px;gap:7px}.brand small{display:none}header .wrap{min-height:54px}aside,.inside,.pair{padding:14px}#rates,.browse{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.rate{margin-top:8px}.browse{margin-top:10px;padding-top:8px}.intro{padding-top:14px}select{font-size:13px;padding:8px 5px}.pair button{padding:7px}#texts{column-gap:7px}.source h3{font-size:19px}}
+@media(max-width:510px){#ranks{grid-template-columns:1fr 1fr}.rate .flex{display:grid;gap:0}.rate small,.source small,.label,label{font-size:11px}.source small{font-size:12px}.intro,.browse{grid-template-columns:1fr}.intro,.browse{gap:6px}.pair h2{font-size:20px}.pair button{font-size:13px}.line{padding:6px}.tokens{font-size:17px;column-gap:5px}table{font-size:12px}.wrap{padding-inline:10px}.inside,.pair{padding:12px}header .label{letter-spacing:.5px}}
+</style>
+<header><div class="wrap flex">
+<div class="brand"><svg width="33" height="33" viewBox="0 0 36 36" fill="#e5b77d" aria-hidden="true"><path d="M2 3h14l-6 7-1 21-2-21ZM16 12h17l-11 3 11 4H16l2-4ZM16 23h17l-11 3 11 4H16l2-4Z"/></svg>Gilgamesh<small>Neighboring lines</small></div>
+<span class="label">Unblinded · Exploratory</span></div></header>
+<div class="wrap">
+<div class="intro">
+<h1>Do neighboring lines help?</h1>
+<div><label for="panel">Comparison</label><select id="panel">
+<option value="uncovered">Original · Uncovered</option><option value="transfer">Transfer · New works</option>
+<option value="stress">Stress test · Group holdouts</option><option value="audit">Disjoint audit · Three lines</option>
+<option value="covered">Original · Covered</option>
+</select></div>
+<div><label for="method">Attribution method</label><select id="method">
+<option value="contrast">Contrastive</option><option value="pooled">Pooled vectors</option>
+<option value="ranker">Learned ranker</option><option value="bm25">BM25</option>
+<option value="initial">Untrained projection</option>
+</select></div>
+</div>
+<p class="note" id="explain"></p>
+<main>
+<aside aria-label="Paired win rates and navigation">
+<div class="flex"><h2>Gilgamesh wins</h2><small id="count" aria-live="polite"></small></div>
+<div id="rates"></div>
+<p id="change" aria-live="polite"></p>
+<p class="note">A win means Gilgamesh scored higher than its control. Ties earn half credit. The tick marks 50%.</p>
+<div class="browse">
+<div><label for="outcome">Inspect pairs</label><select id="outcome">
+<option value="all">All results</option><option value="win">Win with neighbors</option>
+<option value="loss">Loss with neighbors</option><option value="tie">Tie with neighbors</option>
+<option value="switch">Win ↔ loss</option><option value="gain">Improved, including ties</option>
+<option value="drop">Declined, including ties</option>
+</select></div>
+<div><label for="pairs">Jump to pair</label><select id="pairs"></select></div>
+</div>
+<p class="note" style="margin-top:12px">Rates use all pairs in this comparison with at least one matched neighbor. Browsing a result leaves these rates unchanged.</p>
+</aside>
+<article aria-label="Reading comparison">
+<div class="pair flex">
+<h2 id="pairTitle" aria-live="polite"></h2>
+<div><button id="prev" aria-label="Previous pair">← Previous</button>
+<button id="next" aria-label="Next pair">Next →</button></div>
+</div>
+<div id="detail" class="inside">
+<div id="texts"></div>
+<p class="note legend">Each column comes from one manuscript. Each side contributes the same number of retained signs in both columns. An ellipsis marks a break. The center contributes half the score and its neighbors share the rest.</p>
+<table>
+<caption id="caption">Attribution scores</caption>
+<thead><tr><th scope="col">Input</th><th scope="col">Gilgamesh</th><th scope="col">Control</th><th scope="col">Result</th></tr></thead>
+<tbody id="scores"></tbody>
+</table>
+<p class="note">Compare scores within each row. The higher score wins. Scores use method-specific scales and do not represent probabilities.</p>
+<h3>Can BM25 locate the Gilgamesh row?</h3>
+<dl id="ranks"></dl>
+<p class="note" id="coverage"></p>
+<p class="note">Lower ranks are better. A dash means the assigned row received no positive score. Reversing swaps the neighbor offsets while keeping their text intact. This placement test is separate from attribution.</p>
+</div>
+</article>
+</main>
+<footer class="note">The eBL editions supply work labels and display rows. Results on these selected readings cannot establish a new identification or a physical join. Display positions can differ from printed line numbers.</footer>
+</div>
+<script id="payload" type="application/json"><!--WINDOW_DATA--></script>
+<script>
+"use strict";
+const $ = id=>document.getElementById(id);
+const works = {creation:"Poem of Creation VI",erra:"Erra and Išum I",anzu:"Anzû I",nergal:"Nergal and Ereškigal",cuth:"Cuthaean Legend",ishtar:"Descent of Ištar"};
+const notes = {
+  uncovered:"The Gilgamesh reference has no reading at the assigned center. A neighboring reading can still point to that row.",
+  transfer:"New Gilgamesh positions are paired with the Descent of Ištar and the Cuthaean Legend. Neither work supplied training examples.",
+  stress:"Whole manuscript groups are held out and the model is fitted anew for each fold. Compare scores within each pair only.",
+  audit:"No line in these three-line passages has an indexed reading at its assigned Gilgamesh position. Display positions are new and disjoint. Some manuscripts recur.",
+  covered:"The reference includes another reading of the assigned Gilgamesh row. This comparison tests whether neighboring lines add evidence."
+};
+const grouped = new Map();
+for (const row of JSON.parse($("payload").textContent).rows) {
+  const key = row.panel+"/"+row.pair;
+  if (!grouped.has(key)) grouped.set(key,{});
+  grouped.get(key)[row.positive?"g":"c"] = row;
+}
+const pairs = [...grouped.values()].filter(p=>[-1,1].some(k=>p.g.sides[k]?.length && p.c.sides[k]?.length))
+  .sort((a,b)=>a.g.pair-b.g.pair);
+const title = ["Center only","With neighbors"];
+const label = x=>x>0?"Win":x<0?"Loss":"Tie";
+const state = (p,key)=>Math.sign(p.g[key]-p.c[key]);
+const keys = ()=>[$("method").value,$("method").value+"_multi"];
+const outcome = p=>keys().map(k=>state(p,k));
+const pct = new Intl.NumberFormat("en-US",{style:"percent",minimumFractionDigits:1,maximumFractionDigits:1,roundingMode:"halfEven"});
+let subset = [], visible = [], index = 0;
+function el(tag,text,style) {
+  const node = document.createElement(tag);
+  if (text!==undefined) node.textContent = text;
+  if (style) node.className = style;
+  return node;
+}
+function update() {
+  const panel = $("panel").value, current = visible[index];
+  $("explain").textContent = notes[panel];
+  subset = pairs.filter(({g})=>g.panel==="original" ? panel===(g.uncovered?"uncovered":"covered") : panel===g.panel);
+  const n = subset.length;
+  $("count").textContent = n+(n===1?" pair":" pairs");
+  $("rates").replaceChildren();
+  keys().forEach((key,i)=>{
+    const values = subset.map(p=>state(p,key));
+    const w = values.filter(x=>x>0).length, t = values.filter(x=>!x).length;
+    const rate = n ? (w+t/2)/n : 0;
+    const card = el("div",undefined,"rate"), line = el("div",undefined,"flex");
+    line.append(el("span",title[i]),el("strong",n?pct.format(rate):"—"));
+    const bar = el("div",undefined,"track"), fill = el("span");
+    fill.style.width = (100*rate)+"%";
+    bar.append(fill);
+    card.append(line,bar,el("small",w+" won · "+t+" tied · "+(n-w-t)+" lost"));
+    $("rates").append(card);
+  });
+  const changes = subset.map(outcome).map(([a,b])=>b-a);
+  $("change").textContent = changes.filter(d=>d>0).length+" improved · "+changes.filter(d=>d<0).length+" declined";
+  $("outcome").value = "all";
+  browse(current);
+}
+function browse(current) {
+  visible = subset.filter(p=>{
+    const [a,b] = outcome(p);
+    return {all:true,win:b>0,loss:b<0,tie:b===0,switch:a*b<0,gain:b>a,drop:b<a}[$("outcome").value];
+  });
+  $("pairs").replaceChildren(...visible.map((p,i)=>new Option(
+    "#"+p.g.pair+" · "+outcome(p).map(label).join(" → ")+" · "+works[p.c.chapter],i)));
+  $("pairs").disabled = !visible.length;
+  show(Math.max(0,visible.indexOf(current)));
+}
+function texts(p) {
+  const box = $("texts");
+  box.replaceChildren();
+  for (const row of [p.g,p.c]) {
+    const source = el("div",undefined,"source");
+    source.append(el("h3",row.positive?"Gilgamesh "+row.chapter:works[row.chapter]),
+      el("small",row.witness+" · Group "+row.group));
+    box.append(source);
+  }
+  for (const d of [-1,0,1]) {
+    if (d && !(p.g.sides[d]?.length && p.c.sides[d]?.length)) continue;
+    for (const row of [p.g,p.c]) {
+      const block = el("div",undefined,"line"+(d?"":" center")+(row.positive?"":" control"));
+      const tag = ["Previous","Center","Next"][d+1]+" · Row "+(row.position+d);
+      const name = row.positive?"Gilgamesh":works[row.chapter];
+      block.setAttribute("role","group");
+      block.setAttribute("aria-label",name+" "+tag);
+      const text = el("div",undefined,"tokens");
+      for (const t of (d?row.sides[d]:row.tokens)) text.append(el("span",t||"…",t?"":"gap"));
+      block.append(el("div",tag,"label"),text);
+      box.append(block);
+    }
+  }
+}
+function show(i) {
+  index = i;
+  $("pairs").selectedIndex = visible.length?i:-1;
+  $("prev").disabled = i===0;
+  $("next").disabled = i+1>=visible.length;
+  $("detail").hidden = !visible.length;
+  if (!visible.length) {
+    $("pairTitle").textContent = "No matching pairs";
+    return;
+  }
+  const pair = visible[i], {g,c} = pair;
+  $("pairTitle").textContent = "Pair "+g.pair+" · "+(i+1)+" of "+visible.length;
+  texts(pair);
+  $("caption").textContent = $("method").selectedOptions[0].textContent+" · Attribution";
+  $("scores").replaceChildren();
+  keys().forEach((key,j)=>{
+    const tr = el("tr"), heading = el("th",title[j]), value = state(pair,key);
+    heading.scope = "row";
+    tr.append(heading);
+    let digits = 4;
+    while (digits<12 && value && g[key].toFixed(digits)===c[key].toFixed(digits)) digits++;
+    for (const score of [g[key],c[key]]) {
+      const cell = el("td",score.toFixed(digits));
+      cell.title = String(score);
+      tr.append(cell);
+    }
+    tr.append(el("td",label(value),label(value).toLowerCase()));
+    $("scores").append(tr);
+  });
+  $("ranks").replaceChildren();
+  for (const [key,name] of [["center","Center only"],["flanks","Neighbors only"],["ordered","In order"],["reversed","Reversed"]]) {
+    const block = el("div"), rank = g[key+"_rank"];
+    block.append(el("dt",name),el("dd",rank==null?"—":"#"+rank));
+    $("ranks").append(block);
+  }
+  $("coverage").textContent = (g.indexed?"The center is indexed. ":"The center is absent from the reference. ")+
+    (g.supported?"At least one neighbor has a reading at the expected offset.":"No supplied neighbor has a reading at the expected offset.");
+}
+$("panel").onchange = $("method").onchange = update;
+$("outcome").onchange = ()=>browse(visible[index]);
+$("pairs").onchange = ()=>show($("pairs").selectedIndex);
+$("prev").onclick = ()=>show(index-1);
+$("next").onclick = ()=>show(index+1);
+update();
+</script>
+</html>

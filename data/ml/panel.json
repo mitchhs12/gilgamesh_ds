@@ -1,0 +1,8822 @@
+{
+  "version": 1,
+  "primary_sha256": "15e0ebe91ee04f8cfce62fb035d0e3a1984d79a61e7d895eb7f39b1efaef4cfc",
+  "raw_sha256": {
+    "I": "657a96e301162001658d0ac1cac25794425f4cb17c6922bd43832baf27e845ac",
+    "II": "565c755caa872178504c626107bea4b89c45d256f3a639e3625ef883dd314556",
+    "III": "306175632f912ce914f0a71447d07162b6bff9285438e25b02877fe7e2b7a50e",
+    "IV": "f15912b9fb4652f44f1e0583d99dc03832071113798f00b84a2fc57e9ffb6c68",
+    "V": "88102ad014dcb119e5a9ac28e7e4bf15be5d842df13b4c07b9d68742da71da35",
+    "VI": "78e4d7ab3f6e8fff1396ed537bb81e96dbf646b9961b3aa6872fffa615604daf",
+    "VII": "73850c6526ae5a60e0b80ed0cf9386a2974e394a9e5a6436275faa37634430a9",
+    "VIII": "136f2161e7ee5d0adcc2dc8e5129325dd4d332859548b0be9f915d7027bcdb7d",
+    "IX": "dce48fa44dcd488ab7eb02b0b909c657f814ad69e6cdd9b2affc17eb6a443953",
+    "X": "a19271a48dec7ddeb13964d6b3d24b56966d9f5a1e644d5002cfce226a6b7296",
+    "XI": "e518fae2b45e8133ea44129ee48592c07febee5125e7645280e297b6bcf13924",
+    "XII": "3b5235454484f04f72989612f4c38529eae6837a7f6e480134c9b040d55eb727"
+  },
+  "control_sha256": {
+    "creation": "e3b4f245719ebe649876d320623eb76d4b53bef916e67c5572a18af70b6fe2b1",
+    "erra": "b6bc066f72cbe8dd498a107618ad8ba6131784fd4fb6ac64764e7ae6ccc612c8",
+    "anzu": "3feeed3ffb9fb38b2c6dde229776672380fb1014616a156efd3800ff5032ae05",
+    "nergal": "63fe73051f2f4a1debdb587dc7317828efd14f137ecf1313805384c8bf5c4d91"
+  },
+  "source_sha256": {
+    "etana": "4da650f7ed2742d06772cd63a86ada799b7d49f23fead12589347796f1fad2af",
+    "ludlul": "0f955e5fa4e169ba288575093dccd6ee7037f63c1feeb67abb3fd96c4fa2d936",
+    "nippur": "0c9408c3e2f926b3abc7ffddba0c4f8b7efd252153e3ae67413a31ca8fac3da2",
+    "ishtar": "6a8e0e96b70f786c89ca5d83bd72f50cac5cd8efa0490685f4d92a6123294055",
+    "cuth": "f0d60e78b3b3420a02841a82a9473372208f5aebdeda324c1295ff81ef7fcd21"
+  },
+  "blocked": [
+    "IM.95180",
+    "K.12000",
+    "VAT.10071",
+    "VAT.10756"
+  ],
+  "negatives": [
+    {
+      "tablet": "etana",
+      "line": 1,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "da",
+        "a",
+        "me",
+        "lu",
+        "MU",
+        "šu₂",
+        "i"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 2,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "in",
+        "ta",
+        "i",
+        "te",
+        "pu",
+        "uš"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 4,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "pa",
+        "rak",
+        "ki",
+        "ša₂",
+        "a",
+        "šu₂",
+        "a",
+        "ṣa",
+        "at"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 5,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ap",
+        "pi",
+        "ša₂",
+        "ra",
+        "bi",
+        "iṣ",
+        "TI₈"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 10,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "KA",
+        "šu",
+        "i",
+        "pu",
+        "šam",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 11,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ša₂",
+        "ru",
+        "u₈",
+        "a",
+        "u",
+        "tu"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 14,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "al",
+        "",
+        "ni",
+        "zaq",
+        "pa",
+        "am",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 16,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ina",
+        "ma",
+        "har",
+        "",
+        "UTU",
+        "qu",
+        "ra",
+        "di",
+        "ma",
+        "mitu",
+        "it"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 18,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "UTU",
+        "lem",
+        "niš",
+        "ina",
+        "qa",
+        "at",
+        "ma",
+        "hi"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 19,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ša₂",
+        "i",
+        "ta",
+        "a",
+        "ša₂",
+        "",
+        "UTU"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 20,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "li",
+        "is",
+        "su",
+        "šu",
+        "ma",
+        "ne₂",
+        "re"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 21,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "TUKUL",
+        "",
+        "tap",
+        "pi",
+        "du",
+        "UGU",
+        "šu"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 22,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "giš",
+        "par",
+        "ru",
+        "ma",
+        "",
+        "UTU",
+        "lib",
+        "bal",
+        "ki",
+        "tu",
+        "šu",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 23,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "iš",
+        "tu",
+        "ma",
+        "",
+        "it",
+        "mu",
+        "u₂",
+        "ki"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 24,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "iz",
+        "zaq",
+        "pu",
+        "nim",
+        "",
+        "ša₂",
+        "da",
+        "a",
+        "e",
+        "lu"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 25,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "U₄",
+        "",
+        "TA",
+        "",
+        "AM₃",
+        "i",
+        "na",
+        "ṣa",
+        "ru"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 26,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "AM",
+        "ser₂",
+        "re",
+        "mu",
+        "TI₈",
+        "",
+        "i",
+        "bar"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 27,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "MUŠ",
+        "ik",
+        "kal",
+        "i",
+        "ne₂",
+        "ʾ",
+        "u₂",
+        "ik",
+        "ka",
+        "lu",
+        "DUMU",
+        "MEŠ"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 28,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ar",
+        "mi",
+        "MAŠ",
+        "",
+        "DA₃",
+        "MEŠ",
+        "MUŠ",
+        "i",
+        "bar",
+        "ram"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 29,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "TI₈",
+        "",
+        "ik",
+        "kal",
+        "i",
+        "ne₂",
+        "ʾ",
+        "u₂",
+        "ik",
+        "ka",
+        "lu",
+        "DUMU",
+        "MEŠ"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 30,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "sa",
+        "ap",
+        "pa",
+        "ri",
+        "di",
+        "da",
+        "ni",
+        "TI₈",
+        "",
+        "i",
+        "bar",
+        "ram"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 31,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ik",
+        "kal",
+        "",
+        "ʾ",
+        "u₂",
+        "ik",
+        "ka",
+        "lu",
+        "DUMU",
+        "MEŠ"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 32,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ti",
+        "qaq",
+        "qa",
+        "ri",
+        "MUŠ",
+        "i",
+        "bar",
+        "ram"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 33,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "u₂",
+        "ik",
+        "ka",
+        "lu",
+        "DUMU",
+        "MEŠ"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 35,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "DUMU",
+        "",
+        "ir",
+        "bu",
+        "u",
+        "i",
+        "ši",
+        "hu"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 36,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "iš",
+        "tu",
+        "",
+        "ir",
+        "bu",
+        "u₂",
+        "i",
+        "ši"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 37,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "TI₈",
+        "",
+        "lib₃",
+        "ba",
+        "šu",
+        "",
+        "mut",
+        "tu",
+        "ik",
+        "pu",
+        "du"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 38,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ik",
+        "pu",
+        "ud",
+        "ma",
+        "lib₃",
+        "",
+        "šu",
+        "le",
+        "mut",
+        "tu"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 39,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "a",
+        "na",
+        "at",
+        "mi",
+        "ša₂",
+        "ru",
+        "u₈",
+        "a",
+        "šu₂",
+        "a",
+        "ka",
+        "",
+        "šu₂",
+        "iš"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 40,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "TI₈",
+        "",
+        "KA",
+        "šu",
+        "i",
+        "pu",
+        "uš",
+        "ma",
+        "i",
+        "zak",
+        "kar"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 41,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "DUMU",
+        "MEŠ",
+        "MUŠ",
+        "mi",
+        "lu",
+        "ku",
+        "lu",
+        "ana",
+        "ku"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 43,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "e",
+        "li",
+        "ma",
+        "i",
+        "na",
+        "ša₂",
+        "ma",
+        "mi",
+        "uš"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 44,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ur",
+        "rad",
+        "i",
+        "na",
+        "ap",
+        "pi",
+        "GIŠ",
+        "ṣi",
+        "ma",
+        "a",
+        "kal"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 45,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "at",
+        "mu",
+        "ṣe",
+        "eh",
+        "ru",
+        "a",
+        "tar",
+        "ha",
+        "si",
+        "sa"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 47,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "la",
+        "ta",
+        "kal",
+        "a",
+        "bi",
+        "še",
+        "e",
+        "tu",
+        "ša₂",
+        "",
+        "UTU",
+        "i",
+        "ba"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 48,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "par",
+        "ru",
+        "ma",
+        "mit",
+        "",
+        "UTU",
+        "ib",
+        "bal",
+        "ki",
+        "tu",
+        "ka",
+        "ma",
+        "i",
+        "bar",
+        "ru"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 49,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "i",
+        "ta",
+        "a",
+        "ša₂",
+        "",
+        "UTU",
+        "it",
+        "ti",
+        "qu"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 51,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "iš",
+        "me",
+        "šu",
+        "nu",
+        "ti",
+        "ma",
+        "ul",
+        "iš",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 52,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ri",
+        "dam",
+        "ma",
+        "e",
+        "ta",
+        "kal",
+        "DUMU"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 53,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "a",
+        "ti",
+        "ina",
+        "qer",
+        "bit",
+        "u₄",
+        "me"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 56,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "ma",
+        "qin",
+        "na",
+        "šu₂",
+        "la",
+        "aš₂",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 58,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "nu",
+        "uš",
+        "šu₂",
+        "qaq",
+        "qa",
+        "ra"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 59,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "tur",
+        "bu",
+        "ʾ",
+        "ta",
+        "šu₂",
+        "ša₂",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 60,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "MUŠ",
+        "i",
+        "",
+        "il",
+        "ma",
+        "i",
+        "bak",
+        "ki"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 66,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "sa",
+        "ap",
+        "hu",
+        "at",
+        "mu",
+        "u₂",
+        "a"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 67,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "ri",
+        "dam",
+        "ma",
+        "e",
+        "ta",
+        "kal"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 68,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "nu",
+        "ša₂",
+        "i",
+        "pu",
+        "ša₂",
+        "an",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 69,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "a",
+        "bar",
+        "ša₂",
+        "",
+        "UTU",
+        "še",
+        "et",
+        "ka",
+        "er"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 70,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "giš",
+        "par",
+        "ru",
+        "ka",
+        "AN",
+        "u₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 71,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "i",
+        "na",
+        "še",
+        "ti",
+        "ka",
+        "a",
+        "a",
+        "u₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 72,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "e",
+        "piš",
+        "HUL",
+        "ti₃",
+        "an",
+        "zu",
+        "u₂",
+        "mu"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 74,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "UTU",
+        "KA",
+        "šu",
+        "i",
+        "pu",
+        "ša₂",
+        "",
+        "ma",
+        "a"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 75,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "a",
+        "lik",
+        "ur",
+        "ha",
+        "e",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 82,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "ru",
+        "ub",
+        "UZU",
+        "iš",
+        "te",
+        "ne₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 83,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "a",
+        "na",
+        "ku",
+        "tu",
+        "um",
+        "lib₃",
+        "bi",
+        "uš",
+        "ta",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 84,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "a",
+        "na",
+        "lib₃",
+        "bi",
+        "i",
+        "na",
+        "e",
+        "re",
+        "",
+        "at",
+        "ta",
+        "ṣa",
+        "bat",
+        "su",
+        "i",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 85,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "nu",
+        "uk",
+        "kis",
+        "kap",
+        "pi",
+        "šu₂",
+        "ab",
+        "ri",
+        "šu₂",
+        "u₃",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 86,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "bu",
+        "qu",
+        "un",
+        "šu₂",
+        "ma",
+        "id",
+        "di",
+        "šu₂",
+        "ana",
+        "šu",
+        "ut",
+        "ta",
+        "ti",
+        "",
+        "ši"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 87,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "mu",
+        "ut",
+        "bu",
+        "bu",
+        "ti",
+        "u₃",
+        "ṣu",
+        "mi"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 88,
+      "witness": "K.2527",
+      "group": "K.2527",
+      "tokens": [
+        "a",
+        "na",
+        "",
+        "kir",
+        "",
+        "UTU",
+        "qu",
+        "ra",
+        "di"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 89,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "MUŠ",
+        "il",
+        "lik",
+        "i",
+        "ti",
+        "iq",
+        "ša₂",
+        "",
+        "a"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 90,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "ik",
+        "šu",
+        "ud",
+        "ma",
+        "MUŠ",
+        "a",
+        "na",
+        "ṣe",
+        "",
+        "mi"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 91,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "ip",
+        "te",
+        "e",
+        "ma",
+        "lib₃",
+        "ba",
+        "šu₂",
+        "ka",
+        "ra",
+        "",
+        "ṭu",
+        "uṭ"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 92,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "ta",
+        "it",
+        "ta",
+        "di",
+        "",
+        "na",
+        "kar",
+        "ši",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 93,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "mu",
+        "",
+        "iṣ",
+        "ṣu",
+        "rat",
+        "",
+        "ma",
+        "mi",
+        "",
+        "ma",
+        "ik",
+        "ka",
+        "la",
+        "",
+        "ra"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 95,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "DUMU",
+        "MEŠ",
+        "iṣ",
+        "",
+        "ul",
+        "ik",
+        "kal",
+        "ši",
+        "i",
+        "ra"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 96,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "i",
+        "pu",
+        "šam",
+        "",
+        "i",
+        "zak",
+        "ka",
+        "ra",
+        "ana",
+        "",
+        "MEŠ",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 97,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "rid",
+        "ma",
+        "UZU",
+        "AM",
+        "an",
+        "ne₂",
+        "e",
+        "i",
+        "ni",
+        "ku",
+        "la",
+        "ni",
+        "nu"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 100,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "an",
+        "ne₂",
+        "e",
+        "MUŠ",
+        "ra",
+        "bi",
+        "iṣ"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 104,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "iš",
+        "me",
+        "",
+        "nu",
+        "",
+        "iš",
+        "ma",
+        "a",
+        "zi",
+        "kir",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 105,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "u₂",
+        "",
+        "ma",
+        "it",
+        "ta",
+        "ziz",
+        "ina",
+        "UGU"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 107,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "te",
+        "ne₂",
+        "ʾ",
+        "i",
+        "ša₂",
+        "pa",
+        "ni",
+        "šu₂",
+        "u₃",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 109,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "iš",
+        "te",
+        "ne₂",
+        "ʾ",
+        "i",
+        "ša₂",
+        "pa",
+        "ni",
+        "šu₂",
+        "u₃"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 110,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "da",
+        "",
+        "ta",
+        "na",
+        "al",
+        "lak",
+        "",
+        "a",
+        "na",
+        "ku",
+        "tum₃",
+        "lib₃",
+        "bi",
+        "uš",
+        "ta",
+        "ma",
+        "",
+        "ṣa"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 111,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "a",
+        "na",
+        "",
+        "bi",
+        "ina",
+        "e",
+        "re",
+        "bi",
+        "šu₂",
+        "",
+        "MUŠ",
+        "iṣ",
+        "ṣa",
+        "bat",
+        "su",
+        "ina",
+        "kap"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 112,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "qu₂",
+        "ne",
+        "en",
+        "ni",
+        "KU₄",
+        "ub",
+        "qu₂",
+        "ne",
+        "en"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 113,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "TI₈",
+        "",
+        "ša₂",
+        "am",
+        "ma",
+        "a",
+        "na",
+        "MUŠ",
+        "i",
+        "zak"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 114,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ARHUŠ",
+        "",
+        "ma",
+        "GIM",
+        "",
+        "ri",
+        "ši",
+        "nu",
+        "",
+        "na",
+        "a",
+        "lud"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 115,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "MUŠ",
+        "KA",
+        "šu",
+        "i",
+        "pu",
+        "ša₂",
+        "am",
+        "ma",
+        "a",
+        "na",
+        "TI₈",
+        "",
+        "i",
+        "zak",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 116,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "u₂",
+        "maš",
+        "šar",
+        "ka",
+        "ma",
+        "",
+        "UTU",
+        "e",
+        "le",
+        "nu",
+        "",
+        "ap"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 117,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ret",
+        "ka",
+        "i",
+        "sah",
+        "hu",
+        "ra",
+        "a",
+        "",
+        "UGU",
+        "hi",
+        "ia"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 118,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ša₂",
+        "a",
+        "šak",
+        "ka",
+        "nu",
+        "ka",
+        "a",
+        "na",
+        "ku",
+        "še",
+        "er",
+        "ta"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 119,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "u₂",
+        "nak",
+        "ki",
+        "is",
+        "kap",
+        "pi",
+        "šu₂",
+        "ab",
+        "ri",
+        "šu₂",
+        "nu",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 123,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "me",
+        "šam",
+        "ma",
+        "im",
+        "da",
+        "na",
+        "ha"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 124,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "šu",
+        "ut",
+        "ta",
+        "ti",
+        "a",
+        "ma",
+        "ta",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 125,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "man",
+        "nu",
+        "i",
+        "de",
+        "ki",
+        "i",
+        "šak",
+        "na",
+        "ku",
+        "še",
+        "ret",
+        "ka"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 126,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "a",
+        "ši",
+        "TI₈",
+        "",
+        "bul",
+        "liṭ",
+        "an",
+        "ni",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 127,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "u₄",
+        "mi",
+        "da",
+        "ru",
+        "u₂",
+        "ti",
+        "zi",
+        "kir",
+        "ka",
+        "",
+        "te",
+        "eš",
+        "me"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 128,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "UTU",
+        "KA",
+        "šu₂",
+        "DU₃",
+        "uš",
+        "ma",
+        "a",
+        "na",
+        "TI₈",
+        "",
+        "i",
+        "zak",
+        "kar"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 129,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "lem",
+        "ne₂",
+        "ta",
+        "ma",
+        "kab",
+        "ta",
+        "ti",
+        "tu",
+        "šam",
+        "ri"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 130,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "an",
+        "zil",
+        "la",
+        "ša₂",
+        "DINGIR",
+        "MEŠ",
+        "a",
+        "sak",
+        "ku",
+        "ta"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 131,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ta",
+        "ma",
+        "ta",
+        "a",
+        "ma",
+        "la",
+        "a",
+        "sa",
+        "an",
+        "ni",
+        "qa",
+        "ak"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 132,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "a",
+        "lik",
+        "a",
+        "me",
+        "la",
+        "ša₂",
+        "a",
+        "šap",
+        "pa",
+        "rak",
+        "ka",
+        "ŠU",
+        "ka",
+        "li",
+        "iṣ",
+        "bat"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 133,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "e",
+        "ta",
+        "na",
+        "u₄",
+        "me",
+        "šam",
+        "ma",
+        "im",
+        "ta",
+        "ah",
+        "ha",
+        "ra",
+        "",
+        "UTU"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 134,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ta",
+        "kul",
+        "",
+        "UTU",
+        "ku",
+        "bur",
+        "šu",
+        "ʾ",
+        "e",
+        "a"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 135,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "KI",
+        "tu₄",
+        "taš",
+        "ti",
+        "i",
+        "da",
+        "am",
+        "",
+        "li"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 136,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "DINGIR",
+        "MEŠ",
+        "u₂",
+        "kab",
+        "bit",
+        "e",
+        "ṭem₂",
+        "me",
+        "ap"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 137,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ig",
+        "dam",
+        "ra",
+        "maš",
+        "šak",
+        "ki",
+        "ia",
+        "",
+        "ENSI"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 138,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "as",
+        "li",
+        "ia",
+        "ina",
+        "ṭu",
+        "ub",
+        "bu",
+        "hi",
+        "DINGIR",
+        "MEŠ",
+        "ig",
+        "dam"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 139,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "be",
+        "li₂",
+        "i",
+        "na",
+        "pi",
+        "i",
+        "",
+        "li",
+        "ṣa",
+        "am",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 140,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "id",
+        "nam",
+        "",
+        "šam",
+        "ma",
+        "ša₂",
+        "a",
+        "la",
+        "di"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 141,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "kul",
+        "li",
+        "man",
+        "ni",
+        "ma",
+        "šam",
+        "ma",
+        "ša₂",
+        "a",
+        "la",
+        "di"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 142,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "pil",
+        "ti",
+        "u₂",
+        "suh",
+        "ma",
+        "šu",
+        "ma",
+        "šuk",
+        "na",
+        "an",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 143,
+      "witness": "K.1547",
+      "group": "K.1547",
+      "tokens": [
+        "UTU",
+        "pi",
+        "i",
+        "šu₂",
+        "i",
+        "pu",
+        "",
+        "a",
+        "na",
+        "",
+        "e",
+        "ta",
+        "",
+        "i",
+        "zak",
+        "kar",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 144,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "a",
+        "lik",
+        "ur",
+        "ha",
+        "e",
+        "ti",
+        "iq",
+        "KUR",
+        "a"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 145,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "a",
+        "mur",
+        "šu",
+        "ut",
+        "ta",
+        "tu₄",
+        "qe₂"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 146,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "ina",
+        "lib₃",
+        "bi",
+        "ša₂",
+        "na",
+        "di",
+        "TI₈"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 148,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "a",
+        "na",
+        "zi",
+        "kir",
+        "",
+        "UTU",
+        "qu",
+        "ra",
+        "di"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 150,
+      "witness": "K.8572",
+      "group": "K.8572",
+      "tokens": [
+        "i",
+        "mur",
+        "ma",
+        "šu",
+        "ut",
+        "ta",
+        "tu₄",
+        "qe₂",
+        "reb",
+        "ša₂",
+        "ib",
+        "ri"
+      ]
+    },
+    {
+      "tablet": "etana",
+      "line": 152,
+      "witness": "K.2606",
+      "group": "K.2606",
+      "tokens": [
+        "nu",
+        "um",
+        "ma",
+        "uš",
+        "ta",
+        "qa",
+        "aš₂",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 1,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "lud",
+        "lul",
+        "be",
+        "",
+        "ne₂",
+        "me",
+        "qi₂",
+        "DINGIR"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 2,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "e",
+        "ziz",
+        "mu",
+        "ši",
+        "mu",
+        "",
+        "pa",
+        "šir₃",
+        "ur"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 3,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "AMAR",
+        "",
+        "UTU",
+        "be",
+        "lu₄",
+        "ne₂",
+        "me",
+        "qi₂",
+        "DINGIR",
+        "muš",
+        "ta",
+        "lu₄"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 4,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "e",
+        "ziz",
+        "mu",
+        "ši",
+        "mu",
+        "up",
+        "pa",
+        "šir₃",
+        "ur",
+        "ri"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 5,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ša",
+        "ki",
+        "ma",
+        "u₄",
+        "mu",
+        "me",
+        "he",
+        "e",
+        "na",
+        "mu",
+        "u₂",
+        "ug",
+        "gat",
+        "su"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 6,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "u₃",
+        "ki",
+        "ma",
+        "ma",
+        "nit",
+        "še",
+        "re",
+        "e",
+        "ti",
+        "za",
+        "aq",
+        "šu",
+        "ṭa",
+        "a",
+        "bi"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 7,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "uz",
+        "zu",
+        "uš",
+        "šu",
+        "la",
+        "ma",
+        "har",
+        "a",
+        "bu",
+        "bu",
+        "ru",
+        "uʾ",
+        "ub",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 8,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "mu",
+        "us",
+        "sah",
+        "hir",
+        "ka",
+        "ra",
+        "as",
+        "su",
+        "ka",
+        "bat",
+        "šu",
+        "ta",
+        "a",
+        "a",
+        "rat"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 9,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ša₂",
+        "nak",
+        "bat",
+        "qa",
+        "ti",
+        "šu₂",
+        "la",
+        "i",
+        "na",
+        "aš₂",
+        "šu",
+        "u₂",
+        "ša₂",
+        "ma",
+        "aʾ",
+        "u₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 10,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "tuš",
+        "šu",
+        "",
+        "ba",
+        "a",
+        "ti",
+        "u₂",
+        "kaš",
+        "šu",
+        "mi",
+        "i",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 11,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "AMAR",
+        "",
+        "UTU",
+        "ša₂",
+        "nak",
+        "bat",
+        "qa",
+        "ti",
+        "šu₂",
+        "la",
+        "i",
+        "na",
+        "aš₂",
+        "šu",
+        "u₂",
+        "ša₂",
+        "ma",
+        "",
+        "u₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 12,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "rab",
+        "ba",
+        "a",
+        "ti",
+        "",
+        "ta",
+        "a",
+        "šu₂",
+        "u₂",
+        "kaš",
+        "šu",
+        "mi",
+        "i"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 13,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "i",
+        "na",
+        "lib",
+        "ba",
+        "ti",
+        "",
+        "ta",
+        "at",
+        "ta",
+        "a",
+        "qab",
+        "ra",
+        "a",
+        "tu₄"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 14,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "e",
+        "nu",
+        "uš",
+        "šu₂",
+        "ina",
+        "ka",
+        "ra",
+        "še",
+        "e",
+        "u₂",
+        "šat",
+        "bi",
+        "ma",
+        "aq",
+        "tu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 15,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ik",
+        "ke",
+        "lem",
+        "mu",
+        "ma",
+        "i",
+        "ne₂",
+        "es",
+        "su",
+        "u₂",
+        "",
+        "LAMMA",
+        "u",
+        "",
+        "ALAD"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 16,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ip",
+        "pal",
+        "la",
+        "as",
+        "ma",
+        "ana",
+        "ša₂",
+        "is",
+        "ki",
+        "pu",
+        "šu₂",
+        "DINGIR",
+        "",
+        "sah",
+        "hur",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 17,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "at",
+        "a",
+        "na",
+        "sur",
+        "ra",
+        "en",
+        "ne₂",
+        "ta",
+        "šu₂",
+        "ka",
+        "bit",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 18,
+      "witness": "BM.36320",
+      "group": "BM.36320",
+      "tokens": [
+        "kar",
+        "rit",
+        "ma",
+        "za",
+        "",
+        "ru",
+        "i",
+        "ta",
+        "a",
+        "",
+        "a",
+        "lit",
+        "tuš",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 19,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "du",
+        "ud",
+        "ma",
+        "ri",
+        "ma",
+        "a",
+        "",
+        "u₂",
+        "gan",
+        "na"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 20,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "u₃",
+        "ki",
+        "i",
+        "a",
+        "ra",
+        "",
+        "bu",
+        "u₂",
+        "ri",
+        "it",
+        "ta",
+        "na",
+        "as",
+        "ha",
+        "ra",
+        "EGIR",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 21,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "za",
+        "",
+        "ta",
+        "ni",
+        "ṭa",
+        "tu",
+        "šu₂",
+        "u₂",
+        "sah",
+        "ha",
+        "la",
+        "zu",
+        "um",
+        "ra"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 22,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "pa",
+        "aš₂",
+        "hu",
+        "ṣi",
+        "in",
+        "du",
+        "šu",
+        "u",
+        "",
+        "la",
+        "ṭu",
+        "",
+        "nam",
+        "tar"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 23,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "bi",
+        "ma",
+        "gil",
+        "la",
+        "ti",
+        "uš",
+        "raš",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 24,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ina",
+        "U₄",
+        "i",
+        "šar",
+        "ti",
+        "šu₂",
+        "up",
+        "ta",
+        "aṭ",
+        "ṭa",
+        "ru",
+        "eʾ",
+        "il",
+        "tu₄",
+        "u",
+        "an",
+        "nu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 25,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ma",
+        "",
+        "tuk",
+        "ku",
+        "",
+        "ʾi",
+        "i",
+        "bu",
+        "u₂",
+        "šar",
+        "ši"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 26,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ina",
+        "te",
+        "e",
+        "šu₂",
+        "",
+        "pa",
+        "ru",
+        "šu",
+        "ru",
+        "up",
+        "pu",
+        "u",
+        "hur",
+        "ba",
+        "šu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 27,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "muš",
+        "min₃",
+        "di",
+        "",
+        "IŠKUR",
+        "mi₃",
+        "hi",
+        "iṣ",
+        "ti",
+        "",
+        "er₃",
+        "ra"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 28,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "mu",
+        "sal",
+        "lim",
+        "DINGIR",
+        "",
+        "ri",
+        "šab",
+        "ba",
+        "su",
+        "u₂",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 29,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "mim",
+        "ma",
+        "lib₃",
+        "bi",
+        "DINGIR",
+        "MEŠ",
+        "i",
+        "bar",
+        "ri"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 30,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "a",
+        "lak",
+        "ta",
+        "šu₂",
+        "ul",
+        "i",
+        "de"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 31,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "AMAR",
+        "",
+        "UTU",
+        "ap",
+        "",
+        "lib₃",
+        "bi",
+        "DINGIR",
+        "MEŠ",
+        "i",
+        "bar",
+        "ri"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 32,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "DINGIR",
+        "a",
+        "a",
+        "um",
+        "ma",
+        "ul",
+        "i",
+        "lam",
+        "mad",
+        "ṭe₃",
+        "en",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 33,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "a",
+        "na",
+        "ki",
+        "i",
+        "kab",
+        "ta",
+        "at",
+        "qat",
+        "su",
+        "lib₃",
+        "ba",
+        "šu₂",
+        "re",
+        "me",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 34,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "a",
+        "na",
+        "ki",
+        "i",
+        "gaṣ",
+        "ṣu",
+        "",
+        "TUKUL",
+        "MEŠ",
+        "šu₂",
+        "ka",
+        "bat",
+        "ta",
+        "šu₂",
+        "muš",
+        "ni",
+        "šat"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 35,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ša",
+        "la",
+        "lib₃",
+        "bi",
+        "šu₂",
+        "man",
+        "nu",
+        "mi₃",
+        "hi",
+        "iṣ",
+        "ta",
+        "šu",
+        "li",
+        "šap"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 36,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "kab",
+        "ta",
+        "ti",
+        "šu₂",
+        "a",
+        "a",
+        "u₂",
+        "li",
+        "ša₂",
+        "lil",
+        "ŠU",
+        "MIN",
+        "su"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 37,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "pi",
+        "ug",
+        "gat",
+        "su",
+        "ša₂",
+        "",
+        "ma",
+        "nu",
+        "u₂",
+        "nu",
+        "a",
+        "ku",
+        "lu",
+        "ru",
+        "šum",
+        "ta₅"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 38,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ma",
+        "za",
+        "mar",
+        "ki",
+        "i",
+        "u₂",
+        "bal",
+        "li",
+        "ṭu",
+        "mi",
+        "tu",
+        "tu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 39,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "mid",
+        "ma",
+        "UN",
+        "MEŠ",
+        "qit",
+        "ru",
+        "ba",
+        "",
+        "ma",
+        "al",
+        "šin"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 40,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "su",
+        "SIG₅",
+        "",
+        "lem",
+        "na",
+        "lit",
+        "bal"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 41,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "u₄",
+        "mi",
+        "be",
+        "li₂",
+        "i",
+        "ni",
+        "na",
+        "",
+        "an",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 42,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ra",
+        "du",
+        "",
+        "AMAR",
+        "",
+        "UTU",
+        "is",
+        "bu",
+        "su",
+        "KI",
+        "ia"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 43,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ni",
+        "DINGIR",
+        "MU",
+        "ša₂",
+        "da",
+        "a",
+        "šu₂",
+        "i",
+        "li"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 44,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "iš",
+        "ta",
+        "ri",
+        "i",
+        "be₂",
+        "eš",
+        "a",
+        "hi",
+        "tu₄"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 45,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "du",
+        "un",
+        "qu",
+        "ša₂",
+        "i",
+        "di",
+        "ia"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 46,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "si",
+        "ma",
+        "ša₂",
+        "nam",
+        "ma",
+        "i",
+        "še",
+        "ʾu",
+        "u₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 47,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "ne₂",
+        "ṭir",
+        "ba",
+        "al",
+        "ti",
+        "du",
+        "u₂",
+        "ti",
+        "",
+        "u₂",
+        "tam"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 48,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "im",
+        "ti",
+        "ip",
+        "pa",
+        "ri",
+        "",
+        "ta",
+        "ra",
+        "na",
+        "iš",
+        "hi"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 49,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "iš",
+        "šak",
+        "na",
+        "nim",
+        "ma",
+        "i",
+        "da",
+        "at",
+        "",
+        "rit",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 50,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "uš",
+        "",
+        "ṣi",
+        "E₂",
+        "ia",
+        "ka",
+        "ma",
+        "a",
+        "ti",
+        "",
+        "ar",
+        "pu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 51,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "dal",
+        "ha",
+        "te",
+        "re",
+        "tu",
+        "u₂",
+        "a",
+        "",
+        "up",
+        "pu",
+        "hu",
+        "",
+        "ud",
+        "da",
+        "kam₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 52,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "it",
+        "ti",
+        "",
+        "HAL",
+        "u",
+        "ša₂",
+        "ʾi",
+        "i",
+        "li",
+        "",
+        "a",
+        "lak",
+        "ti",
+        "ul",
+        "par",
+        "sat"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 53,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "ina",
+        "pi",
+        "i",
+        "su",
+        "",
+        "le",
+        "mun",
+        "",
+        "KA",
+        "",
+        "GAR",
+        "u₂",
+        "a"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 54,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "at",
+        "til",
+        "ma",
+        "ina",
+        "šat",
+        "",
+        "ut",
+        "ti",
+        "",
+        "par₂",
+        "",
+        "at"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 56,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "lib₃",
+        "bu",
+        "uš",
+        "ik",
+        "ka",
+        "ṣir",
+        "ma",
+        "",
+        "pa",
+        "ṭa",
+        "ru",
+        "uš",
+        "lem",
+        "min₃"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 57,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "na",
+        "an",
+        "za",
+        "zu",
+        "tas",
+        "li",
+        "tu",
+        "",
+        "uš",
+        "ta",
+        "",
+        "da",
+        "nu",
+        "UGU",
+        "MU"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 58,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "pah",
+        "ru",
+        "ma",
+        "ra",
+        "man",
+        "šu",
+        "nu",
+        "u₂",
+        "šah",
+        "ha",
+        "",
+        "nu",
+        "ul",
+        "la",
+        "a",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 59,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "šum",
+        "ma",
+        "",
+        "ten₂",
+        "ma",
+        "na",
+        "piš",
+        "ta",
+        "šu",
+        "",
+        "u₂",
+        "šat",
+        "bak",
+        "šu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 60,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "i",
+        "qab",
+        "bi",
+        "ša₂",
+        "nu",
+        "u₂",
+        "u₂",
+        "šat",
+        "bi",
+        "",
+        "ter",
+        "",
+        "uš"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 61,
+      "witness": "K.9237",
+      "group": "K.9237",
+      "tokens": [
+        "ša₂",
+        "ki",
+        "ma",
+        "šal",
+        "ši",
+        "qip",
+        "ta",
+        "šu₂",
+        "a",
+        "tam"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 62,
+      "witness": "K.9237",
+      "group": "K.9237",
+      "tokens": [
+        "er",
+        "ru",
+        "ub",
+        "bit",
+        "uš",
+        "šu",
+        "",
+        "u₂",
+        "i"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 63,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "ha",
+        "aš₂",
+        "šu",
+        "pi",
+        "i",
+        "ha",
+        "še",
+        "e",
+        "",
+        "šu",
+        "bal",
+        "kut"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 64,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "šeš",
+        "šu",
+        "u",
+        "se",
+        "",
+        "u",
+        "",
+        "i",
+        "red",
+        "du",
+        "u",
+        "še",
+        "du",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 65,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ru",
+        "nim",
+        "ma",
+        "ri",
+        "kis",
+        "se",
+        "bet",
+        "il",
+        "lat",
+        "su"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 66,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "iš",
+        "la",
+        "pa",
+        "du",
+        "u₂",
+        "u₂",
+        "tuk",
+        "kiš"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 67,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "iš",
+        "ten",
+        "šir₄",
+        "šu",
+        "nu",
+        "ma",
+        "pa",
+        "aʾ",
+        "i",
+        "te",
+        "ed",
+        "du"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 68,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "na",
+        "ad",
+        "ru",
+        "nim",
+        "ma",
+        "na",
+        "an",
+        "hu",
+        "zu",
+        "i",
+        "ša₂",
+        "tiš₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 69,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "šu",
+        "u₃",
+        "nap",
+        "ra",
+        "ku",
+        "u₂",
+        "šam",
+        "ga",
+        "ru",
+        "UGU",
+        "MU"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 70,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "tal",
+        "lu",
+        "pi",
+        "ia",
+        "a",
+        "pa",
+        "tiš₂",
+        "i",
+        "te",
+        "eš",
+        "ʾu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 71,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ta",
+        "a",
+        "a",
+        "ša₂",
+        "it",
+        "ta",
+        "aṣ",
+        "ba",
+        "ra",
+        "ha",
+        "šik",
+        "kiš",
+        "e",
+        "mi"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 72,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "pu",
+        "tu₄",
+        "ša₂",
+        "gi",
+        "ma",
+        "tu₄",
+        "ša₂",
+        "qu",
+        "um",
+        "miš₂",
+        "ip",
+        "par₂",
+        "šid"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 73,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "qa",
+        "a",
+        "tu₄",
+        "re",
+        "ša₂",
+        "a",
+        "a",
+        "ik",
+        "nu",
+        "šu",
+        "qaq",
+        "qar",
+        "šun"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 74,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ba",
+        "kab",
+        "ba",
+        "ra",
+        "a",
+        "pi",
+        "rit",
+        "tu₄",
+        "u₂",
+        "tan",
+        "ni",
+        "iš"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 75,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "ra",
+        "pa",
+        "aš₂",
+        "tu₄",
+        "i",
+        "ra",
+        "a",
+        "ti",
+        "a",
+        "ga",
+        "aš₂",
+        "gu",
+        "u",
+        "",
+        "it",
+        "te",
+        "ʾ"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 76,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "šad",
+        "di",
+        "ha",
+        "a",
+        "ha",
+        "a",
+        "a",
+        "ku",
+        "te",
+        "et",
+        "tu",
+        "ma",
+        "i",
+        "tah",
+        "za"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 77,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ša₂",
+        "e",
+        "tel",
+        "liš",
+        "at",
+        "tal",
+        "la",
+        "ku",
+        "ha",
+        "la",
+        "liš",
+        "al",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 78,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "šar",
+        "ra",
+        "ha",
+        "ku",
+        "ma",
+        "a",
+        "tur",
+        "a",
+        "na",
+        "re",
+        "e",
+        "ši"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 79,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "a",
+        "na",
+        "rap",
+        "ši",
+        "ki",
+        "ma",
+        "ti",
+        "e",
+        "te",
+        "me",
+        "e",
+        "da",
+        "niš"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 80,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "su",
+        "u₂",
+        "qu",
+        "a",
+        "ba",
+        "a",
+        "ma",
+        "tur",
+        "ru",
+        "ṣa",
+        "u₂",
+        "ba",
+        "na",
+        "a",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 81,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "er",
+        "ru",
+        "ub",
+        "e₂",
+        "kal₂",
+        "liš",
+        "ma",
+        "i",
+        "ṣa",
+        "am",
+        "bu",
+        "ra",
+        "i",
+        "",
+        "a"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 82,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "URU",
+        "MU",
+        "ki",
+        "i",
+        "a",
+        "a",
+        "bi",
+        "",
+        "ne₂",
+        "kel",
+        "man",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 83,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "tu",
+        "ša₂",
+        "ma",
+        "nak",
+        "ra",
+        "ti",
+        "na",
+        "an",
+        "dur",
+        "",
+        "a",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 84,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "a",
+        "na",
+        "a",
+        "hi",
+        "i",
+        "",
+        "a",
+        "hi",
+        "i",
+        "tu",
+        "ra"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 85,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "a",
+        "na",
+        "lem",
+        "nu",
+        "u",
+        "gal",
+        "",
+        "e",
+        "i",
+        "tu",
+        "ra",
+        "ib",
+        "ri"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 86,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "na",
+        "al",
+        "bu",
+        "bu",
+        "tap",
+        "pe",
+        "e",
+        "",
+        "u₂",
+        "nam",
+        "gar",
+        "an",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 87,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ki",
+        "na",
+        "at",
+        "",
+        "a",
+        "na",
+        "na",
+        "aq",
+        "da",
+        "mu",
+        "u₂",
+        "mar",
+        "ra",
+        "aš₂",
+        "",
+        "TUKUL"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 88,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "ru",
+        "u₈",
+        "a",
+        "ṭa",
+        "a",
+        "bi",
+        "u₂",
+        "kar",
+        "",
+        "na",
+        "piš",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 89,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "šu",
+        "",
+        "iš",
+        "",
+        "i",
+        "ru",
+        "ra",
+        "an",
+        "ni",
+        "IR₃"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 90,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "GEME₂",
+        "ina",
+        "pa",
+        "an",
+        "um",
+        "ma",
+        "ni",
+        "ṭa",
+        "pil",
+        "ti",
+        "iq",
+        "bi"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 91,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "i",
+        "mu",
+        "ra",
+        "an",
+        "ni",
+        "ma",
+        "",
+        "mu",
+        "du",
+        "u₂",
+        "ša₂",
+        "ha",
+        "ti",
+        "i",
+        "mid"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 92,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "a",
+        "na",
+        "la",
+        "UZU",
+        "MEŠ",
+        "šu₂",
+        "iš",
+        "ku",
+        "na",
+        "an",
+        "ni",
+        "kim",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 93,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "a",
+        "na",
+        "qa",
+        "",
+        "am",
+        "mi₃",
+        "iq",
+        "ti",
+        "ia",
+        "pe",
+        "ta",
+        "at",
+        "su",
+        "haš",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 94,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "mu",
+        "ta",
+        "mu",
+        "u₂",
+        "ṭa",
+        "pil",
+        "ti",
+        "ia",
+        "",
+        "ša₂",
+        "kin",
+        "ana",
+        "re",
+        "e",
+        "ši"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 95,
+      "witness": "SU-1951.10",
+      "group": "SU-1951.10",
+      "tokens": [
+        "da",
+        "bi",
+        "ib",
+        "nu",
+        "ul",
+        "la",
+        "ti",
+        "ia",
+        "",
+        "DINGIR",
+        "re",
+        "ṣu",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 96,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "a",
+        "na",
+        "ša₂",
+        "iq",
+        "",
+        "u₂",
+        "a",
+        "hu",
+        "lap",
+        "ha",
+        "muṭ",
+        "su",
+        "mu",
+        "u₂",
+        "tu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 97,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ša₂",
+        "la",
+        "ka",
+        "",
+        "ma",
+        "i",
+        "te",
+        "me",
+        "ba",
+        "la",
+        "",
+        "še",
+        "du",
+        "uš"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 98,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ul",
+        "ar",
+        "ši",
+        "a",
+        "lik",
+        "i",
+        "di",
+        "ga",
+        "me",
+        "la",
+        "ul",
+        "a",
+        "mur"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 99,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "a",
+        "na",
+        "ṣi",
+        "in",
+        "di",
+        "u",
+        "bi",
+        "ir",
+        "ti",
+        "u₂",
+        "za",
+        "ʾi",
+        "i",
+        "zu",
+        "mim",
+        "ma",
+        "a",
+        "a"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 100,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ina",
+        "pi",
+        "i",
+        "ID₂",
+        "ia",
+        "u₂",
+        "man",
+        "ṭi",
+        "ṭu₃",
+        "",
+        "ki",
+        "ki"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 101,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ina",
+        "qer",
+        "be₂",
+        "ti",
+        "ia",
+        "u₂",
+        "ša₂",
+        "as",
+        "su",
+        "u₂",
+        "a",
+        "la",
+        "la"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 102,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ki",
+        "i",
+        "URU",
+        "na",
+        "ki",
+        "ri",
+        "uš",
+        "qa",
+        "mi",
+        "im",
+        "mu",
+        "URU",
+        "MU"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 103,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "par",
+        "ṣi",
+        "ia",
+        "u₂",
+        "šal",
+        "qu",
+        "u₂",
+        "ša₂",
+        "nam",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 104,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "u₃",
+        "ina",
+        "pel",
+        "lu",
+        "de",
+        "e",
+        "a",
+        "a",
+        "ha",
+        "a",
+        "uš",
+        "ziz",
+        "zu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 105,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "u₄",
+        "mu",
+        "šu",
+        "ta",
+        "nu",
+        "hu",
+        "mu",
+        "ši",
+        "ger",
+        "ra",
+        "nu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 106,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ITI",
+        "MEŠ",
+        "qi₂",
+        "ta",
+        "a",
+        "a",
+        "u₂",
+        "lu",
+        "i",
+        "dir",
+        "tu₄",
+        "MU",
+        "",
+        "AN",
+        "",
+        "NA"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 107,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ki",
+        "ma",
+        "su",
+        "um",
+        "mi",
+        "ad",
+        "mu",
+        "ma",
+        "gi",
+        "mir",
+        "u₄",
+        "me",
+        "ia"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 108,
+      "witness": "VAT.11100",
+      "group": "VAT.11100",
+      "tokens": [
+        "ma",
+        "a",
+        "ru",
+        "qu",
+        "ub",
+        "be₂",
+        "ia",
+        "u₂",
+        "ša₂",
+        "aṣ",
+        "rap"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 109,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "i",
+        "na",
+        "bi",
+        "tak",
+        "ki",
+        "i",
+        "šub",
+        "ra",
+        "a",
+        "IGI",
+        "MIN",
+        "a",
+        "a"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 110,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "haš",
+        "šiš",
+        "i",
+        "na",
+        "di",
+        "ma",
+        "tu₄",
+        "ṣur",
+        "ru",
+        "pu",
+        "u₂",
+        "",
+        "ka",
+        "a",
+        "a"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 111,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ṣal",
+        "lim",
+        "pa",
+        "ni",
+        "ia",
+        "a",
+        "di",
+        "rat",
+        "lib₃",
+        "bi",
+        "ia"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 112,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "UZU",
+        "MEŠ",
+        "",
+        "u₂",
+        "tar",
+        "ri",
+        "qu",
+        "pi",
+        "",
+        "tu₄",
+        "u",
+        "hat",
+        "tu₄"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 113,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "na",
+        "a",
+        "ti",
+        "",
+        "lib₃",
+        "bi",
+        "ia",
+        "ina",
+        "gi",
+        "tal",
+        "lu",
+        "ti",
+        "ir",
+        "tu",
+        "bu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 114,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "u₂",
+        "tan",
+        "na",
+        "ki",
+        "ma",
+        "ṣa",
+        "",
+        "i",
+        "ša₂",
+        "tu₄"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 115,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ki",
+        "ma",
+        "nab",
+        "li",
+        "muš",
+        "tah",
+        "mi",
+        "ṭu",
+        "e",
+        "",
+        "ti",
+        "tes₂",
+        "li",
+        "tu₄"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 116,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "ki",
+        "ma",
+        "ṣal",
+        "tu₄",
+        "pu",
+        "uh₂",
+        "pu",
+        "uh₂",
+        "hu",
+        "u₂",
+        "su",
+        "pu",
+        "u₂"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 117,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "uš",
+        "ṭib",
+        "šap",
+        "ti",
+        "ia",
+        "ki",
+        "i",
+        "da",
+        "ʾi",
+        "i",
+        "mu",
+        "aš₂",
+        "ṭu"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 118,
+      "witness": "IM.132669",
+      "group": "IM.132669",
+      "tokens": [
+        "tiš",
+        "a",
+        "ta",
+        "mu",
+        "u₂",
+        "nap",
+        "ra",
+        "ku",
+        "na",
+        "pa",
+        "lu",
+        "u₂",
+        "a"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 119,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ša₂",
+        "",
+        "i",
+        "na",
+        "ur",
+        "ri",
+        "iš",
+        "ši",
+        "ra",
+        "da",
+        "me",
+        "eq",
+        "tu₄"
+      ]
+    },
+    {
+      "tablet": "ludlul",
+      "line": 120,
+      "witness": "IM.67628",
+      "group": "IM.67628",
+      "tokens": [
+        "ar",
+        "hu",
+        "in",
+        "nam",
+        "ma",
+        "",
+        "i",
+        "nam",
+        "me",
+        "ra",
+        "",
+        "UTU"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 1,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "eṭ",
+        "lu₄",
+        "DUMU",
+        "NIBRU",
+        "",
+        "ka",
+        "tu",
+        "u₂",
+        "u₃",
+        "la",
+        "ap",
+        "nu"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 2,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "MAŠ",
+        "zik",
+        "ra",
+        "šu₂",
+        "lum",
+        "mu",
+        "nu",
+        "a",
+        "me",
+        "lu"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 3,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ina",
+        "",
+        "šu₂",
+        "NIBRU",
+        "",
+        "šu",
+        "nu",
+        "hi",
+        "iš",
+        "a",
+        "šib",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 4,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ul",
+        "",
+        "ši",
+        "kas₃",
+        "pa",
+        "si",
+        "",
+        "UN",
+        "MEŠ",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 5,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "KU₃",
+        "",
+        "SI₂₂",
+        "",
+        "i",
+        "ša₂",
+        "a",
+        "si",
+        "mat",
+        "ba",
+        "ʾ",
+        "u₂",
+        "la",
+        "a"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 6,
+      "witness": "K.3478",
+      "group": "K.19604",
+      "tokens": [
+        "šu",
+        "zu",
+        "um",
+        "mu",
+        "u₂",
+        "el",
+        "le",
+        "ta"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 7,
+      "witness": "K.3478",
+      "group": "K.19604",
+      "tokens": [
+        "ri",
+        "šu₂",
+        "NINDA",
+        "HI",
+        "",
+        "A",
+        "ka",
+        "bat",
+        "ta",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 8,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "i",
+        "riš",
+        "UZU",
+        "u₃",
+        "",
+        "lum",
+        "mu",
+        "nu",
+        "zi",
+        "mu",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 9,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "u₄",
+        "me",
+        "šam",
+        "ma",
+        "ina",
+        "la",
+        "ma",
+        "ka",
+        "",
+        "bi",
+        "riš",
+        "i",
+        "ṣal",
+        "lal"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 10,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "biš",
+        "ma",
+        "ša",
+        "la",
+        "te",
+        "ne₂",
+        "",
+        "ṣu",
+        "ba",
+        "tu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 11,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "it",
+        "ti",
+        "lib₃",
+        "bi",
+        "šu₂",
+        "lum",
+        "mu",
+        "ni",
+        "",
+        "u₂",
+        "im",
+        "",
+        "lik"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 12,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "lu",
+        "uš",
+        "hu",
+        "uṭ",
+        "ma",
+        "",
+        "la",
+        "te",
+        "ne₂",
+        "",
+        "ba",
+        "",
+        "ia"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 13,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ina",
+        "re",
+        "bit",
+        "URU",
+        "MU",
+        "",
+        "ša₂",
+        "am"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 14,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "iš",
+        "hu",
+        "uṭ",
+        "ma",
+        "ša₂",
+        "la",
+        "te",
+        "ne₂",
+        "e",
+        "ṣu",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 15,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ina",
+        "re",
+        "bit",
+        "URU",
+        "šu₂",
+        "",
+        "ši",
+        "ta",
+        "",
+        "am",
+        "UZ₃"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 16,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "it",
+        "ti",
+        "lib₃",
+        "bi",
+        "šu₂",
+        "lum",
+        "mu",
+        "ni",
+        "šu",
+        "u",
+        "im",
+        "",
+        "lik"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 17,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "tu",
+        "ša₂",
+        "am",
+        "ma",
+        "ina",
+        "gi",
+        "pa",
+        "ri",
+        "ia",
+        "a",
+        "",
+        "ab",
+        "ba",
+        "ah",
+        "en"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 18,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ul",
+        "i",
+        "ba",
+        "aš₂",
+        "ši",
+        "nap",
+        "ta",
+        "nu",
+        "a",
+        "le",
+        "e",
+        "",
+        "ik"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 19,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "i",
+        "šem",
+        "mu",
+        "ma",
+        "ši",
+        "i",
+        "iʾ",
+        "KA₂",
+        "ia",
+        "i",
+        "šab"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 20,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "kim",
+        "tu₄",
+        "",
+        "sa",
+        "al",
+        "la",
+        "tu₂",
+        "i",
+        "ze",
+        "en",
+        "nu",
+        "u"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 21,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "lul",
+        "qe₂",
+        "ma",
+        "a",
+        "na",
+        "E₂",
+        "",
+        "ha",
+        "za",
+        "an",
+        "ni",
+        "lu",
+        "bil"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 22,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ṭa",
+        "a",
+        "ba",
+        "u₃",
+        "dam",
+        "qa",
+        "lu",
+        "ṣa",
+        "am",
+        "me",
+        "ra",
+        "ana"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 23,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "it",
+        "mu",
+        "ha",
+        "ki",
+        "šad"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 24,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "KA₂",
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "NIBRU",
+        "",
+        "šu",
+        "u"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 25,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "",
+        "tukul",
+        "ti",
+        "",
+        "IDIM",
+        "mu",
+        "kil",
+        "KA₂",
+        "a",
+        "ma",
+        "tu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 26,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "qi₂",
+        "bi",
+        "ma",
+        "lu",
+        "ru",
+        "ub",
+        "ma",
+        "lu",
+        "mu",
+        "ra",
+        "",
+        "ha"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 27,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "I₃",
+        "",
+        "DU₈",
+        "ana",
+        "EN",
+        "šu₂",
+        "a",
+        "",
+        "tu₂",
+        "i",
+        "zak"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 28,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "be",
+        "li",
+        "DUMU",
+        "NIBRU",
+        "",
+        "a",
+        "KA₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 30,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "i",
+        "ze",
+        "",
+        "ti",
+        "",
+        "IDIM"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 33,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "ina",
+        "ul",
+        "lu",
+        "uṣ",
+        "lib₃"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 34,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "ina",
+        "ma",
+        "har",
+        "",
+        "ha",
+        "za",
+        "an",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 35,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "na",
+        "šu",
+        "me",
+        "li",
+        "šu₂",
+        "it",
+        "mu",
+        "ha",
+        "ki",
+        "šad",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 36,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "i",
+        "mit",
+        "ta",
+        "šu₂",
+        "i",
+        "kar",
+        "ra",
+        "",
+        "ha",
+        "za",
+        "an",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 37,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "en",
+        "lil₂",
+        "u₃",
+        "NIBRU",
+        "",
+        "lik",
+        "ru",
+        "",
+        "ha",
+        "za",
+        "an",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 40,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "hi",
+        "bil₂",
+        "ta",
+        "ka",
+        "ma",
+        "kad₃",
+        "re",
+        "",
+        "na"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 41,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "MAŠ",
+        "a",
+        "na",
+        "",
+        "ha",
+        "za",
+        "an",
+        "ni",
+        "",
+        "ur",
+        "",
+        "šu₂",
+        "u₂",
+        "ša₂",
+        "na"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 42,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ma",
+        "i",
+        "na",
+        "la",
+        "ma",
+        "ka",
+        "le",
+        "e",
+        "bi",
+        "riš",
+        "ṢAL"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 43,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ma",
+        "ša₂",
+        "la",
+        "te",
+        "ne₂",
+        "e",
+        "ṣu",
+        "",
+        "te"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 44,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "MU",
+        "",
+        "šu",
+        "u",
+        "",
+        "ta",
+        "aš₂",
+        "ša₂",
+        "am",
+        "en"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 45,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ia",
+        "lum",
+        "mu",
+        "ni",
+        "ki",
+        "a"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 46,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ina",
+        "gi",
+        "pa",
+        "ri",
+        "ia",
+        "a",
+        "",
+        "ba"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 47,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ta",
+        "nu",
+        "a",
+        "li",
+        "ši",
+        "ik",
+        "ru"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 48,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "KA₂",
+        "ia",
+        "i",
+        "šab",
+        "bu",
+        "su"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 49,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "al",
+        "la",
+        "tu₂",
+        "i",
+        "ze",
+        "en",
+        "nu",
+        "u",
+        "KI",
+        "ia"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 58,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "i",
+        "din",
+        "šum",
+        "ma",
+        "ana",
+        "DUMU",
+        "",
+        "en",
+        "tu₂",
+        "u",
+        "",
+        "du"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 59,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ši",
+        "qi₂",
+        "šu",
+        "ma",
+        "ina",
+        "ku",
+        "",
+        "ku",
+        "bi",
+        "",
+        "lul",
+        "te"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 60,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ṭu",
+        "ur",
+        "rid",
+        "su",
+        "ma",
+        "šu",
+        "ṣi",
+        "šu₂",
+        "",
+        "KA₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 61,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "id",
+        "din",
+        "šum",
+        "ma",
+        "ana",
+        "DUMU",
+        "NIBRU",
+        "",
+        "u",
+        "gi",
+        "du"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 62,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "qi₂",
+        "šu",
+        "ma",
+        "ina",
+        "ku",
+        "",
+        "ku"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 63,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "u₂",
+        "ṭar",
+        "rid",
+        "su",
+        "ma",
+        "ul",
+        "te",
+        "ṣi",
+        "",
+        "KA₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 64,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "KA₂",
+        "ina",
+        "",
+        "ṣe",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 65,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "",
+        "I₃",
+        "",
+        "DU₈",
+        "mu",
+        "kil",
+        "KA₂",
+        "a",
+        "ma",
+        "tu₂",
+        "",
+        "zak",
+        "",
+        "kar"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 66,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "be",
+        "li₂",
+        "ka",
+        "tah",
+        "da",
+        "at",
+        "DINGIR",
+        "",
+        "a",
+        "am",
+        "qi₂",
+        "ba",
+        "aš₂",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 67,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "aš₂",
+        "šu₂",
+        "",
+        "et",
+        "bil₂",
+        "tu₂",
+        "ša₂",
+        "te",
+        "",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 68,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ša₂",
+        "",
+        "en",
+        "",
+        "ri",
+        "be₂",
+        "",
+        "a",
+        "rab",
+        "ka"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 69,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "iš",
+        "me",
+        "",
+        "DU₃",
+        "u₄",
+        "me",
+        "i",
+        "ṣi",
+        "ih"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 70,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "ana",
+        "",
+        "GAL",
+        "mal",
+        "ku",
+        "il",
+        "",
+        "kan",
+        "pa",
+        "ni",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 71,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "i",
+        "na",
+        "",
+        "NUN",
+        "u₃",
+        "šak",
+        "kan",
+        "",
+        "i",
+        "par₂",
+        "ra",
+        "su",
+        "di",
+        "in",
+        "kit",
+        "ti"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 72,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "ana",
+        "ma",
+        "har",
+        "mal",
+        "ku",
+        "ina",
+        "e",
+        "re",
+        "bi",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 73,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ken₂",
+        "",
+        "iš",
+        "ši",
+        "iq",
+        "qaq",
+        "qa",
+        "ru",
+        "ma",
+        "har",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 74,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MIN",
+        "MEŠ",
+        "šu₂",
+        "MAN",
+        "kiš",
+        "ša₂",
+        "te",
+        "i",
+        "kar",
+        "rab"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 75,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "e",
+        "tel",
+        "",
+        "ti",
+        "UG₃",
+        "MEŠ",
+        "MAN",
+        "ša₂",
+        "šu",
+        "ru",
+        "hu",
+        "",
+        "LAMMA"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 76,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "et",
+        "",
+        "ina",
+        "qi₂",
+        "bi",
+        "ti",
+        "ka",
+        "li",
+        "di",
+        "nu",
+        "nim",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 77,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "U₄",
+        "",
+        "KAM₂",
+        "e",
+        "ma",
+        "",
+        "ṣa",
+        "am",
+        "ma",
+        "ru",
+        "i",
+        "",
+        "im",
+        "tu₂",
+        "",
+        "šu₂",
+        "ud"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 78,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "u₄",
+        "mi₃",
+        "ia",
+        "a",
+        "",
+        "ma",
+        "na",
+        "",
+        "uš",
+        "ša₂",
+        "a",
+        "",
+        "SI₂₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 79,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "i",
+        "šal",
+        "šu",
+        "mal",
+        "ku",
+        "",
+        "im",
+        "ta",
+        "ka",
+        "me",
+        "",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 80,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ša₂",
+        "ina",
+        "",
+        "et",
+        "",
+        "GIGIR",
+        "ta",
+        "",
+        "kal",
+        "",
+        "me"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 81,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "nu",
+        "šum",
+        "ma",
+        "",
+        "GIGIR",
+        "eš",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 82,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "i",
+        "",
+        "hu",
+        "",
+        "ne₂",
+        "ba",
+        "ha",
+        "am",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 84,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "",
+        "dur",
+        "an",
+        "ki",
+        "il",
+        "ta",
+        "kan",
+        "pa",
+        "ni",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 85,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ta",
+        "MUŠEN",
+        "MEŠ",
+        "i",
+        "ba",
+        "ram",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 86,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "im",
+        "ma",
+        "ik",
+        "ta",
+        "nak",
+        "ki",
+        "šip",
+        "pi"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 87,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "KA₂",
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "NIBRU",
+        "",
+        "šu",
+        "u",
+        "i"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 88,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ha",
+        "za",
+        "an",
+        "",
+        "ana",
+        "mah",
+        "ri",
+        "šu₂",
+        "it",
+        "ta",
+        "ṣi"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 89,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "man",
+        "nu",
+        "at",
+        "ta",
+        "be",
+        "li₂",
+        "ša₂",
+        "tar",
+        "",
+        "a",
+        "ba"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 90,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "LUGAL",
+        "be",
+        "el",
+        "",
+        "iš",
+        "pur",
+        "an",
+        "ni",
+        "ana"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 91,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "e₂",
+        "kur",
+        "E₂",
+        "",
+        "en",
+        "lil₂",
+        "KU₃",
+        "",
+        "SI₂₂",
+        "",
+        "la"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 92,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "ana",
+        "",
+        "ud",
+        "ma",
+        "ka",
+        "li",
+        "šu₂",
+        "TAG",
+        "uh",
+        "UDU"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 93,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "KIMIN",
+        "ina",
+        "mah",
+        "ri",
+        "",
+        "a",
+        "an",
+        "ha",
+        "ku",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 94,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "ina",
+        "",
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "",
+        "ma",
+        "ṣa",
+        "rat",
+        "",
+        "i"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 95,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "ša₂",
+        "ma",
+        "",
+        "ah",
+        "",
+        "ra",
+        "hi",
+        "šit"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 96,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "ina",
+        "šat",
+        "mu",
+        "ši",
+        "",
+        "it",
+        "bi",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 97,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ip",
+        "te",
+        "ma",
+        "KA₂",
+        "qup",
+        "pi",
+        "",
+        "tu₂",
+        "iṣ",
+        "",
+        "ma",
+        "me"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 98,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "ti",
+        "ib",
+        "",
+        "tu₂",
+        "u",
+        "i",
+        "",
+        "te",
+        "qup"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 99,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "pe",
+        "te",
+        "",
+        "pi",
+        "ta",
+        "",
+        "KU₃",
+        "",
+        "SI₂₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 100,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "sat",
+        "lib₃",
+        "bi",
+        "šu₂",
+        "",
+        "ṭa",
+        "lu",
+        "bu",
+        "še",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 101,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "in",
+        "ne₂",
+        "",
+        "ha",
+        "za",
+        "",
+        "te",
+        "u₂",
+        "ša₂",
+        "ši",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 102,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "SAG",
+        "",
+        "DU",
+        "šu₂",
+        "a",
+        "di",
+        "ki",
+        "",
+        "is",
+        "GIR₃",
+        "",
+        "MIN",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 103,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "mi",
+        "na",
+        "",
+        "u₂",
+        "ra",
+        "si",
+        "ba",
+        "na",
+        "za",
+        "qu",
+        "e",
+        "mid",
+        "su"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 104,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ha",
+        "za",
+        "an",
+        "ni",
+        "ina",
+        "šap",
+        "li",
+        "šu₂",
+        "a",
+        "di",
+        "NI₂",
+        "",
+        "TE",
+        "",
+        "ma",
+        "i",
+        "šas",
+        "si"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 105,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "li₂",
+        "DUMU",
+        "NIBRU",
+        "",
+        "la",
+        "tu",
+        "hala",
+        "qa"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 106,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "da",
+        "am",
+        "ki",
+        "",
+        "ni",
+        "ik",
+        "kib",
+        "",
+        "IDIM",
+        "ŠU",
+        "",
+        "MIN",
+        "MEŠ"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 107,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠUM₂",
+        "nu",
+        "šum",
+        "",
+        "ana",
+        "qiš",
+        "ti",
+        "šu₂",
+        "",
+        "ma",
+        "na",
+        "ru",
+        "uš",
+        "ša₂",
+        "",
+        "SI₂₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 108,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ku",
+        "um",
+        "",
+        "bu",
+        "",
+        "šu₂",
+        "ša₂",
+        "u₂",
+        "šar",
+        "ri",
+        "ṭu",
+        "",
+        "te",
+        "id",
+        "din",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 110,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "",
+        "tukul",
+        "",
+        "mu",
+        "kil",
+        "KA₂",
+        "a",
+        "ma",
+        "tu₂",
+        "",
+        "zak"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 111,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "be",
+        "li₂",
+        "",
+        "da",
+        "at",
+        "DINGIR",
+        "",
+        "a",
+        "am",
+        "qi₂",
+        "ba"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 112,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "aš₂",
+        "šu₂",
+        "",
+        "en",
+        "bil₂",
+        "tu₂",
+        "ša₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 113,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "en",
+        "a",
+        "ri",
+        "ba",
+        "kum₂",
+        "ma"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 114,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ha",
+        "za",
+        "an",
+        "ni",
+        "iš",
+        "me",
+        "",
+        "u₄"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 115,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "ana",
+        "ma",
+        "har",
+        "",
+        "NA"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 116,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "u₂",
+        "gal",
+        "lib₂",
+        "ma",
+        "kal",
+        "pe",
+        "",
+        "ti",
+        "",
+        "me"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 117,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "na",
+        "ak",
+        "me",
+        "e",
+        "ši",
+        "kin",
+        "IZI",
+        "um",
+        "tal"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 118,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "KA₂",
+        "",
+        "ha",
+        "za",
+        "an",
+        "ni",
+        "NIBRU",
+        "",
+        "šu"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 119,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "",
+        "I₃",
+        "",
+        "DU₈",
+        "mu",
+        "kil",
+        "KA₂",
+        "a",
+        "ma",
+        "tu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 120,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "qi₂",
+        "bi",
+        "ma",
+        "lu",
+        "ru",
+        "ub",
+        "ma",
+        "lu",
+        "mu",
+        "ra"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 121,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "man",
+        "nu",
+        "at",
+        "ta",
+        "ša₂",
+        "ta",
+        "mar"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 122,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "a",
+        "su",
+        "u",
+        "i",
+        "lit",
+        "ti",
+        "i",
+        "ši",
+        "in",
+        "",
+        "ha",
+        "a"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 123,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "a",
+        "",
+        "mur",
+        "ṣi",
+        "u₃",
+        "ta",
+        "ku",
+        "le",
+        "e",
+        "aš"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 124,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ina",
+        "ma",
+        "har",
+        "",
+        "ha",
+        "za",
+        "an",
+        "ni",
+        "ina",
+        "e",
+        "re",
+        "bi"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 125,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "a",
+        "",
+        "šu₂",
+        "u₂",
+        "ra",
+        "si",
+        "ba",
+        "mi",
+        "hi",
+        "",
+        "ta",
+        "šu₂",
+        "u₂",
+        "kal",
+        "",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 126,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "ut",
+        "SAG",
+        "MEŠ",
+        "šu₂",
+        "a",
+        "su",
+        "u",
+        "le",
+        "ʾu",
+        "ma",
+        "DU₁₁",
+        "",
+        "GA"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 127,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "be",
+        "li₂",
+        "ina",
+        "ek",
+        "",
+        "i",
+        "šal",
+        "li",
+        "mu",
+        "",
+        "ṭu",
+        "u",
+        "a"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 128,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "KI",
+        "GIR₃",
+        "",
+        "MIN",
+        "",
+        "ku",
+        "lat",
+        "a",
+        "lak",
+        "ta"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 129,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "u₂",
+        "še",
+        "rib",
+        "šu₂",
+        "ma",
+        "",
+        "E₂",
+        "a",
+        "šar",
+        "la",
+        "a",
+        "ri"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 130,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "a",
+        "šar",
+        "ib",
+        "ri",
+        "",
+        "tap",
+        "pu",
+        "u",
+        "",
+        "i",
+        "raš",
+        "šu₂",
+        "šu₂",
+        "re",
+        "mu"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 131,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "na",
+        "ak",
+        "me",
+        "e",
+        "",
+        "ta",
+        "di",
+        "ina",
+        "lib₃",
+        "",
+        "IZI"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 132,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ir",
+        "ṭi",
+        "ma",
+        "ina",
+        "dun",
+        "ni",
+        "qaq",
+        "qa",
+        "ri",
+        "",
+        "GAG"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 133,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "GIR₃",
+        "",
+        "MIN",
+        "SAG",
+        "",
+        "DU",
+        "u₂",
+        "pak",
+        "kir",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 134,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ul",
+        "tu₂",
+        "SAG",
+        "",
+        "a",
+        "di",
+        "ki",
+        "bi",
+        "is",
+        "GIR₃",
+        "",
+        "MIN",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 135,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "mi",
+        "na",
+        "te",
+        "šu₂",
+        "",
+        "u₂",
+        "ra",
+        "si",
+        "ba",
+        "na",
+        "za",
+        "qu",
+        "e",
+        "me",
+        "su"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 136,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "KA₂",
+        "ina",
+        "a",
+        "ṣi",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 137,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "",
+        "tukul",
+        "ti",
+        "",
+        "IDIM",
+        "mu",
+        "kil",
+        "KA₂",
+        "INIM",
+        "i",
+        "zak",
+        "kar"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 138,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "be",
+        "li₂",
+        "ka",
+        "tah",
+        "da",
+        "at",
+        "DINGIR",
+        "MEŠ",
+        "ki",
+        "a",
+        "am",
+        "ma",
+        "qi₂",
+        "ba",
+        "aš₂",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 139,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "šu₂",
+        "",
+        "et",
+        "bil₂",
+        "tu₂",
+        "ša₂",
+        "te",
+        "me",
+        "dan",
+        "ni"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 140,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ri",
+        "ba",
+        "kum₂",
+        "",
+        "ri",
+        "hat",
+        "",
+        "et"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 141,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "MAŠ",
+        "uš",
+        "šu",
+        "uš",
+        "ki",
+        "",
+        "bi",
+        "im",
+        "ma",
+        "ul"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 142,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "i",
+        "haṭ",
+        "",
+        "ṣal",
+        "mat",
+        "SAG",
+        "",
+        "DU",
+        "gi",
+        "",
+        "kal",
+        "",
+        "ṭal"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 143,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "i",
+        "bar",
+        "",
+        "ma",
+        "",
+        "en",
+        "GURUŠ",
+        "",
+        "ma",
+        "",
+        "ha",
+        "",
+        "ki"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 145,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "a",
+        "lik",
+        "ma",
+        "ana",
+        "",
+        "ši",
+        "si",
+        "tu₂",
+        "šu₂",
+        "kun"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 146,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ana",
+        "ši",
+        "",
+        "lip",
+        "hu",
+        "ru",
+        "gi",
+        "mir",
+        "",
+        "DAGAL"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 147,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "a",
+        "",
+        "NU",
+        "",
+        "BAN₃",
+        "",
+        "DA",
+        "u₂",
+        "ṭar",
+        "",
+        "ana",
+        "ku",
+        "ša"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 148,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ti",
+        "tur",
+        "ri",
+        "",
+        "bi",
+        "iṣ",
+        "GIM",
+        "UR"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 149,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "an",
+        "ni",
+        "ana",
+        "ši",
+        "si",
+        "it",
+        "GURUŠ",
+        "",
+        "ṣi",
+        "ka",
+        "mi₃",
+        "tuš"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 150,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "u₂",
+        "še",
+        "ṣa",
+        "am",
+        "ma",
+        "te",
+        "",
+        "šet",
+        "E₂",
+        "šu₂",
+        "sin",
+        "",
+        "šu₂",
+        "u",
+        "zik",
+        "ri"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 151,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ip",
+        "par",
+        "šu₂",
+        "ma",
+        "ina",
+        "gi",
+        "",
+        "šu₂",
+        "nu",
+        "u₂",
+        "",
+        "ʾ",
+        "u",
+        "eṭ",
+        "lu"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 152,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "a",
+        "di",
+        "šu₂",
+        "nu",
+        "ina",
+        "",
+        "mir",
+        "",
+        "nu",
+        "KIMIN"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 153,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ha",
+        "za",
+        "nu",
+        "ina",
+        "ki",
+        "di",
+        "",
+        "du",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 154,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ŠU",
+        "",
+        "MAŠ",
+        "ul",
+        "tu₂",
+        "ša₃",
+        "pal",
+        "ti",
+        "tur",
+        "ri",
+        "",
+        "ma",
+        "",
+        "iṣ",
+        "bat",
+        "",
+        "nu"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 155,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "in",
+        "ne₂",
+        "mid",
+        "ma",
+        "UGU",
+        "",
+        "ha",
+        "za",
+        "an",
+        "ni",
+        "ni",
+        "iš",
+        "",
+        "ši",
+        "šu₂"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 156,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "ul",
+        "tu₂",
+        "SAG",
+        "",
+        "DU",
+        "šu₂",
+        "a",
+        "di",
+        "ki",
+        "",
+        "is",
+        "GIR₃"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 160,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "šu",
+        "ma",
+        "it",
+        "ta",
+        "ṣi",
+        "EDEN"
+      ]
+    },
+    {
+      "tablet": "nippur",
+      "line": 161,
+      "witness": "SU-1951.78",
+      "group": "SU-1951.78",
+      "tokens": [
+        "pa",
+        "ša₂",
+        "la",
+        "ti",
+        "e",
+        "te",
+        "ru",
+        "",
+        "ana",
+        "URU"
+      ]
+    }
+  ],
+  "pairs": [
+    [
+      {
+        "id": "4db47ba8ddcc",
+        "chapter": "II",
+        "position": 59,
+        "witness": "Rm.289",
+        "group": "K.8574",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "ina",
+          "SILA",
+          "it",
+          "te",
+          "eg",
+          "ru",
+          "",
+          "re",
+          "bit",
+          "ma",
+          "a"
+        ]
+      },
+      {
+        "id": "0da415809e6c",
+        "chapter": "ishtar",
+        "position": 111,
+        "witness": "K.162",
+        "group": "K.162",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "ha",
+          "ba",
+          "na",
+          "at",
+          "URU",
+          "",
+          "ma",
+          "al",
+          "ti",
+          "it",
+          "ka"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "971dfd420078",
+        "chapter": "VII",
+        "position": 57,
+        "witness": "SU-1951.129.A",
+        "group": "SU-1951.129.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "la",
+          "mi",
+          "na",
+          "ṣa",
+          "lam",
+          "",
+          "lu",
+          "pu",
+          "uš"
+        ]
+      },
+      {
+        "id": "028a05ad9887",
+        "chapter": "cuth",
+        "position": 150,
+        "witness": "SU-1951.67.A",
+        "group": "SU-1951.67.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN862"
+        ],
+        "tokens": [
+          "i",
+          "nam",
+          "bu",
+          "šu₂",
+          "ma",
+          "",
+          "ta",
+          "DU₃",
+          "uš"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "5f00b6922875",
+        "chapter": "XI",
+        "position": 286,
+        "witness": "K.2252",
+        "group": "K.2252",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "šum",
+          "ma",
+          "šam",
+          "ma",
+          "ša₂",
+          "a",
+          "šu₂",
+          "i",
+          "kaš",
+          "ša₂",
+          "da",
+          "qa",
+          "ta",
+          "a"
+        ]
+      },
+      {
+        "id": "2063d9d27e80",
+        "chapter": "ishtar",
+        "position": 130,
+        "witness": "K.7600",
+        "group": "K.7600",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "u₂",
+          "še",
+          "ṣi",
+          "ši",
+          "ma",
+          "ut",
+          "te",
+          "er",
+          "ši",
+          "šib",
+          "bu",
+          "NA₄",
+          "TU",
+          "ša₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "3aca81bdc51a",
+        "chapter": "IV",
+        "position": 31,
+        "witness": "K.8586",
+        "group": "1879,0708.342",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "ṣab",
+          "bat",
+          "",
+          "hum",
+          "ba",
+          "ba",
+          "ni"
+        ]
+      },
+      {
+        "id": "02d6de75f87f",
+        "chapter": "cuth",
+        "position": 59,
+        "witness": "Rm-II.167",
+        "group": "Rm-II.167",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "ne₂",
+          "be₂",
+          "ri",
+          "ŠUB",
+          "",
+          "ana",
+          "ID₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "51b66cee8870",
+        "chapter": "XII",
+        "position": 113,
+        "witness": "BM.135909",
+        "group": "BM.135909",
+        "period": "Neo-Assyrian",
+        "provenance": "Assyria",
+        "editions": [
+          "RN117",
+          "weidner_neues_1936"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "E₂",
+          "",
+          "GAL",
+          "KU₄",
+          "ub"
+        ]
+      },
+      {
+        "id": "0b1d846376f4",
+        "chapter": "ishtar",
+        "position": 43,
+        "witness": "VAT.9729",
+        "group": "VAT.11269",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN1629a",
+          "RN2176",
+          "RN2301a",
+          "RN777a"
+        ],
+        "tokens": [
+          "lik",
+          "",
+          "ip",
+          "ta",
+          "aš₂",
+          "še",
+          "KA₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "b0bea1b6b1f4",
+        "chapter": "VI",
+        "position": 25,
+        "witness": "K.231",
+        "group": "K.231",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "pag",
+          "ri",
+          "u₃",
+          "",
+          "ba",
+          "a",
+          "ti"
+        ]
+      },
+      {
+        "id": "0992c020aed2",
+        "chapter": "cuth",
+        "position": 179,
+        "witness": "1881,0727.271",
+        "group": "1881,0727.271",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "šu",
+          "ut",
+          "ia",
+          "a",
+          "",
+          "ku",
+          "u₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "f8c216c85f73",
+        "chapter": "VII",
+        "position": 16,
+        "witness": "K.3588",
+        "group": "1879,0708.320",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "",
+          "DANNA",
+          "as",
+          "su",
+          "qa",
+          "i",
+          "ṣa"
+        ]
+      },
+      {
+        "id": "117d65594512",
+        "chapter": "ishtar",
+        "position": 118,
+        "witness": "K.162",
+        "group": "K.162",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "KUN₄",
+          "MEŠ",
+          "za",
+          "ʾi",
+          "i",
+          "na",
+          "ša",
+          "",
+          "MEŠ"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "145f8a42f0b3",
+        "chapter": "I",
+        "position": 127,
+        "witness": "K.4465",
+        "group": "K.4465",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "a",
+          "ṭe",
+          "eh",
+          "ha",
+          "a",
+          "a",
+          "na"
+        ]
+      },
+      {
+        "id": "3fc678e94e09",
+        "chapter": "cuth",
+        "position": 83,
+        "witness": "K.2021.B",
+        "group": "K.2021.B",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "di",
+          "ša₂",
+          "DINGIR",
+          "ma",
+          "ia",
+          "a",
+          "ti"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "e5cf93d69446",
+        "chapter": "VIII",
+        "position": 32,
+        "witness": "SU-1951.7",
+        "group": "SU-1951.7",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "ru",
+          "u",
+          "nu",
+          "iš",
+          "tak",
+          "kan",
+          "",
+          "pi",
+          "i",
+          "ka"
+        ]
+      },
+      {
+        "id": "3f2392bd0fdc",
+        "chapter": "ishtar",
+        "position": 30,
+        "witness": "VAT.9729",
+        "group": "VAT.11269",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN1629a",
+          "RN2176",
+          "RN2301a",
+          "RN777a"
+        ],
+        "tokens": [
+          "an",
+          "nu",
+          "u₂",
+          "a",
+          "ha",
+          "at",
+          "ki",
+          "",
+          "i",
+          "na"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "14d4284a0731",
+        "chapter": "I",
+        "position": 128,
+        "witness": "K.4465",
+        "group": "K.4465",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ri",
+          "ša₂",
+          "u₂",
+          "har",
+          "ru",
+          "u₂"
+        ]
+      },
+      {
+        "id": "d45a4205b987",
+        "chapter": "cuth",
+        "position": 85,
+        "witness": "K.19650",
+        "group": "K.19650",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "LIM",
+          "um",
+          "ma",
+          "ni",
+          "u₂",
+          "še"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "f55d4664149c",
+        "chapter": "IV",
+        "position": 93,
+        "witness": "Sm.1040",
+        "group": "1879,0708.342",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "CT0011",
+          "RN117",
+          "RN482"
+        ],
+        "tokens": [
+          "en",
+          "ki",
+          "du₃",
+          "šu",
+          "ut",
+          "ta",
+          "šu₂",
+          "u₂",
+          "šam",
+          "har",
+          "šu₂",
+          "MU",
+          "ra",
+          "ana",
+          "",
+          "GIŠ"
+        ]
+      },
+      {
+        "id": "413fb526589c",
+        "chapter": "ishtar",
+        "position": 129,
+        "witness": "K.7600",
+        "group": "K.7600",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "u₂",
+          "še",
+          "ṣi",
+          "ši",
+          "ma",
+          "ut",
+          "te",
+          "er",
+          "ši",
+          "še",
+          "mer",
+          "ŠU",
+          "",
+          "MIN",
+          "ša₂",
+          "u"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "a65398f0ffa9",
+        "chapter": "VII",
+        "position": 62,
+        "witness": "SU-1951.129.A",
+        "group": "SU-1951.129.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "de",
+          "eš",
+          "ši",
+          "id",
+          "du",
+          "u",
+          "ul",
+          "i",
+          "tur",
+          "ul",
+          "ip",
+          "šiṭ"
+        ]
+      },
+      {
+        "id": "11513ba6501f",
+        "chapter": "cuth",
+        "position": 159,
+        "witness": "SU-1951.67.A",
+        "group": "SU-1951.67.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN862"
+        ],
+        "tokens": [
+          "i",
+          "na",
+          "su",
+          "un",
+          "MUNUS",
+          "ka",
+          "ši",
+          "pir",
+          "lu",
+          "u",
+          "DU₃",
+          "uš"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "af03cdf132a9",
+        "chapter": "VI",
+        "position": 26,
+        "witness": "K.231",
+        "group": "K.231",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ku",
+          "ru",
+          "um",
+          "ma",
+          "ti",
+          "u₃",
+          "",
+          "bu",
+          "ti"
+        ]
+      },
+      {
+        "id": "12f5c97b9cf2",
+        "chapter": "ishtar",
+        "position": 136,
+        "witness": "K.162",
+        "group": "K.162",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "",
+          "dumu",
+          "zi",
+          "ha",
+          "mir",
+          "ṣe",
+          "eh"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "68fc623d5276",
+        "chapter": "VII",
+        "position": 214,
+        "witness": "K.3588",
+        "group": "1879,0708.320",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980"
+        ],
+        "tokens": [
+          "iz",
+          "zi",
+          "ra",
+          "an",
+          "ni",
+          "ib"
+        ]
+      },
+      {
+        "id": "23faa8f47077",
+        "chapter": "cuth",
+        "position": 71,
+        "witness": "Rm-II.167",
+        "group": "Rm-II.167",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "aš₂",
+          "hul",
+          "ma",
+          "UŠ₂",
+          "it",
+          "ta"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "b1c9add3ad57",
+        "chapter": "XI",
+        "position": 229,
+        "witness": "K.2252",
+        "group": "K.2252",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "tu₄",
+          "ši",
+          "ba",
+          "it",
+          "ta",
+          "di"
+        ]
+      },
+      {
+        "id": "b8e96f704ef1",
+        "chapter": "ishtar",
+        "position": 46,
+        "witness": "K.7600",
+        "group": "K.7600",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "DIŠ",
+          "en",
+          "KA₂",
+          "u₂",
+          "še",
+          "rib"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "e9f1a3f90975",
+        "chapter": "VIII",
+        "position": 36,
+        "witness": "SU-1951.7",
+        "group": "SU-1951.7",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "ša₂",
+          "DAM",
+          "un",
+          "qu",
+          "iš",
+          "ki",
+          "ka"
+        ]
+      },
+      {
+        "id": "2089217a5e8d",
+        "chapter": "cuth",
+        "position": 124,
+        "witness": "SU-1951.67.A",
+        "group": "SU-1951.67.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN862"
+        ],
+        "tokens": [
+          "ki",
+          "a",
+          "am",
+          "aq",
+          "bi",
+          "ana",
+          "ŠA₃"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "ebfceab63700",
+        "chapter": "II",
+        "position": 78,
+        "witness": "Rm.289",
+        "group": "K.8574",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "uš",
+          "ta",
+          "dan",
+          "ma",
+          "it",
+          "ta"
+        ]
+      },
+      {
+        "id": "14c5ea5683d9",
+        "chapter": "ishtar",
+        "position": 89,
+        "witness": "VAT.9729",
+        "group": "VAT.11269",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN1629a",
+          "RN2176",
+          "RN2301a",
+          "RN777a"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "KI",
+          "ti",
+          "u₂",
+          "ri"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "4ecafd7395a0",
+        "chapter": "XI",
+        "position": 288,
+        "witness": "K.2252",
+        "group": "K.2252",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "GIŠ",
+          "gim₂",
+          "maš",
+          "an",
+          "ni",
+          "tu₂",
+          "ina",
+          "še",
+          "me",
+          "šu₂"
+        ]
+      },
+      {
+        "id": "36c729193026",
+        "chapter": "cuth",
+        "position": 62,
+        "witness": "Rm-II.167",
+        "group": "Rm-II.167",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "re",
+          "ṣu",
+          "ti",
+          "šu",
+          "nu",
+          "it",
+          "taš",
+          "ki",
+          "nu",
+          "ni"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "07933548e904",
+        "chapter": "VII",
+        "position": 135,
+        "witness": "K.3389",
+        "group": "1879,0708.320",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "DINGIR",
+          "MEŠ",
+          "lu",
+          "še",
+          "rib",
+          "ki",
+          "ka",
+          "a",
+          "ši"
+        ]
+      },
+      {
+        "id": "1f9037cf750d",
+        "chapter": "ishtar",
+        "position": 101,
+        "witness": "K.162",
+        "group": "K.162",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "tum₃",
+          "me",
+          "ši",
+          "ma",
+          "MU",
+          "DINGIR",
+          "MEŠ",
+          "GAL",
+          "MEŠ"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "ec6b95d79855",
+        "chapter": "VIII",
+        "position": 34,
+        "witness": "SU-1951.7",
+        "group": "SU-1951.7",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "I₃",
+          "tap",
+          "pa",
+          "šiš",
+          "UGU",
+          "ka",
+          "DUG₃",
+          "",
+          "GA"
+        ]
+      },
+      {
+        "id": "339b4b09f34e",
+        "chapter": "cuth",
+        "position": 94,
+        "witness": "SU-1951.67.A",
+        "group": "SU-1951.67.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN862"
+        ],
+        "tokens": [
+          "ša₂",
+          "lum",
+          "mat",
+          "ne₂",
+          "e",
+          "",
+          "mu",
+          "u",
+          "tu"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "330f48d87859",
+        "chapter": "II",
+        "position": 56,
+        "witness": "Rm.289",
+        "group": "K.8574",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "en",
+          "ki",
+          "du₃",
+          "ina",
+          "KA₂",
+          "E₂",
+          "e",
+          "mu",
+          "ti",
+          "ip",
+          "",
+          "rik",
+          "GIR"
+        ]
+      },
+      {
+        "id": "bd75e122cd73",
+        "chapter": "ishtar",
+        "position": 142,
+        "witness": "K.7600",
+        "group": "K.7600",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "taš",
+          "me",
+          "tam",
+          "ha",
+          "aṣ",
+          "",
+          "be",
+          "li",
+          "li",
+          "šu",
+          "kut",
+          "ta",
+          "ša₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "43c28a619a5d",
+        "chapter": "IV",
+        "position": 25,
+        "witness": "K.8586",
+        "group": "1879,0708.342",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "nu",
+          "ki",
+          "i",
+          "nim",
+          "gi",
+          "du",
+          "ki"
+        ]
+      },
+      {
+        "id": "561837a41342",
+        "chapter": "cuth",
+        "position": 69,
+        "witness": "Rm-II.167",
+        "group": "Rm-II.167",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "ṭe₃",
+          "en",
+          "šu",
+          "u₂",
+          "tir",
+          "ram",
+          "ma"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "8768d2dc8bc5",
+        "chapter": "I",
+        "position": 257,
+        "witness": "K.4465",
+        "group": "K.4465",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ta",
+          "di",
+          "šu₂",
+          "ina",
+          "šap",
+          "li"
+        ]
+      },
+      {
+        "id": "238b288193ed",
+        "chapter": "ishtar",
+        "position": 24,
+        "witness": "VAT.9729",
+        "group": "VAT.11269",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN1629a",
+          "RN2176",
+          "RN2301a",
+          "RN777a"
+        ],
+        "tokens": [
+          "KA",
+          "i",
+          "šu",
+          "ip",
+          "pu",
+          "šu"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "a25b9a683388",
+        "chapter": "VII",
+        "position": 60,
+        "witness": "SU-1951.129.A",
+        "group": "SU-1951.129.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "iq",
+          "bu",
+          "u",
+          "ul",
+          "ki",
+          "i",
+          "ša₂",
+          "",
+          "MEŠ",
+          "ša₂"
+        ]
+      },
+      {
+        "id": "3cb20a564f45",
+        "chapter": "cuth",
+        "position": 165,
+        "witness": "SU-1951.67.A",
+        "group": "SU-1951.67.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN862"
+        ],
+        "tokens": [
+          "qar",
+          "ra",
+          "du",
+          "",
+          "ka",
+          "u₂",
+          "ṣur",
+          "pu",
+          "ut",
+          "ka"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "f8a5a857a1d4",
+        "chapter": "VI",
+        "position": 24,
+        "witness": "K.231",
+        "group": "K.231",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "ka",
+          "a",
+          "ši",
+          "ah",
+          "",
+          "ki"
+        ]
+      },
+      {
+        "id": "25385dd2daae",
+        "chapter": "ishtar",
+        "position": 25,
+        "witness": "K.162",
+        "group": "K.162",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "iz",
+          "zak",
+          "ka",
+          "ra",
+          "a",
+          "na",
+          "",
+          "GAL"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "777ffc5db9fa",
+        "chapter": "VII",
+        "position": 122,
+        "witness": "K.3389",
+        "group": "1879,0708.320",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "maš",
+          "ki",
+          "lab",
+          "bi",
+          "im",
+          "ma",
+          "i",
+          "rap",
+          "pu",
+          "ud"
+        ]
+      },
+      {
+        "id": "6252d48f4673",
+        "chapter": "cuth",
+        "position": 64,
+        "witness": "Rm-II.167",
+        "group": "Rm-II.167",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "a",
+          "u",
+          "ṣil",
+          "la",
+          "a",
+          "ana",
+          "ŠU",
+          "MIN",
+          "šu₂",
+          "aš₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "23ce70e4a8af",
+        "chapter": "IV",
+        "position": 38,
+        "witness": "K.8586",
+        "group": "1879,0708.342",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "IGI",
+          "",
+          "UTU",
+          "u₂",
+          "har",
+          "ru",
+          "u₂",
+          "bu",
+          "u₂",
+          "ru"
+        ]
+      },
+      {
+        "id": "c09c1c8fdae7",
+        "chapter": "ishtar",
+        "position": 123,
+        "witness": "K.7600",
+        "group": "K.7600",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "ki",
+          "u₂",
+          "še",
+          "ṣa",
+          "a",
+          "ina",
+          "",
+          "GI",
+          "u₂",
+          "še"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "582b4a108dd9",
+        "chapter": "VIII",
+        "position": 70,
+        "witness": "SU-1951.7",
+        "group": "SU-1951.7",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "ib",
+          "na",
+          "a",
+          "ṣa",
+          "lam",
+          "ib",
+          "ri",
+          "šu₂"
+        ]
+      },
+      {
+        "id": "364bf49173e6",
+        "chapter": "cuth",
+        "position": 167,
+        "witness": "SU-1951.67.A",
+        "group": "SU-1951.67.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN862"
+        ],
+        "tokens": [
+          "li",
+          "it",
+          "ti",
+          "di",
+          "bu",
+          "la",
+          "e",
+          "ta"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "35b2440a39e8",
+        "chapter": "XI",
+        "position": 325,
+        "witness": "K.2252",
+        "group": "K.2252",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "te",
+          "me",
+          "en",
+          "na",
+          "hi",
+          "i",
+          "ṭi",
+          "ma",
+          "SIG₄",
+          "ṣu",
+          "ub",
+          "bi"
+        ]
+      },
+      {
+        "id": "12dea3beff08",
+        "chapter": "ishtar",
+        "position": 42,
+        "witness": "VAT.9729",
+        "group": "VAT.11269",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN1629a",
+          "RN2176",
+          "RN2301a",
+          "RN777a"
+        ],
+        "tokens": [
+          "pi",
+          "si",
+          "ki",
+          "ma",
+          "par₂",
+          "ṣi",
+          "ka",
+          "la",
+          "a",
+          "be",
+          "ru",
+          "u₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "b0aa1c69882b",
+        "chapter": "II",
+        "position": 57,
+        "witness": "Rm.289",
+        "group": "K.8574",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "GIŠ",
+          "gim₂",
+          "maš",
+          "a",
+          "na",
+          "šu",
+          "ru",
+          "bi",
+          "",
+          "i",
+          "nam"
+        ]
+      },
+      {
+        "id": "81c6792e752f",
+        "chapter": "cuth",
+        "position": 68,
+        "witness": "Rm-II.167",
+        "group": "Rm-II.167",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0019"
+        ],
+        "tokens": [
+          "MAŠKIM₂",
+          "lem",
+          "nu",
+          "te",
+          "ši",
+          "pir",
+          "",
+          "en",
+          "lil₂",
+          "šu",
+          "nu"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "db55d8512f6a",
+        "chapter": "I",
+        "position": 118,
+        "witness": "K.4465",
+        "group": "K.4465",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "PA",
+          "",
+          "LAGAB",
+          "ina",
+          "kar",
+          "ši",
+          "šu"
+        ]
+      },
+      {
+        "id": "7f5536c3c0ad",
+        "chapter": "ishtar",
+        "position": 112,
+        "witness": "K.162",
+        "group": "K.162",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN2176",
+          "RN2301a",
+          "RN482"
+        ],
+        "tokens": [
+          "GISSU",
+          "BAD₃",
+          "",
+          "man",
+          "za",
+          "zu",
+          "ka"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "b3bfd56ef24a",
+        "chapter": "VII",
+        "position": 61,
+        "witness": "SU-1951.129.A",
+        "group": "SU-1951.129.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "bu",
+          "u",
+          "ul",
+          "i",
+          "tur",
+          "ul"
+        ]
+      },
+      {
+        "id": "520c9934b04e",
+        "chapter": "cuth",
+        "position": 157,
+        "witness": "SU-1951.67.A",
+        "group": "SU-1951.67.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN862"
+        ],
+        "tokens": [
+          "ah",
+          "la",
+          "ta",
+          "tar",
+          "ru",
+          "ur"
+        ]
+      }
+    ]
+  ]
+}

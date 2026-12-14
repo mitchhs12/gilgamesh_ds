@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gilgamesh · Matched readings</title>
+<style>
+:root{--ink:#183d3e;--muted:#586964;--rule:#d8d7c9;--paper:#f7f5ee;--clay:#9b4428;--mint:#dbece5;--white:#fffefa;--serif:Baskerville,"Iowan Old Style",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{max-width:1240px;margin:auto;padding:0 clamp(14px,4vw,56px)}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{background:var(--ink);color:var(--white)}
+header .wrap{min-height:68px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;gap:14px;align-items:center;font:26px var(--serif)}
+.brand small{border-left:1px solid #648180;padding-left:16px;color:#ccdbd5;font:14px system-ui}
+.label,label{font:600 11px/1.5 system-ui;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+header .label{color:#f4cc99}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(27px,3vw,38px)/1.15 var(--serif)}
+h2{font:normal 25px/1.2 var(--serif)}
+h3{font:normal 20px/1.3 var(--serif)}
+small,.note{font-size:13px;line-height:1.5;color:var(--muted)}
+button,select{font:14px/1.45 system-ui;cursor:pointer;color:inherit;background:var(--white);border:1px solid var(--rule);border-radius:5px;padding:8px 10px;min-width:0}
+select{width:100%;margin-top:4px}
+button:disabled{opacity:.45;cursor:default}
+button:enabled:hover,select:hover{background:#efeee6}
+:focus-visible{outline:3px solid #b47822;outline-offset:2px}
+.intro{display:grid;grid-template-columns:1fr minmax(220px,25%) minmax(200px,21%);align-items:center;gap:18px;padding:22px 0 10px}
+main{display:grid;grid-template-columns:minmax(284px,31%) minmax(0,1fr);gap:20px;align-items:start;margin:18px 0}
+aside,article{background:var(--white);border:1px solid var(--rule);border-radius:9px;overflow:hidden}
+aside,.inside,.pair{padding:19px clamp(15px,1.8vw,25px)}
+#rates{display:grid;gap:6px;margin:14px 0}
+.method{display:grid;gap:4px;text-align:left;font-variant-numeric:tabular-nums;padding:9px 12px}
+.method[aria-pressed=true]{background:var(--mint);border-color:#7caa9d}
+.track{display:block;height:6px;background:#e2dfd2;position:relative;border-radius:2px}
+.track::after{content:"";height:10px;border-left:1px solid #957449;position:absolute;left:50%;top:-2px}
+.track>span{display:block;height:100%;background:#277262;border-radius:2px}
+#outcome{margin-bottom:10px}
+.browse{border-top:1px solid var(--rule);margin-top:16px;padding-top:13px}
+.pair{background:#fdfaf1;border-bottom:1px solid var(--rule)}
+#status{margin-top:5px}
+.texts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.reading{padding-left:14px;border-left:3px solid #4b8974;overflow-wrap:anywhere}
+.reading+div{border-color:#c4945b}
+.tokens{display:flex;flex-wrap:wrap;gap:0 8px;margin:10px 0 7px;font:23px/1.4 var(--serif)}
+.cut,.loss{color:var(--clay)}
+.win{color:#205f4f}
+.help{padding:12px 0 18px}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+caption{font:normal 22px/1.3 var(--serif);text-align:left;padding-bottom:8px}
+th,td{padding:10px 6px;text-align:right;overflow-wrap:anywhere;border-bottom:1px solid var(--rule)}
+th:first-child{text-align:left;width:30%}
+th:last-child{width:17%}
+tbody th{font-weight:500}
+tr.selected{background:#eff4ef}
+td:last-child{font-weight:600}
+table+p{margin:12px 0 0}
+details{padding-top:14px}summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0}
+footer{padding-bottom:24px}
+@media(max-width:910px){.intro{grid-template-columns:1fr 1fr;gap:10px}.intro h1{grid-column:1/-1}main{gap:12px}.wrap{padding-inline:14px}.texts{grid-template-columns:1fr}.tokens{margin:5px 0}th,td{padding:9px 3px}table{font-size:13px}}
+@media(max-width:755px){main{display:block}aside{margin-bottom:12px}.brand small{display:none}.brand{font-size:22px;gap:7px}aside,.inside,.pair{padding:14px}#rates{grid-template-columns:repeat(2,1fr);gap:5px;margin:10px 0}.method{padding:7px 8px;font-size:13px}.method small{font-size:12px}.method .flex{gap:3px}.browse{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}.browse label:last-of-type{grid-area:1/2}.browse select{align-self:start;margin-bottom:0}select{font-size:13px;padding:8px 5px}.tokens{font-size:20px}.intro{padding-top:16px}.intro h1{font-size:26px}header .wrap{min-height:56px}}
+@media(max-width:420px){.intro,.browse{display:block}label{display:block;margin-top:8px}table{font-size:12px}th:first-child{width:26%}th:last-child{width:16%}.method .flex{font-size:12px}.method strong{font-size:14px}}
+</style>
+<header><div class="wrap flex">
+<div class="brand"><svg width="33" height="33" viewBox="0 0 36 36" fill="#e5b77d" aria-hidden="true"><path d="M2 3h14l-6 7-1 21-2-21ZM16 12h17l-11 3 11 4H16l2-4ZM16 23h17l-11 3 11 4H16l2-4Z"/></svg>Gilgamesh<small>Matched readings</small></div>
+<span class="label">Unblinded results</span></div></header>
+<div class="wrap">
+<div class="intro">
+<h1>Which reading scores higher?</h1>
+<div><label for="panel">Comparison</label><select id="panel">
+<option value="uncovered">Original · Uncovered</option><option value="original">Original · All pairs</option>
+<option value="singleton">Original · Single group</option><option value="strict">Original · No listed parallel</option>
+<option value="transfer">Transfer · Two new works</option><option value="transferStrict">Transfer · No listed parallel</option>
+<option value="stress">Stress test · Group holdouts</option>
+</select></div>
+<div><label for="work">Control work</label><select id="work"></select></div>
+</div>
+<p id="explain" class="note"></p>
+<main>
+<aside aria-label="Matched win rates and pair selection">
+<div class="flex"><h2>Win rates</h2><small id="count" aria-live="polite"></small></div>
+<p class="note">A win means Gilgamesh scored higher. Ties count half. The tick marks 50%.</p>
+<div id="rates" role="group" aria-label="Select a method to inspect its wins and losses"></div>
+<p class="note">Select a method, then browse its results. The rates above include every pair in the selected comparison and work.</p>
+<div class="browse">
+<label for="outcome" id="outcomeLabel">Ranker result</label>
+<select id="outcome"><option value="all">All results</option><option value="win">Wins</option><option value="loss">Losses</option><option value="tie">Ties</option></select>
+<label for="pairs">Jump to pair</label><select id="pairs"></select>
+</div>
+</aside>
+<article aria-label="Selected pair">
+<div class="pair">
+<div class="flex"><h2 id="pairTitle" aria-live="polite"></h2><div>
+<button id="prev" aria-label="Previous pair">← Previous</button>
+<button id="next" aria-label="Next pair">Next →</button></div></div>
+<p class="note" id="status"></p>
+</div>
+<div id="detail" class="inside">
+<div class="texts" id="texts"></div>
+<p class="note help">An ellipsis marks a break in the retained readings. Row numbers follow the edition’s display order.</p>
+<table>
+<caption>Scores for this pair</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Gilgamesh</th><th scope="col">Control</th><th scope="col">Result</th></tr></thead>
+<tbody id="scores"></tbody>
+</table>
+<p class="note">Higher scores favor Gilgamesh. Compare the two scores within each row. Methods use different scales and scores do not represent probabilities.</p>
+<details><summary>Do neighboring signs help?</summary>
+<p class="note">These follow-up models keep the same classifier and change the information it sees. Sign counts ignore order. Pooled vectors use neighborhoods learned during training. Full context also uses neighbors in this reading. Rates use every pair in the selected comparison and work.</p>
+<table><thead><tr><th>Input</th><th>Gilgamesh</th><th>Control</th><th>Win rate</th></tr></thead><tbody id="probes"></tbody></table>
+</details>
+</div>
+</article>
+</main>
+<footer class="note">The eBL editions supply the attributions. These comparisons cannot confirm a new identification or predict success on unknown fragments. Readings from one manuscript can be related.</footer>
+</div>
+<script id="payload" type="application/json"><!--ML_DATA--></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const methods = {overlap:"Overlap",bm25:"BM25",character:"Character",context:"Context",ranker:"Learned ranker"};
+const works = {creation:"Poem of Creation VI",erra:"Erra and Išum I",anzu:"Anzû I",nergal:"Nergal and Ereškigal",cuth:"Cuthaean Legend",ishtar:"Descent of Ištar"};
+const explanations = {
+  uncovered:"No other reading of the Gilgamesh position remains in the reference. Other positions can still share words or phrases.",
+  original:"All original pairs, including positions with another Gilgamesh reading in the reference. Each control matches the period, retained length and number of internal breaks.",
+  singleton:"Only one inferred manuscript group supplies a retained reading at the Gilgamesh position in the saved edition, before splitting the data.",
+  strict:"One group supplies a retained reading, with no listed outgoing Standard Babylonian Gilgamesh parallel or exact copy in the reference.",
+  transfer:"New single-group positions are paired with two other works absent from training. All nine Gilgamesh groups recur from the original study.",
+  transferStrict:"New single-group positions with no listed outgoing Standard Babylonian Gilgamesh parallel or exact copy in the reference.",
+  stress:"This exploratory test holds out whole manuscript groups and fits a fresh model for each fold. Compare scores within a pair only. Scores across folds are not comparable."
+};
+const grouped = new Map();
+for (const row of JSON.parse($("payload").textContent).rows) {
+  const key = row.panel+"/"+row.pair;
+  if (!grouped.has(key)) grouped.set(key,{});
+  grouped.get(key)[row.positive?"g":"c"] = row;
+}
+const pairs = [...grouped.values()].sort((a,b)=>a.g.pair-b.g.pair);
+const outcome = ({g,c},m) => g[m]>c[m]?"win":g[m]<c[m]?"loss":"tie";
+const result = {win:"Win",loss:"Loss",tie:"Tie"};
+let subset = [], visible = [], index = 0, method = "ranker";
+function element(tag,text,style) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (style) node.className = style;
+  return node;
+}
+function panel() {
+  const name = $("panel").value;
+  $("explain").textContent = explanations[name];
+  const source = pairs.filter(({g,c})=>{
+    if (name==="strict" || name==="transferStrict") {
+      return g.panel===(name==="strict"?"original":"transfer") && g.singleton && !g.parallel && !g.exact && !c.exact;
+    }
+    if (name==="uncovered" || name==="singleton") return g.panel==="original" && g[name];
+    return g.panel===name;
+  });
+  const controls = new Set(source.map(p=>p.c.chapter));
+  $("work").replaceChildren(new Option("All works",""));
+  for (const [key,title] of Object.entries(works)) if (controls.has(key)) $("work").add(new Option(title,key));
+  $("work").onchange = ()=>{
+    subset = source.filter(p=>!$("work").value || p.c.chapter===$("work").value);
+    $("outcome").value = "all";
+    rates();
+    browse();
+  };
+  $("work").onchange();
+}
+function rates() {
+  $("count").textContent = subset.length + (subset.length===1?" pair":" pairs");
+  $("rates").replaceChildren();
+  for (const [key,title] of Object.entries(methods)) {
+    const counts = {win:0,loss:0,tie:0};
+    for (const pair of subset) counts[outcome(pair,key)]++;
+    const pct = subset.length ? (100*(counts.win+counts.tie/2)/subset.length).toFixed(1)+"%" : "—";
+    const button = element("button",undefined,"method");
+    button.dataset.key = key;
+    const line = element("span",undefined,"flex");
+    line.append(element("span",title),element("strong",pct));
+    const bar = element("span",undefined,"track"), fill = element("span");
+    fill.style.width = subset.length ? pct : "0%";
+    bar.append(fill);
+    const totals = [["win",counts.win],["tie",counts.tie],["loss",counts.loss]]
+      .map(([noun,n])=>n+" "+noun+(n===1?"":noun==="loss"?"es":"s")).join(" · ");
+    button.append(line,bar,element("small",totals));
+    button.onclick = ()=>{method=key; browse(visible[index]);};
+    $("rates").append(button);
+  }
+}
+function browse(current) {
+  for (const button of $("rates").children) button.setAttribute("aria-pressed",String(method===button.dataset.key));
+  $("outcomeLabel").textContent = methods[method]+" result";
+  const filter = $("outcome").value;
+  visible = subset.filter(p=>filter==="all" || outcome(p,method)===filter);
+  $("pairs").replaceChildren(...visible.map((p,i)=>new Option(
+    "#"+p.g.pair+" · "+result[outcome(p,method)]+" · "+works[p.c.chapter],i)));
+  $("pairs").disabled = !visible.length;
+  selectPair(Math.max(0,visible.indexOf(current)));
+}
+function reading(r) {
+  const block = element("div",undefined,"reading");
+  block.append(element("h3",r.positive?"Gilgamesh "+r.chapter:works[r.chapter]));
+  const tokens = element("div",undefined,"tokens");
+  for (const t of r.tokens) tokens.append(element("span",t || "…",t?"":"cut"));
+  block.append(tokens,element("p",r.witness+" · Row "+r.position,"note"),
+    element("p","Group "+r.group+(r.exact?" · Exact reference copy":""),"note"));
+  return block;
+}
+function selectPair(i) {
+  index = i;
+  $("pairs").selectedIndex = visible.length ? index : -1;
+  $("prev").disabled = index===0;
+  $("next").disabled = index+1>=visible.length;
+  $("detail").hidden = !visible.length;
+  if (!visible.length) {
+    $("pairTitle").textContent = "No matching pairs";
+    $("status").textContent = "Choose another result or control work.";
+    return;
+  }
+  const pair = visible[i], {g,c} = pair;
+  $("pairTitle").textContent = "Pair "+g.pair+" · "+(i+1)+" of "+visible.length;
+  const notes = [g.uncovered?"No reference at the Gilgamesh position":"Gilgamesh position covered"];
+  if (g.singleton) notes.push("One manuscript group");
+  if (g.parallel) notes.push("Edition links a parallel Gilgamesh line");
+  if (g.fold) notes.push("Fold "+g.fold);
+  $("status").textContent = notes.join(" · ");
+  $("texts").replaceChildren(reading(g),reading(c));
+  $("scores").replaceChildren();
+  $("probes").replaceChildren();
+  for (const [key,title] of Object.entries({signs:"Sign counts",pooled:"Pooled vectors",context:"Full context"})) {
+    const tr = element("tr");
+    const wins = subset.reduce((total,p)=>total+({tie:0.5,win:1,loss:0})[outcome(p,key)],0);
+    tr.append(element("th",title),element("td",g[key].toFixed(4)),element("td",c[key].toFixed(4)),
+              element("td",(100*wins/subset.length).toFixed(1)+"%"));
+    $("probes").append(tr);
+  }
+  for (const [key,title] of Object.entries(methods)) {
+    const row = element("tr"), heading = element("th",title), state = outcome(pair,key);
+    heading.scope = "row";
+    if (key===method) row.className = "selected";
+    let digits = 4;
+    while (digits<12 && state!=="tie" && g[key].toFixed(digits)===c[key].toFixed(digits)) digits++;
+    row.append(heading);
+    for (const value of [g[key],c[key]]) {
+      const cell = element("td",value.toFixed(digits));
+      cell.title = String(value);
+      row.append(cell);
+    }
+    row.append(element("td",result[state],state));
+    $("scores").append(row);
+  }
+}
+$("panel").onchange = panel;
+$("outcome").onchange = ()=>browse(visible[index]);
+$("pairs").onchange = ()=>selectPair($("pairs").selectedIndex);
+$("prev").onclick = ()=>selectPair(index-1);
+$("next").onclick = ()=>selectPair(index+1);
+panel();
+</script>
+</html>

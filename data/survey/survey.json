@@ -1,0 +1,4663 @@
+{
+  "summary": {
+    "selected": 38,
+    "normal": 36,
+    "sign_records": 40021,
+    "archive_records": 23288,
+    "archive_overlap": 22784,
+    "same_signs": 19060,
+    "comparison": {
+      "chapters": 186,
+      "streams": 1863,
+      "no_signs": 82,
+      "no_text": 12,
+      "no_id": 51,
+      "rows": 40563
+    },
+    "chapters_sha256": "7a6e31128ce5b9babb358e598462590129a69b6159efa9253f48e03b05de1852",
+    "split": {
+      "fragment_signs": 517,
+      "archive_atf": 16
+    },
+    "signs": {
+      "records": 40021,
+      "sha256": "26c285d2f1b06d25ece1873eae5a3e836672e8a61da8a274572068d2d87e3ae1",
+      "excluded": [
+        "BM.34499",
+        "BM.36999",
+        "BM.40849",
+        "BM.43021",
+        "IM.21180.Z",
+        "IM.76973.A",
+        "K.10000",
+        "K.10777",
+        "K.12000",
+        "K.12000.BB",
+        "K.12000.CC",
+        "K.12000.D",
+        "K.12000.G",
+        "K.12000.H",
+        "K.12000.I",
+        "K.12000.S",
+        "K.12000.T",
+        "K.12000.U",
+        "K.12000.W",
+        "K.12000.X",
+        "K.16024",
+        "K.18183",
+        "K.20778",
+        "K.21502",
+        "N.2206",
+        "Sm.866"
+      ],
+      "duplicates": [],
+      "screened": 39995,
+      "lines": 656214,
+      "has_triple": 32447,
+      "no_tokens": 42,
+      "gaps": [
+        {
+          "gap": "I/78",
+          "printed": "78",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 257,
+          "reverse": 257
+        },
+        {
+          "gap": "II/2",
+          "printed": "26–27",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/28",
+          "printed": "52–53–58",
+          "width": 4,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/38",
+          "printed": "65–66",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/43",
+          "printed": "a+4′–99",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/69",
+          "printed": "170–171",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/91",
+          "printed": "192",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 1190,
+          "reverse": 753
+        },
+        {
+          "gap": "II/101",
+          "printed": "202–212",
+          "width": 2,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/135",
+          "printed": "243",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 37,
+          "reverse": 43
+        },
+        {
+          "gap": "II/140",
+          "printed": "251",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 3541,
+          "reverse": 3570
+        },
+        {
+          "gap": "II/143",
+          "printed": "254",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 14,
+          "reverse": 4
+        },
+        {
+          "gap": "II/186",
+          "printed": "302–322",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/59",
+          "printed": "59",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/61",
+          "printed": "61",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/112",
+          "printed": "111",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/124",
+          "printed": "122a",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 1784,
+          "reverse": 1870
+        },
+        {
+          "gap": "III/138",
+          "printed": "136–146",
+          "width": 2,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/141",
+          "printed": "148",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/148",
+          "printed": "155–159′",
+          "width": 15,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/165",
+          "printed": "162′–163′",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/207",
+          "printed": "232–244",
+          "width": 3,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/56",
+          "printed": "69",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/62",
+          "printed": "75",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/95",
+          "printed": "a+1′–a+2′",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/101",
+          "printed": "a+7′–a+9′",
+          "width": 3,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/132",
+          "printed": "160",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 165,
+          "reverse": 203
+        },
+        {
+          "gap": "IV/156",
+          "printed": "b+1′",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/173",
+          "printed": "c+1′–d+1′",
+          "width": 3,
+          "edges": 0,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/54",
+          "printed": "54",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/105",
+          "printed": "105",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 5,
+          "reverse": 3
+        },
+        {
+          "gap": "V/133",
+          "printed": "141",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 106,
+          "reverse": 144
+        },
+        {
+          "gap": "V/135",
+          "printed": "143–151",
+          "width": 9,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 1,
+          "reverse": 5
+        },
+        {
+          "gap": "V/175",
+          "printed": "183–184",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/179",
+          "printed": "187",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/198",
+          "printed": "247–248",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/227",
+          "printed": "276–277",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/245",
+          "printed": "293–299",
+          "width": 4,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 8,
+          "reverse": 11
+        },
+        {
+          "gap": "VII/2",
+          "printed": "27",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/9",
+          "printed": "34–35",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/58",
+          "printed": "83",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 7,
+          "reverse": 20
+        },
+        {
+          "gap": "VII/99",
+          "printed": "124–126",
+          "width": 3,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/154",
+          "printed": "179–181",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 20,
+          "reverse": 14
+        },
+        {
+          "gap": "VII/186",
+          "printed": "211–213",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/191",
+          "printed": "216–220",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 5,
+          "reverse": 3
+        },
+        {
+          "gap": "VII/195",
+          "printed": "222–250",
+          "width": 7,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/219",
+          "printed": "298",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/79",
+          "printed": "78–79",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/90",
+          "printed": "93",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 27,
+          "reverse": 34
+        },
+        {
+          "gap": "VIII/100",
+          "printed": "103",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 339,
+          "reverse": 274
+        },
+        {
+          "gap": "VIII/140",
+          "printed": "144",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 121,
+          "reverse": 166
+        },
+        {
+          "gap": "VIII/153",
+          "printed": "157–158",
+          "width": 2,
+          "edges": 0,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/188",
+          "printed": "204–205",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/191",
+          "printed": "207",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/206",
+          "printed": "250",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IX/53",
+          "printed": "74",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IX/67",
+          "printed": "88",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 2,
+          "reverse": 5
+        },
+        {
+          "gap": "IX/70",
+          "printed": "91–93",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 20,
+          "reverse": 27
+        },
+        {
+          "gap": "X/23",
+          "printed": "23",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "X/195",
+          "printed": "195",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "X/202",
+          "printed": "202",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 54,
+          "reverse": 57
+        },
+        {
+          "gap": "X/211",
+          "printed": "211",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 44,
+          "reverse": 38
+        },
+        {
+          "gap": "X/280",
+          "printed": "280",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 59,
+          "reverse": 92
+        },
+        {
+          "gap": "X/294",
+          "printed": "294–292′",
+          "width": 2,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "XI/75",
+          "printed": "74a",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 2595,
+          "reverse": 2363
+        },
+        {
+          "gap": "XI/287",
+          "printed": "286",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 523,
+          "reverse": 496
+        },
+        {
+          "gap": "XII/121",
+          "printed": "129–131",
+          "width": 3,
+          "edges": 0,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "XII/128",
+          "printed": "136–137",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        }
+      ],
+      "forward": 10924,
+      "reverse": 10452,
+      "unique": 5042,
+      "other_as_good": 10312,
+      "ml_rows": 0,
+      "location_first": 15
+    },
+    "archive": {
+      "records": 23288,
+      "sha256": "4e970d8713315ca9559fb9dfd79956d5b19b1debb9941c22f8bed0339745d753",
+      "excluded": [
+        "BM.34423",
+        "BM.34499",
+        "BM.36999",
+        "BM.40849",
+        "IM.76973.A",
+        "K.10000",
+        "K.10777",
+        "K.12000",
+        "K.12000.BB",
+        "K.12000.D",
+        "K.12000.G",
+        "K.12000.H",
+        "K.12000.I",
+        "K.12000.S",
+        "K.12000.T",
+        "K.12000.U",
+        "K.12000.W",
+        "K.12000.X",
+        "K.15145",
+        "K.16024",
+        "K.18183",
+        "K.20778",
+        "K.21502",
+        "N.2206",
+        "Sm.866"
+      ],
+      "duplicates": [
+        "K.5808"
+      ],
+      "screened": 23263,
+      "lines": 323378,
+      "has_triple": 11075,
+      "no_tokens": 381,
+      "gaps": [
+        {
+          "gap": "I/78",
+          "printed": "78",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 6,
+          "reverse": 10
+        },
+        {
+          "gap": "II/2",
+          "printed": "26–27",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/28",
+          "printed": "52–53–58",
+          "width": 4,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/38",
+          "printed": "65–66",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/43",
+          "printed": "a+4′–99",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/69",
+          "printed": "170–171",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/91",
+          "printed": "192",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 28,
+          "reverse": 25
+        },
+        {
+          "gap": "II/101",
+          "printed": "202–212",
+          "width": 2,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "II/135",
+          "printed": "243",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 3,
+          "reverse": 5
+        },
+        {
+          "gap": "II/140",
+          "printed": "251",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 184,
+          "reverse": 185
+        },
+        {
+          "gap": "II/143",
+          "printed": "254",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 1,
+          "reverse": 0
+        },
+        {
+          "gap": "II/186",
+          "printed": "302–322",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/59",
+          "printed": "59",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/61",
+          "printed": "61",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/112",
+          "printed": "111",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/124",
+          "printed": "122a",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 33,
+          "reverse": 27
+        },
+        {
+          "gap": "III/138",
+          "printed": "136–146",
+          "width": 2,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/141",
+          "printed": "148",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/148",
+          "printed": "155–159′",
+          "width": 15,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/165",
+          "printed": "162′–163′",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "III/207",
+          "printed": "232–244",
+          "width": 3,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/56",
+          "printed": "69",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/62",
+          "printed": "75",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/95",
+          "printed": "a+1′–a+2′",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/101",
+          "printed": "a+7′–a+9′",
+          "width": 3,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/132",
+          "printed": "160",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 2
+        },
+        {
+          "gap": "IV/156",
+          "printed": "b+1′",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IV/173",
+          "printed": "c+1′–d+1′",
+          "width": 3,
+          "edges": 0,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/54",
+          "printed": "54",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/105",
+          "printed": "105",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/133",
+          "printed": "141",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 4,
+          "reverse": 5
+        },
+        {
+          "gap": "V/135",
+          "printed": "143–151",
+          "width": 9,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/175",
+          "printed": "183–184",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/179",
+          "printed": "187",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/198",
+          "printed": "247–248",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/227",
+          "printed": "276–277",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "V/245",
+          "printed": "293–299",
+          "width": 4,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/2",
+          "printed": "27",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/9",
+          "printed": "34–35",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/58",
+          "printed": "83",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 1
+        },
+        {
+          "gap": "VII/99",
+          "printed": "124–126",
+          "width": 3,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/154",
+          "printed": "179–181",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/186",
+          "printed": "211–213",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/191",
+          "printed": "216–220",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/195",
+          "printed": "222–250",
+          "width": 7,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VII/219",
+          "printed": "298",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/79",
+          "printed": "78–79",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/90",
+          "printed": "93",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 3,
+          "reverse": 2
+        },
+        {
+          "gap": "VIII/100",
+          "printed": "103",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/140",
+          "printed": "144",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 2,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/153",
+          "printed": "157–158",
+          "width": 2,
+          "edges": 0,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/188",
+          "printed": "204–205",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/191",
+          "printed": "207",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "VIII/206",
+          "printed": "250",
+          "width": 1,
+          "edges": 1,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IX/53",
+          "printed": "74",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IX/67",
+          "printed": "88",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "IX/70",
+          "printed": "91–93",
+          "width": 3,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "X/23",
+          "printed": "23",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "X/195",
+          "printed": "195",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "X/202",
+          "printed": "202",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 7,
+          "reverse": 13
+        },
+        {
+          "gap": "X/211",
+          "printed": "211",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 4,
+          "reverse": 3
+        },
+        {
+          "gap": "X/280",
+          "printed": "280",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 0,
+          "reverse": 2
+        },
+        {
+          "gap": "X/294",
+          "printed": "294–292′",
+          "width": 2,
+          "edges": 2,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "XI/75",
+          "printed": "74a",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 92,
+          "reverse": 91
+        },
+        {
+          "gap": "XI/287",
+          "printed": "286",
+          "width": 1,
+          "edges": 2,
+          "pair_edges": 2,
+          "forward": 26,
+          "reverse": 23
+        },
+        {
+          "gap": "XII/121",
+          "printed": "129–131",
+          "width": 3,
+          "edges": 0,
+          "pair_edges": 0,
+          "forward": 0,
+          "reverse": 0
+        },
+        {
+          "gap": "XII/128",
+          "printed": "136–137",
+          "width": 2,
+          "edges": 1,
+          "pair_edges": 1,
+          "forward": 0,
+          "reverse": 0
+        }
+      ],
+      "forward": 393,
+      "reverse": 394,
+      "unique": 231,
+      "other_as_good": 0,
+      "ml_rows": 393,
+      "location_first": 65
+    }
+  },
+  "cases": [
+    {
+      "id": "BM.76162",
+      "period": "Neo-Babylonian",
+      "genres": [],
+      "description": "Clay tablet; fragment; literary; Late Babylonian.",
+      "notes": "",
+      "dimensions": "Width 3.4925 · Length 4.445",
+      "source": "https://www.ebl.lmu.de/library/BM.76162",
+      "has_photo": false,
+      "tablet": "VIII",
+      "label": "144",
+      "position": 140,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Discussion · Leichty, Finkelstein, Walker · Catalogue of the Babylonian Tablets in the British Museum. Volume VIII: Tablets from Sippar 3 · 54"
+      ],
+      "routes": [
+        "Sign index",
+        "Transliteration",
+        "ML reranking"
+      ],
+      "verdict": "Weak overlap",
+      "note": "All three rankings selected this fragment. In BM.76162, šab-ba sits inside a longer written word. The second boundary continues a-na kal-la-a-ti where the edition has traces of Ereškigal. The only further shared pair is a-na again, two lines later. The catalogue supplies a discussion, and its period field and prose differ. Do not use the middle line as a restoration.",
+      "evidence": {
+        "id": "BM.76162",
+        "lines": [
+          {
+            "label": "obverse? 6'",
+            "tokens": [
+              "u₂",
+              "šab",
+              "ba",
+              "",
+              "ši"
+            ]
+          },
+          {
+            "label": "obverse? 7'",
+            "tokens": [
+              "a",
+              "na",
+              "DUMU",
+              "",
+              "MUNUS",
+              "MEŠ"
+            ]
+          },
+          {
+            "label": "obverse? 8'",
+            "tokens": [
+              "a",
+              "na",
+              "kal",
+              "la",
+              "a",
+              "ti"
+            ]
+          }
+        ],
+        "score": 0.370991116608,
+        "eligible": true,
+        "flag": false,
+        "left": 0.53333333,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.36909",
+          "tokens": [
+            "šab",
+            "ba"
+          ]
+        },
+        "right": 0.25806452,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "BM.36909",
+          "tokens": [
+            "a",
+            "na"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 1,
+        "ml": 0.17847783
+      },
+      "neighbors": "Additional shared pairs by row · obverse? 4' vs row 137 (0), obverse? 5' vs row 138 (0), obverse? 9' vs row 142 (0), obverse? 10' vs row 143 (1).",
+      "rival": "Best other normalized-sign passage · Mag/1/1, Standard Babylonian IV, K.5376, exported rows 40–42 (0.218). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.368542303598,
+      "archive_score": 0.370991116608,
+      "split": false
+    },
+    {
+      "id": "1883,0118.475",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Monumental"
+      ],
+      "description": "Fragment of a clay tablet, historical, 30 lines of inscription, Neo-Assyrian. Left half, lower portion, part of an inscription of…",
+      "notes": "reference in SAAB 1 should be to 1883,0118.476+, but might belong to…",
+      "dimensions": "Width 5.39 · Length 5.39",
+      "source": "https://www.ebl.lmu.de/library/1883,0118.475",
+      "has_photo": true,
+      "tablet": "I",
+      "label": "78",
+      "position": 78,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Bauer · Das Inschriftenwerk Assurbanipals · 73",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung",
+        "Discussion · Oppenheim, Reiner, Roth · The Assyrian Dictionary of the Oriental Institute of the University of Chicago · M 308a"
+      ],
+      "routes": [
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record describes a historical inscription. Its edition is in a corpus of Ashurbanipal inscriptions. The short matches also rank better at other positions.",
+      "evidence": {
+        "id": "1883,0118.475",
+        "lines": [
+          {
+            "label": "reverse 2",
+            "tokens": [
+              "GAL",
+              "MEŠ",
+              "ša₂",
+              "LUGAL",
+              "a",
+              "na"
+            ]
+          },
+          {
+            "label": "reverse 3",
+            "tokens": [
+              "ni",
+              "ku",
+              "nu",
+              "",
+              "GAL",
+              "MEŠ",
+              "it"
+            ]
+          },
+          {
+            "label": "reverse 4",
+            "tokens": [
+              "ru",
+              "ša",
+              "par",
+              "ri",
+              "im",
+              "ma",
+              "a",
+              "na"
+            ]
+          }
+        ],
+        "score": 0.142313613393,
+        "eligible": true,
+        "flag": false,
+        "left": 0.16,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.4465",
+          "tokens": [
+            "MEŠ",
+            "ša₂",
+            "ma",
+            "mi",
+            "EN"
+          ]
+        },
+        "right": 0.12658228,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.4465",
+          "tokens": [
+            "tab",
+            "ši",
+            "ma",
+            "a",
+            "ri",
+            "ma",
+            "kad₃",
+            "ra"
+          ]
+        },
+        "location_rank": 20,
+        "extra": 0,
+        "ml": 0.48749409
+      },
+      "neighbors": "Additional shared pairs by row · reverse 1 vs row 76 (0), reverse 5 vs row 80 (0), reverse 6 vs row 81 (0).",
+      "rival": "Best other normalized-sign passage · L/1/8, Standard Babylonian -, K.162, exported rows 73–75 (0.168). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.119736868018,
+      "archive_score": 0.142313613393,
+      "split": false
+    },
+    {
+      "id": "AO.8576",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/AO.8576",
+      "has_photo": false,
+      "tablet": "X",
+      "label": "202",
+      "position": 202,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Levavi · Administrative Epistolography in the Formative Phase of the Neo-Babylonian Empire · no. 58",
+        "Discussion · Contenau · Contrats et lettres d’Assyrie et de Babylonie: contrats de Kerkouk, contrats kassites, contrats et lettres d’Assyrie, lettres néo-babyloniennes · 5"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The genre and cited edition identify a letter. The two shared pairs alone cannot outweigh that attribution.",
+      "evidence": {
+        "id": "AO.8576",
+        "lines": [
+          {
+            "label": "obverse 10",
+            "tokens": [
+              "e",
+              "mu",
+              "qu",
+              "ma",
+              "a",
+              "du"
+            ]
+          },
+          {
+            "label": "obverse 11",
+            "tokens": [
+              "ša₂",
+              "",
+              "ma",
+              "da",
+              "a",
+              "a",
+              "it",
+              "ti",
+              "šu₂"
+            ]
+          },
+          {
+            "label": "obverse 12",
+            "tokens": [
+              "it",
+              "ta",
+              "lak"
+            ]
+          }
+        ],
+        "score": 0.263180677984,
+        "eligible": true,
+        "flag": false,
+        "left": 0.18181818,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "qa",
+            "ma",
+            "a",
+            "EDIN"
+          ]
+        },
+        "right": 0.38095238,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "na",
+            "",
+            "ma",
+            "it",
+            "ta"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": 0.48716575
+      },
+      "neighbors": "Additional shared pairs by row · obverse 9 vs row 200 (0).",
+      "rival": "Best other normalized-sign passage · Mag/1/1, Standard Babylonian I, SU-1951.59, exported rows 62–64 (0.137). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.263180677984,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "BM.113934",
+      "period": "Late Babylonian",
+      "genres": [
+        "Canonical / Literature / Lamentations"
+      ],
+      "description": "Fragment from left edge of clay tablet with sixteen and eighteen lines of inscription; explanatory list; bilingual; repaired.",
+      "notes": "",
+      "dimensions": "Width 6.7564 · Length 6.7564",
+      "source": "https://www.ebl.lmu.de/library/BM.113934",
+      "has_photo": true,
+      "tablet": "VIII",
+      "label": "93",
+      "position": 90,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Discussion · Geller · Catalogue of Late Babylonian Ur Texts Excavated by Hall · 98"
+      ],
+      "routes": [
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record describes a repaired bilingual list and classifies it under lamentations. Neither description supports this proposed placement.",
+      "evidence": {
+        "id": "BM.113934",
+        "lines": [
+          {
+            "label": "reverse 9'",
+            "tokens": [
+              "ma",
+              "ak",
+              "ku",
+              "ri",
+              "iš",
+              "lul",
+              "ma",
+              "ana",
+              "IRI",
+              "šu₂",
+              "u₂",
+              "še"
+            ]
+          },
+          {
+            "label": "reverse 10'",
+            "tokens": [
+              "gi₁₆",
+              "sa",
+              "a",
+              "kal",
+              "la",
+              "ĝu₁₀",
+              "tuš",
+              "a",
+              "ni",
+              "še₃",
+              "ba"
+            ]
+          },
+          {
+            "label": "reverse 11'",
+            "tokens": [
+              "su",
+              "kut",
+              "ta",
+              "šu",
+              "qur",
+              "ti",
+              "ana",
+              "šub",
+              "ti",
+              "šu₂",
+              "im",
+              "",
+              "ra",
+              "an",
+              "ni"
+            ]
+          }
+        ],
+        "score": 0.104444694596,
+        "eligible": true,
+        "flag": false,
+        "left": 0.09708738,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.6899",
+          "tokens": [
+            "mim",
+            "mu",
+            "u₂",
+            "še",
+            "e",
+            "ri",
+            "ina",
+            "na"
+          ]
+        },
+        "right": 0.11235955,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8281",
+          "tokens": [
+            "šu",
+            "kut",
+            "ta",
+            "i",
+            "mur"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": -0.22724816
+      },
+      "neighbors": "Additional shared pairs by row · reverse 7' vs row 87 (0), reverse 8' vs row 88 (0), reverse 12' vs row 92 (0), reverse 13' vs row 93 (0).",
+      "rival": "Best other normalized-sign passage · L/1/5, Standard Babylonian I, IM.95180, exported rows 18–20 (0.151). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.097087378641,
+      "archive_score": 0.104444694596,
+      "split": false
+    },
+    {
+      "id": "BM.33037",
+      "period": "Neo-Babylonian",
+      "genres": [],
+      "description": "Neo-Babylonian royal inscription; tablet fragment.",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/BM.33037",
+      "has_photo": true,
+      "tablet": "VIII",
+      "label": "93",
+      "position": 90,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Discussion · Leichty, Finkel, Walker · Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V · 168"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record identifies a Neo-Babylonian royal inscription. The shared sequences warrant no reassignment on their own.",
+      "evidence": {
+        "id": "BM.33037",
+        "lines": [
+          {
+            "label": "3'",
+            "tokens": [
+              "u₂",
+              "še",
+              "šim"
+            ]
+          },
+          {
+            "label": "4'",
+            "tokens": [
+              "KA₂",
+              "",
+              "DINGIR",
+              "",
+              "RA"
+            ]
+          },
+          {
+            "label": "5'",
+            "tokens": [
+              "ni",
+              "in",
+              "ri",
+              "ik",
+              "si"
+            ]
+          }
+        ],
+        "score": 0.269679944985,
+        "eligible": true,
+        "flag": false,
+        "left": 0.16,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.6899",
+          "tokens": [
+            "mim",
+            "mu",
+            "u₂",
+            "še",
+            "e",
+            "ri",
+            "ina",
+            "na"
+          ]
+        },
+        "right": 0.45454545,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.6899",
+          "tokens": [
+            "ri",
+            "ik",
+            "si",
+            "šu₂",
+            "ip"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": 0.20200335
+      },
+      "neighbors": "Additional shared pairs by row · 2' vs row 88 (0), 6' vs row 92 (0), 7' vs row 93 (0).",
+      "rival": "Best other normalized-sign passage · L/1/2, Standard Babylonian VII, BM.34384, exported rows 23–25 (0.134). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.204980015423,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "BM.38315",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Canonical / Literature / Hymns / Divine"
+      ],
+      "description": "Prayer to the star Dilbat (Venus).",
+      "notes": "Read from photos, needs collation",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/BM.38315",
+      "has_photo": true,
+      "tablet": "V",
+      "label": "141",
+      "position": 133,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Discussion · Leichty, Finkel, Walker · Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V · 388"
+      ],
+      "routes": [
+        "Transliteration",
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue proposes a prayer to Dilbat and notes that collation is needed. Other Gilgamesh positions also score higher.",
+      "evidence": {
+        "id": "BM.38315",
+        "lines": [
+          {
+            "label": "reverse 3",
+            "tokens": [
+              "i",
+              "ba",
+              "aš₂",
+              "šu",
+              "u₂",
+              "lu",
+              "u₂",
+              "pu",
+              "qu",
+              "du"
+            ]
+          },
+          {
+            "label": "reverse 4",
+            "tokens": [
+              "u₂",
+              "a",
+              "na",
+              "",
+              "aš₂",
+              "",
+              "ut",
+              "ti",
+              "ina",
+              "E₂",
+              "ia₂",
+              "taš",
+              "ku",
+              "nu"
+            ]
+          },
+          {
+            "label": "reverse 5",
+            "tokens": [
+              "i",
+              "du",
+              "u₂",
+              "aš₂",
+              "mu",
+              "u₂",
+              "",
+              "mu",
+              "šu₂",
+              "ma",
+              "la",
+              "ba",
+              "šu",
+              "u₂"
+            ]
+          }
+        ],
+        "score": 0.101896360423,
+        "eligible": true,
+        "flag": false,
+        "left": 0.11940299,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "Sm.866",
+          "tokens": [
+            "šu",
+            "u₂",
+            "tu₂",
+            "liṭ"
+          ]
+        },
+        "right": 0.08695652,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "Sm.866",
+          "tokens": [
+            "GI₆",
+            "MEŠ",
+            "ma",
+            "la",
+            "ta",
+            "tam",
+            "ma"
+          ]
+        },
+        "location_rank": 5,
+        "extra": 0,
+        "ml": -0.06605515
+      },
+      "neighbors": "Additional shared pairs by row · reverse 1 vs row 130 (0).",
+      "rival": "Best other normalized-sign passage · L/1/9, Standard Babylonian II, K.2527, exported rows 38–40 (0.147). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.092086731292,
+      "archive_score": 0.101896360423,
+      "split": false
+    },
+    {
+      "id": "BM.77284",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival / Administrative / Receipts"
+      ],
+      "description": "Clay tablet; complete; receipt for iron objects; Late Babylonian.",
+      "notes": "",
+      "dimensions": "Width 4.1275 · Length 2.8575",
+      "source": "https://www.ebl.lmu.de/library/BM.77284",
+      "has_photo": false,
+      "tablet": "X",
+      "label": "211",
+      "position": 211,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Salonen · Neubabylonische Urkunden verschiedenen Inhalts, I · 3",
+        "Discussion · Everling · Materials for the Study of First Millennium B.C. Babylonian Texts. Volume 1. Chronological List of Babylonian Texts from the First Millennium B.C. Babylonia",
+        "Discussion · Leichty, Finkelstein, Walker · Catalogue of the Babylonian Tablets in the British Museum. Volume VIII: Tablets from Sippar 3 · 97"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue calls this a complete administrative receipt for iron objects. The shared syllables give insufficient evidence for a literary placement.",
+      "evidence": {
+        "id": "BM.77284",
+        "lines": [
+          {
+            "label": "obverse 3",
+            "tokens": [
+              "ha",
+              "ṣi",
+              "na",
+              "a",
+              "ta"
+            ]
+          },
+          {
+            "label": "obverse 4",
+            "tokens": [
+              "pa",
+              "a",
+              "šu₂"
+            ]
+          },
+          {
+            "label": "obverse 5",
+            "tokens": [
+              "ma",
+              "qar",
+              "ra",
+              "a",
+              "tu₂"
+            ]
+          }
+        ],
+        "score": 0.246533420545,
+        "eligible": true,
+        "flag": false,
+        "left": 0.20512821,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "be",
+            "mi",
+            "na",
+            "a",
+            "",
+            "da"
+          ]
+        },
+        "right": 0.2962963,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "šu",
+            "",
+            "ra",
+            "a"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": 0.47795027
+      },
+      "neighbors": "Additional shared pairs by row · obverse 1 vs row 208 (0), obverse 2 vs row 209 (0), obverse 6 vs row 213 (0), obverse 7 vs row 214 (0).",
+      "rival": "Best other normalized-sign passage · L/1/10, Standard Babylonian II, SU-1952.232, exported rows 21–23 (0.124). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.22951012422,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "BM.77345",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival / Legal"
+      ],
+      "description": "Clay tablet; complete; contract for dowry; Late Babylonian.",
+      "notes": "",
+      "dimensions": "Width 6.0325 · Length 4.7625",
+      "source": "https://www.ebl.lmu.de/library/BM.77345",
+      "has_photo": false,
+      "tablet": "II",
+      "label": "192",
+      "position": 91,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Joannès · Textes judiciaires néo-babyloniens, collation et réédition",
+        "Discussion · George, Bongenaar · Tablets from Sippar: Supplementary bibliography etc. for Leichty, Catalogues VI-VIII, up to the end of 2000 · 135",
+        "Discussion · Leichty, Finkelstein, Walker · Catalogue of the Babylonian Tablets in the British Museum. Volume VIII: Tablets from Sippar 3 · 99"
+      ],
+      "routes": [
+        "Transliteration",
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record describes a complete dowry contract with a legal classification. Similar wording in the matching lines is insufficient.",
+      "evidence": {
+        "id": "BM.77345",
+        "lines": [
+          {
+            "label": "6",
+            "tokens": [
+              "id",
+              "di",
+              "nu",
+              "i",
+              "na",
+              "lib₃",
+              "bi",
+              "",
+              "GUR",
+              "ŠE",
+              "",
+              "NUMUN",
+              "i",
+              "na",
+              "bi",
+              "rit"
+            ]
+          },
+          {
+            "label": "7",
+            "tokens": [
+              "E₂",
+              "",
+              "NUMUN",
+              "u₂",
+              "tu",
+              "u₃",
+              "DU₆",
+              "nu",
+              "qa",
+              "bi",
+              "",
+              "GI",
+              "MEŠ",
+              "i",
+              "na",
+              "KI",
+              "ti₃",
+              "eri",
+              "du₁₀"
+            ]
+          },
+          {
+            "label": "8",
+            "tokens": [
+              "ri",
+              "ih",
+              "tu₄",
+              "KU₃",
+              "",
+              "BABBAR",
+              "a",
+              "ki",
+              "i",
+              "ṭup",
+              "pa",
+              "a",
+              "nu",
+              "ša₂",
+              "",
+              "DI",
+              "",
+              "KU₅",
+              "MEŠ"
+            ]
+          }
+        ],
+        "score": 0.139531453618,
+        "eligible": true,
+        "flag": false,
+        "left": 0.22,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.38833",
+          "tokens": [
+            "ub",
+            "a",
+            "di",
+            "ru",
+            "a",
+            "na",
+            "lib₃",
+            "bi",
+            "ia₂"
+          ]
+        },
+        "right": 0.08849558,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "BM.38833",
+          "tokens": [
+            "GIŠ",
+            "gim₂",
+            "maš",
+            "pa",
+            "a",
+            "ša₂",
+            "DU₃",
+            "ma",
+            "DUG₄",
+            "",
+            "GA"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": 0.02845043
+      },
+      "neighbors": "Additional shared pairs by row · 4 vs row 88 (0), 5 vs row 89 (0), 9 vs row 93 (0), 10 vs row 94 (0).",
+      "rival": "Best other normalized-sign passage · L/1/10, Standard Babylonian I, K.3454, exported rows 32–34 (0.132). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.105515890931,
+      "archive_score": 0.139531453618,
+      "split": false
+    },
+    {
+      "id": "Bab.13422",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Canonical / Literature / Hymns"
+      ],
+      "description": "Hymnus, zweisprachig, Kolophon; Datierung: nBab",
+      "notes": "Compare @url{VAT.13839}.",
+      "dimensions": "Width 7.5 · Length 10.0",
+      "source": "https://www.ebl.lmu.de/library/Bab.13422",
+      "has_photo": false,
+      "tablet": "IV",
+      "label": "160",
+      "position": 132,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Dijk · Inanna, le bon augure de Samsuʾiluna · 129",
+        "Discussion · Pedersén · Archive und Bibliotheken in Babylon. Die Tontafeln der Grabung Robert Koldeweys 1899-1917 · 261"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record describes a bilingual hymn with a colophon. The normalized match does not survive the structured reading check.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · Mag/1/1, Standard Babylonian RT, K.2961, exported rows 10–12 (0.089). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.232103541274,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "CBS.12979",
+      "period": "Late Persian",
+      "genres": [
+        "Archival"
+      ],
+      "description": "Murashu; UE:1 label; RE:1 stamp seal imp.& 1 label; (Obv)11x(Rev)8 lines",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/CBS.12979",
+      "has_photo": true,
+      "tablet": "V",
+      "label": "141",
+      "position": 133,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Stolper · Entrepreneurs and Empire. The Murašû Archive, the Murašû Firm, and Persian Rule in Babylonia · 262 no. 68",
+        "Discussion · Everling · Materials for the Study of First Millennium B.C. Babylonian Texts. Volume 1. Chronological List of Babylonian Texts from the First Millennium B.C. Babylonia"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record associates this object with the Murašû archive and mentions seal impressions. The proposed boundary match does not survive the clean reading check.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · L/1/7, Middle Babylonian -, VAT.348, exported rows 2–4 (0.193). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.267500188086,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "HS.2085",
+      "period": "Old Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "OB letter, sealed. This seal of Lu-Ninurta is known from TMH 10, 185…",
+      "dimensions": "Width 4.2 · Length 6.7 · Thickness 2.7",
+      "source": "https://www.ebl.lmu.de/library/HS.2085",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "links": [],
+      "citations": [],
+      "routes": [
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The model favored this reading at XI 74a, but the catalogue identifies a sealed Old Babylonian letter. The short shared pairs can occur in unrelated prose.",
+      "evidence": {
+        "id": "HS.2085",
+        "lines": [
+          {
+            "label": "obverse 3",
+            "tokens": [
+              "um",
+              "ma",
+              "",
+              "lu₂",
+              "",
+              "nin",
+              "urta",
+              "ma"
+            ]
+          },
+          {
+            "label": "obverse 4",
+            "tokens": [
+              "en",
+              "lil₂",
+              "",
+              "nin",
+              "urta"
+            ]
+          },
+          {
+            "label": "obverse 5",
+            "tokens": [
+              "da",
+              "",
+              "iš",
+              "u₄",
+              "mi",
+              "li",
+              "ba",
+              "al",
+              "li"
+            ]
+          }
+        ],
+        "score": 0.181443684651,
+        "eligible": true,
+        "flag": false,
+        "left": 0.2962963,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.35380",
+          "tokens": [
+            "um",
+            "ma",
+            "",
+            "ma",
+            "aṭ",
+            "hu"
+          ]
+        },
+        "right": 0.11111111,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.3375",
+          "tokens": [
+            "ki",
+            "ma",
+            "u₄",
+            "mi",
+            "a",
+            "ki",
+            "tim",
+            "ma"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": 0.37816143
+      },
+      "neighbors": "Additional shared pairs by row · obverse 1 vs row 72 (0), obverse 2 vs row 73 (0), obverse 6 vs row 77 (0), obverse 7 vs row 78 (0).",
+      "rival": "Best other normalized-sign passage · L/3/3, Standard Babylonian -, BM.43790, exported rows 7–9 (0.152). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.110940039245,
+      "archive_score": 0.181443684651,
+      "split": false
+    },
+    {
+      "id": "IM.10798",
+      "period": "Old Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 3.0 · Length 4.5 · Thickness 1.5",
+      "source": "https://www.ebl.lmu.de/library/IM.10798",
+      "has_photo": false,
+      "tablet": "II",
+      "label": "254",
+      "position": 143,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Cagni · Briefe aus dem Iraq Museum · no. 21"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue and the cited edition indicate a letter. No continuous qualifying passage supports this placement.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · L/2/3, Standard Babylonian -, K.8231, exported rows 17–19 (0.111). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.2,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "IM.76972",
+      "period": "Hellenistic",
+      "genres": [
+        "Canonical / Magic / Exorcistic / Šurpu"
+      ],
+      "description": "šurpu II",
+      "notes": "",
+      "dimensions": "Width 7.7 · Length 12.2",
+      "source": "https://www.ebl.lmu.de/library/IM.76972",
+      "has_photo": false,
+      "tablet": "II",
+      "label": "243",
+      "position": 135,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Weiher · Spätbabylonische Texte aus Uruk. Teil II · no. 13",
+        "Edition · Borger · Šurpu II, III, IV und VIII in „Partitur“ · 17-35",
+        "Discussion · Farber · Neues aus Uruk. Zur „Bibliothek des Iqīša“ · 39"
+      ],
+      "routes": [
+        "Sign index",
+        "Transliteration",
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record assigns this text to Šurpu II. The old archive score does not establish the required continuous boundaries in the current structured record.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · L/3/7, Standard Babylonian -, 1883,0118.470, exported rows 29–31 (0.210). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.179605302027,
+      "archive_score": 0.239045721867,
+      "split": false
+    },
+    {
+      "id": "IM.77001",
+      "period": "Hellenistic",
+      "genres": [
+        "Canonical / Magic / Exorcistic / Udugḫul"
+      ],
+      "description": "udug-hul-a-meš",
+      "notes": "Duplikat zu CT 16, 42-48",
+      "dimensions": "Width 15.3 · Length 10.1",
+      "source": "https://www.ebl.lmu.de/library/IM.77001",
+      "has_photo": false,
+      "tablet": "II",
+      "label": "254",
+      "position": 143,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Weiher · Spätbabylonische Texte aus Uruk. Teil II · no. 1",
+        "Edition · Geller · Healing Magic and Evil Demons. Canonical Udug-ḫul Incantations · 434-498",
+        "Discussion · Oelsner · Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit · 172"
+      ],
+      "routes": [
+        "Transliteration",
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue assigns the text to Udugḫul and identifies a duplicate. Current structured readings do not reproduce the proposed window.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · L/3/3, Standard Babylonian -, K.3275, exported rows 5–7 (0.114). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.07402332102,
+      "archive_score": 0.086940088493,
+      "split": false
+    },
+    {
+      "id": "K.11173",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Canonical / Literature / Lamentations"
+      ],
+      "description": "Fragment of a clay tablet, 18 + 18 lines of inscription, Late Babylonian.",
+      "notes": "cf. K.19540 // LKU 22 [UG] // BM.52205 [TM]",
+      "dimensions": "Width 10.16 · Length 12.7",
+      "source": "https://www.ebl.lmu.de/library/K.11173",
+      "has_photo": true,
+      "tablet": "VIII",
+      "label": "93",
+      "position": 90,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Gabbay · Emesal prayers to Nanna from the first millennium BCE · 253-257",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung",
+        "Discussion · Fincke · The Babylonian Texts of Nineveh · 143"
+      ],
+      "routes": [
+        "Transliteration"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue classifies it as a lamentation, with an edition of Emesal prayers. Two short boundary pairs do not displace that evidence.",
+      "evidence": {
+        "id": "K.11173",
+        "lines": [
+          {
+            "label": "reverse 15'",
+            "tokens": [
+              "i",
+              "na",
+              "bi",
+              "ir",
+              "ki",
+              "ša₂",
+              "el",
+              "le",
+              "e",
+              "ti₃",
+              "u₂",
+              "še",
+              "šib",
+              "šu",
+              "ma"
+            ]
+          },
+          {
+            "label": "reverse 16'",
+            "tokens": [
+              "nun",
+              "na",
+              "gal",
+              "gal",
+              "",
+              "nam",
+              "",
+              "e",
+              "ni",
+              "ib",
+              "tar"
+            ]
+          },
+          {
+            "label": "reverse 17'",
+            "tokens": [
+              "šim",
+              "ta",
+              "i",
+              "šim",
+              "mu",
+              "uš"
+            ]
+          }
+        ],
+        "score": 0.126723646449,
+        "eligible": true,
+        "flag": false,
+        "left": 0.09836066,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.6899",
+          "tokens": [
+            "mim",
+            "mu",
+            "u₂",
+            "še",
+            "e",
+            "ri",
+            "ina",
+            "na"
+          ]
+        },
+        "right": 0.16326531,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8281",
+          "tokens": [
+            "šu",
+            "kut",
+            "ta",
+            "i",
+            "mur"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": -0.34953959
+      },
+      "neighbors": "Additional shared pairs by row · reverse 13' vs row 87 (0), reverse 14' vs row 88 (0), reverse 18' vs row 92 (0), reverse 19' vs row 93 (0).",
+      "rival": "Best other normalized-sign passage · L/3/7, Standard Babylonian -, BM.38078, exported rows 1–3 (0.126). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.126723646449,
+      "archive_score": 0.126723646449,
+      "split": false
+    },
+    {
+      "id": "K.12924",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Literature / Lamentations"
+      ],
+      "description": "Fragment of a clay tablet, 10 lines of inscription. Neo-Assyrian.",
+      "notes": "",
+      "dimensions": "Width 4.44 · Length 1.9",
+      "source": "https://www.ebl.lmu.de/library/K.12924",
+      "has_photo": true,
+      "tablet": "II",
+      "label": "251",
+      "position": 140,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record classifies the text as a lamentation. The normalized similarity does not survive the structured check.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · D/1/4, Standard Babylonian 57, K.11053, exported rows 1–3 (0.316). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.22360679775,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "K.1296",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Literature / Lamentations / Eršaḫuĝa"
+      ],
+      "description": "Clay tablet, top lost, 63 lines of inscription, the beginning of obverse is wanting, a prayer with an interlinear translation, reverse,…",
+      "notes": "%(portrait)% Asb a? [SC]",
+      "dimensions": "Width 7.0 · Length 12.8 · Thickness 2.4",
+      "source": "https://www.ebl.lmu.de/library/K.1296",
+      "has_photo": true,
+      "tablet": "X",
+      "label": "211",
+      "position": 211,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Langdon · Babylonian Penitential Psalms to Which Are Added Fragments of the Epic of Creation From Kish in the Weld Collection of the Ashmolean Museum · 1-4",
+        "Edition · Maul · ‘Herzberuhigungsklagen’. Die sumerisch-akkadischen Eršaḫunga-Gebete · 112-121 IVR2 21*n2",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue places the fragment among penitential lamentations. The short shared syllables do not justify reassigning it.",
+      "evidence": {
+        "id": "K.1296",
+        "lines": [
+          {
+            "label": "reverse 1",
+            "tokens": [
+              "a",
+              "nun",
+              "na",
+              "an",
+              "na",
+              "a"
+            ]
+          },
+          {
+            "label": "reverse 2",
+            "tokens": [
+              "MIN",
+              "ša₂",
+              "ri",
+              "hu",
+              "ut",
+              "",
+              "a",
+              "nu",
+              "ra",
+              "hu"
+            ]
+          },
+          {
+            "label": "reverse 3",
+            "tokens": [
+              "dim₃",
+              "me",
+              "er",
+              "bi",
+              "er₂",
+              "ra",
+              "mu",
+              "un",
+              "ir",
+              "ra",
+              "a",
+              "ra",
+              "zu"
+            ]
+          }
+        ],
+        "score": 0.14278886094,
+        "eligible": true,
+        "flag": false,
+        "left": 0.18604651,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "be",
+            "mi",
+            "na",
+            "a",
+            "",
+            "da"
+          ]
+        },
+        "right": 0.10958904,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "šu",
+            "",
+            "ra",
+            "a"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": 0.12163845
+      },
+      "neighbors": "Additional shared pairs by row · reverse 4 vs row 213 (0), reverse 5 vs row 214 (0).",
+      "rival": "Best other normalized-sign passage · L/3/9, Standard Babylonian -, K.225, exported rows 178–180 (0.142). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.108916646842,
+      "archive_score": 0.14278886094,
+      "split": false
+    },
+    {
+      "id": "K.13228",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Historiography",
+        "Canonical / Literature / Narrative"
+      ],
+      "description": "Fragment of a clay tablet, 12 lines of inscription, fragment of the 'King of Battle\" poem. Neo-Assyrian.",
+      "notes": "compare Sm.1926 [TM]",
+      "dimensions": "Width 4.44 · Length 3.81",
+      "source": "https://www.ebl.lmu.de/library/K.13228",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "286",
+      "position": 287,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Lambert · A New Fragment of The King of Battle · 161f.",
+        "Edition · Goodnick Westenholz · Legends of the Kings of Akkade · 136-139",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Split ATF trial"
+      ],
+      "verdict": "Competing attribution",
+      "note": "Alternative division of XI 286. The archive leader is already published as part of the King of Battle narrative. A shared hearing formula occurs in a different context. The experimental cut is not a physical identification.",
+      "evidence": {
+        "id": "K.13228",
+        "lines": [
+          {
+            "label": "2' (prefix)",
+            "tokens": [
+              "ka",
+              "liš",
+              "ša₂",
+              "a",
+              "bi",
+              "lat",
+              "su",
+              "šum",
+              "ma"
+            ]
+          },
+          {
+            "label": "2' (remainder)",
+            "tokens": [
+              "ul"
+            ]
+          },
+          {
+            "label": "3'",
+            "tokens": [
+              "mat",
+              "DUMU",
+              "MEŠ",
+              "DAM",
+              "",
+              "GAR₃",
+              "ina",
+              "še",
+              "me",
+              "šu",
+              "im",
+              "ra",
+              "aṣ",
+              "lib₃"
+            ]
+          }
+        ],
+        "score": 0.153585099282,
+        "eligible": false,
+        "flag": false,
+        "left": 0.13445378,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.2252",
+          "tokens": [
+            "šum",
+            "ma",
+            "šam",
+            "ma",
+            "ša₂",
+            "a",
+            "šu₂",
+            "i",
+            "kaš",
+            "ša₂",
+            "da",
+            "qa",
+            "ta",
+            "a"
+          ]
+        },
+        "right": 0.1754386,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.2252",
+          "tokens": [
+            "GIŠ",
+            "gim₂",
+            "maš",
+            "an",
+            "ni",
+            "tu₂",
+            "ina",
+            "še",
+            "me",
+            "šu₂"
+          ]
+        },
+        "location_rank": null,
+        "ml": null,
+        "extra": null
+      },
+      "neighbors": "Exploratory cut within the first line. It has no benchmarked placement rank or ML score.",
+      "rival": "",
+      "sign_score": null,
+      "archive_score": 0.153585099282,
+      "split": true
+    },
+    {
+      "id": "K.156",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Magic / Exorcistic / Zi-pà-incantation"
+      ],
+      "description": "Clay tablet, incantations, containing the same phrases as are to be found in those in the interlinear style, but given in two vertical…",
+      "notes": "%(complete)% %portrait)% + Sm.2157 (176-182) [TM], included here",
+      "dimensions": "Width 15.2 · Length 23.4 · Thickness 2.8",
+      "source": "https://www.ebl.lmu.de/library/K.156",
+      "has_photo": true,
+      "tablet": "III",
+      "label": "122a",
+      "position": 124,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Farber · Lamaštu. An Edition of the Canonical Series of Lamaštu Incantations and Rituals and Related Texts From the Second and First Millennia B.C. · 114-117",
+        "Edition · Borger · Die erste Teiltafel der zi-pà-Beschwörungen (ASKT 11)",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Transliteration"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record identifies incantations and cites a Lamaštu edition. Another Gilgamesh position scores better than the proposed one.",
+      "evidence": {
+        "id": "K.156",
+        "lines": [
+          {
+            "label": "reverse column 3 189",
+            "tokens": [
+              "dingir",
+              "sig₇",
+              "ga",
+              "ni",
+              "ta",
+              "",
+              "it",
+              "ti"
+            ]
+          },
+          {
+            "label": "reverse column 3 190",
+            "tokens": [
+              "egir",
+              "dingir",
+              "sig₇",
+              "ga",
+              "ni",
+              "ta",
+              "",
+              "ar",
+              "ki"
+            ]
+          },
+          {
+            "label": "reverse column 3 191",
+            "tokens": [
+              "ka₂",
+              "e₂",
+              "a",
+              "ta"
+            ]
+          }
+        ],
+        "score": 0.147441956155,
+        "eligible": true,
+        "flag": false,
+        "left": 0.08695652,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.3423",
+          "tokens": [
+            "e",
+            "nin",
+            "na",
+            "at",
+            "mu",
+            "ka",
+            "",
+            "it",
+            "ti",
+            "ši",
+            "ir",
+            "ki",
+            "ša₂",
+            "",
+            "GIŠ",
+            "gim₂",
+            "maš"
+          ]
+        },
+        "right": 0.25,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "IM.76873",
+          "tokens": [
+            "a",
+            "ta",
+            "kul",
+            "ma"
+          ]
+        },
+        "location_rank": 3,
+        "extra": 0,
+        "ml": -0.36551474
+      },
+      "neighbors": "Additional shared pairs by row · reverse column 3 187 vs row 121 (0), reverse column 3 188 vs row 122 (0), reverse column 3 192 vs row 126 (0), reverse column 3 193 vs row 127 (0).",
+      "rival": "Best other normalized-sign passage · L/1/5, Standard Babylonian I, SU-1951.122, exported rows 159–161 (0.117). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.102828103265,
+      "archive_score": 0.147441956155,
+      "split": false
+    },
+    {
+      "id": "K.18083",
+      "period": "Neo-Assyrian",
+      "genres": [],
+      "description": "+K 13736. Royal inscription of Ashurbanipal, dup. VAB VII p. 8 62-67. Neo-Assyrian.",
+      "notes": "Streck, Assurbanipal p. 8 Joins K.13736",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/K.18083",
+      "has_photo": false,
+      "tablet": "X",
+      "label": "211",
+      "position": 211,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Transliteration"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue identifies a royal inscription of Ashurbanipal and a join to K.13736. Shared syllables alone cannot support this gap.",
+      "evidence": {
+        "id": "K.18083",
+        "lines": [
+          {
+            "label": "64",
+            "tokens": [
+              "ar",
+              "na",
+              "a",
+              "ti"
+            ]
+          },
+          {
+            "label": "65",
+            "tokens": [
+              "ṣa",
+              "ru",
+              "uh",
+              "ka",
+              "bat",
+              "ti"
+            ]
+          },
+          {
+            "label": "66",
+            "tokens": [
+              "qi₂",
+              "ia",
+              "ṣi",
+              "ra",
+              "a",
+              "te"
+            ]
+          }
+        ],
+        "score": 0.242424242424,
+        "eligible": true,
+        "flag": false,
+        "left": 0.24242424,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "be",
+            "mi",
+            "na",
+            "a",
+            "",
+            "da"
+          ]
+        },
+        "right": 0.24242424,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "šu",
+            "",
+            "ra",
+            "a"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": -0.09890922
+      },
+      "neighbors": "Additional shared pairs by row · 63 vs row 209 (0), 67 vs row 213 (0).",
+      "rival": "Best other normalized-sign passage · L/2/2, Standard Babylonian I, SU-1951.10, exported rows 43–45 (0.251). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.181164325463,
+      "archive_score": 0.242424242424,
+      "split": false
+    },
+    {
+      "id": "K.2759",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Literature / Lamentations / Balaĝ"
+      ],
+      "description": "Fragment of a clay tablet, 13 lines of inscription. Neo-Assyrian.",
+      "notes": "+ K.9373 + K.10513 + K.15892 + K.20379 [TM] Balag uru₂ am₃-ma-ir-ra-bi…",
+      "dimensions": "Width 5.71 · Length 6.35 · Thickness 2.22",
+      "source": "https://www.ebl.lmu.de/library/K.2759",
+      "has_photo": true,
+      "tablet": "I",
+      "label": "78",
+      "position": 78,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Langdon · Babylonian Liturgies · 198",
+        "Edition · Cohen · The Canonical Lamentations of Ancient Mesopotamia · 536-603",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Transliteration"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record and cited editions point to a Balaĝ lamentation, with several joined pieces. No independent reason to reassign the passage.",
+      "evidence": {
+        "id": "K.2759",
+        "lines": [
+          {
+            "label": "obverse 12",
+            "tokens": [
+              "ša₂",
+              "ma",
+              "",
+              "bi",
+              "ti",
+              "ša₂"
+            ]
+          },
+          {
+            "label": "obverse 13",
+            "tokens": [
+              "na",
+              "nam",
+              "",
+              "dumu",
+              "na",
+              "na"
+            ]
+          },
+          {
+            "label": "obverse 14",
+            "tokens": [
+              "ti",
+              "ša₂",
+              "ma",
+              "",
+              "ana",
+              "ma",
+              "ri",
+              "ša₂"
+            ]
+          }
+        ],
+        "score": 0.21380899353,
+        "eligible": true,
+        "flag": false,
+        "left": 0.22857143,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.4465",
+          "tokens": [
+            "MEŠ",
+            "ša₂",
+            "ma",
+            "mi",
+            "EN"
+          ]
+        },
+        "right": 0.2,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "BM.34916",
+          "tokens": [
+            "tab",
+            "ši",
+            "ma",
+            "ri"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": -0.2274223
+      },
+      "neighbors": "Additional shared pairs by row · obverse 10 vs row 75 (0), obverse 11 vs row 76 (0), obverse 15 vs row 80 (0), obverse 16 vs row 81 (0).",
+      "rival": "Best other normalized-sign passage · L/3/3, Standard Babylonian -, BM.45373, exported rows 50–52 (0.151). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.122312149047,
+      "archive_score": 0.21380899353,
+      "split": false
+    },
+    {
+      "id": "K.2836",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Literature / Hymns / Divine / Šuʾila"
+      ],
+      "description": "Fragment of a clay tablet, 22 + 5 lines of inscription. Neo-Assyrian.",
+      "notes": "%(portrait)% (checked with personal photographs, acl); Akk. shuila…",
+      "dimensions": "Width 6.35 · Length 13.97",
+      "source": "https://www.ebl.lmu.de/library/K.2836",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "286",
+      "position": 287,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Mayer · Untersuchungen zur Formensprache der babylonischen “Gebetsbeschwörungen” · 478-481",
+        "Edition · Böllenrücher · Gebete und Hymnen an Nergal · 13-17 no. 1",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Split sign trial"
+      ],
+      "verdict": "Competing attribution",
+      "note": "Alternative division of XI 286. Catalogue notes identify a Nergal prayer in the relevant part of this tablet. Other parts include a rubric and an uncertain incipit. Nothing establishes a Gilgamesh placement.",
+      "evidence": {
+        "id": "K.2836",
+        "lines": [
+          {
+            "label": "reverse 3 (prefix)",
+            "tokens": [
+              "sa",
+              "ta",
+              "a"
+            ]
+          },
+          {
+            "label": "reverse 3 (remainder)",
+            "tokens": [
+              "ta",
+              "mar"
+            ]
+          },
+          {
+            "label": "reverse 4",
+            "tokens": [
+              "an",
+              "ni",
+              "ma",
+              "ši",
+              "me"
+            ]
+          }
+        ],
+        "score": 0.114127443089,
+        "eligible": false,
+        "flag": false,
+        "left": 0.09638554,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.2252",
+          "tokens": [
+            "šum",
+            "ma",
+            "šam",
+            "ma",
+            "ša₂",
+            "a",
+            "šu₂",
+            "i",
+            "kaš",
+            "ša₂",
+            "da",
+            "qa",
+            "ta",
+            "a"
+          ]
+        },
+        "right": 0.13513514,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.2252",
+          "tokens": [
+            "GIŠ",
+            "gim₂",
+            "maš",
+            "an",
+            "ni",
+            "tu₂",
+            "ina",
+            "še",
+            "me",
+            "šu₂"
+          ]
+        },
+        "location_rank": null,
+        "ml": null,
+        "extra": null
+      },
+      "neighbors": "Exploratory cut within the first line. It has no benchmarked placement rank or ML score.",
+      "rival": "",
+      "sign_score": 0.151343110567,
+      "archive_score": null,
+      "split": true
+    },
+    {
+      "id": "K.2986",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Magic"
+      ],
+      "description": "Fragment of a clay tablet, 11 + 7 lines of inscription. Neo-Assyrian.",
+      "notes": "(+) K.2971 [Farber] // Lamaštu I ll. 136-153 %(holes)%",
+      "dimensions": "Width 4.44 · Length 5.08",
+      "source": "https://www.ebl.lmu.de/library/K.2986",
+      "has_photo": true,
+      "tablet": "III",
+      "label": "122a",
+      "position": 124,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Farber · Lamaštu. An Edition of the Canonical Series of Lamaštu Incantations and Rituals and Related Texts From the Second and First Millennia B.C. · 68-94",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record points to Lamaštu I and cites an edition. Other Gilgamesh locations also score higher.",
+      "evidence": {
+        "id": "K.2986",
+        "lines": [
+          {
+            "label": "reverse 2",
+            "tokens": [
+              "mu",
+              "ka",
+              "ir",
+              "ta",
+              "a",
+              "ša₂"
+            ]
+          },
+          {
+            "label": "reverse 3",
+            "tokens": [
+              "i",
+              "na",
+              "tu",
+              "le",
+              "e",
+              "ša₂"
+            ]
+          },
+          {
+            "label": "reverse 4",
+            "tokens": [
+              "UGU",
+              "e",
+              "ra",
+              "a",
+              "ti"
+            ]
+          }
+        ],
+        "score": 0.120787688336,
+        "eligible": true,
+        "flag": false,
+        "left": 0.12765957,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.3423",
+          "tokens": [
+            "e",
+            "nin",
+            "na",
+            "at",
+            "mu",
+            "ka",
+            "",
+            "it",
+            "ti",
+            "ši",
+            "ir",
+            "ki",
+            "ša₂",
+            "",
+            "GIŠ",
+            "gim₂",
+            "maš"
+          ]
+        },
+        "right": 0.11428571,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.3423",
+          "tokens": [
+            "NIN",
+            "",
+            "DINGIR",
+            "",
+            "RA",
+            "MEŠ",
+            "qa",
+            "aš₂",
+            "da",
+            "a",
+            "ti",
+            "",
+            "ma",
+            "ša₂",
+            "a",
+            "ti"
+          ]
+        },
+        "location_rank": 6,
+        "extra": 0,
+        "ml": 0.28817105
+      },
+      "neighbors": "Additional shared pairs by row · reverse 1 vs row 122 (0), reverse 5 vs row 126 (0), reverse 6 vs row 127 (0).",
+      "rival": "Best other normalized-sign passage · L/1/9, Standard Babylonian II, K.8572, exported rows 82–84 (0.143). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.140487871737,
+      "archive_score": 0.120787688336,
+      "split": false
+    },
+    {
+      "id": "K.3333",
+      "period": "Neo-Assyrian",
+      "genres": [],
+      "description": "Fragment of a clay tablet, 16 lines of inscription. Neo-Assyrian.",
+      "notes": "merge with joins when verified [EJ] join w K.4103+K.6840+K.6867+K.9867…",
+      "dimensions": "Width 6.66 · Length 8.25 · Thickness 1.27",
+      "source": "https://www.ebl.lmu.de/library/K.3333",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "286",
+      "position": 287,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Oppenheim · The Interpretation of Dreams in the Ancient Near East. With a Translation of an Assyrian Dream-Book · 304, 340-341",
+        "Edition · Butler · Mesopotamian Conceptions of Dreams and Dream Rituals · 249-312",
+        "Edition · Butler · Mesopotamian Conceptions of Dreams and Dream Rituals · 313-319"
+      ],
+      "routes": [
+        "Sign index",
+        "Transliteration"
+      ],
+      "verdict": "Competing attribution",
+      "note": "Dream-ritual editions by Oppenheim and Butler explain this passage. The short sequences around the proposed gap do not include the name Gilgamesh. The continuation after an-ni-tu₂ ina diverges from XI 287. The edition treats 286 as part of a physical line.",
+      "evidence": {
+        "id": "K.3333",
+        "lines": [
+          {
+            "label": "obverse column 2 8",
+            "tokens": [
+              "šum",
+              "ma",
+              "HUL",
+              "HUL",
+              "ša₂",
+              "a",
+              "a",
+              "ik",
+              "šu",
+              "dan"
+            ]
+          },
+          {
+            "label": "obverse column 2 9",
+            "tokens": [
+              "la",
+              "ia",
+              "ut",
+              "tu",
+              "un",
+              "ši",
+              "i",
+              "ki",
+              "ma",
+              "GI",
+              "an",
+              "nu",
+              "u",
+              "na",
+              "at",
+              "pu"
+            ]
+          },
+          {
+            "label": "obverse column 2 10",
+            "tokens": [
+              "ana",
+              "KI",
+              "šu₂",
+              "NU",
+              "GUR",
+              "u₃",
+              "",
+              "SIG₂",
+              "an",
+              "ni",
+              "tu₂",
+              "ina",
+              "TUG₂",
+              "ia",
+              "bat"
+            ]
+          }
+        ],
+        "score": 0.191980125439,
+        "eligible": true,
+        "flag": false,
+        "left": 0.1300813,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.2252",
+          "tokens": [
+            "šum",
+            "ma",
+            "šam",
+            "ma",
+            "ša₂",
+            "a",
+            "šu₂",
+            "i",
+            "kaš",
+            "ša₂",
+            "da",
+            "qa",
+            "ta",
+            "a"
+          ]
+        },
+        "right": 0.28333333,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.2252",
+          "tokens": [
+            "GIŠ",
+            "gim₂",
+            "maš",
+            "an",
+            "ni",
+            "tu₂",
+            "ina",
+            "še",
+            "me",
+            "šu₂"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": -0.05152951
+      },
+      "neighbors": "Additional shared pairs by row · obverse column 2 6 vs row 284 (0), obverse column 2 7 vs row 285 (0), obverse column 2 11 vs row 289 (0), obverse column 2 12 vs row 290 (0).",
+      "rival": "Best other normalized-sign passage · Mag/1/1, Standard Babylonian VII, VAT.10059, exported rows 103–105 (0.133). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.158456507837,
+      "archive_score": 0.191980125439,
+      "split": false
+    },
+    {
+      "id": "K.3447",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Literature / Hymns / Divine"
+      ],
+      "description": "Fragment of a clay tablet, 13 lines of inscription. Neo-Assyrian.",
+      "notes": "WIP; Akkadian shuila Ishtar 11 [ACL] %(portrait)%",
+      "dimensions": "Width 6.03 · Length 7.3 · Thickness 1.27",
+      "source": "https://www.ebl.lmu.de/library/K.3447",
+      "has_photo": true,
+      "tablet": "III",
+      "label": "122a",
+      "position": 124,
+      "width": 1,
+      "links": [
+        "Mag/2/13 · *šuʾila*s to Ištar"
+      ],
+      "citations": [
+        "Edition · Ebeling · Die akkadische Gebetsserie “Handerhebung“ · 128-129",
+        "Edition · Hunger · Babylonische und assyrische Kolophone · 108 no. 344",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "A structured eBL link identifies a prayer to Ištar. The fragment has an existing context independent of the numerical overlap.",
+      "evidence": {
+        "id": "K.3447",
+        "lines": [
+          {
+            "label": "1",
+            "tokens": [
+              "in",
+              "nin",
+              "na",
+              "at",
+              "DINGIR",
+              "MEŠ",
+              "šu",
+              "tu",
+              "qa",
+              "at",
+              "be",
+              "le",
+              "e",
+              "ti"
+            ]
+          },
+          {
+            "label": "2",
+            "tokens": [
+              "U",
+              "",
+              "DAR",
+              "šur",
+              "bu",
+              "tu₄",
+              "e",
+              "tel",
+              "let",
+              "ŠEŠ",
+              "MEŠ",
+              "ša₂"
+            ]
+          },
+          {
+            "label": "3",
+            "tokens": [
+              "tu",
+              "am",
+              "ti",
+              "",
+              "UTU",
+              "da",
+              "i",
+              "na",
+              "at",
+              "kib",
+              "ra",
+              "a",
+              "ti"
+            ]
+          }
+        ],
+        "score": 0.12855158987,
+        "eligible": true,
+        "flag": false,
+        "left": 0.17021277,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.3423",
+          "tokens": [
+            "e",
+            "nin",
+            "na",
+            "at",
+            "mu",
+            "ka",
+            "",
+            "it",
+            "ti",
+            "ši",
+            "ir",
+            "ki",
+            "ša₂",
+            "",
+            "GIŠ",
+            "gim₂",
+            "maš"
+          ]
+        },
+        "right": 0.09708738,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.3423",
+          "tokens": [
+            "NIN",
+            "",
+            "DINGIR",
+            "",
+            "RA",
+            "MEŠ",
+            "qa",
+            "aš₂",
+            "da",
+            "a",
+            "ti",
+            "",
+            "ma",
+            "ša₂",
+            "a",
+            "ti"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": -0.0047701
+      },
+      "neighbors": "Additional shared pairs by row · 4 vs row 126 (0), 5 vs row 127 (0).",
+      "rival": "Best other normalized-sign passage · L/3/4, Standard Babylonian -, K.3182, exported rows 71–73 (0.145). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.165683373916,
+      "archive_score": 0.12855158987,
+      "split": false
+    },
+    {
+      "id": "K.3713",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Divination / Celestial / Enūma Anu Enlil / Šamaš (EAE 23–35)",
+        "Canonical / Technical / Commentary"
+      ],
+      "description": "Fragment of a clay tablet, 32 lines of inscription. Neo-Assyrian.",
+      "notes": "%(portrait)% --> compare K.2249 etc.",
+      "dimensions": "Width 5.39 · Length 10.47 · Thickness 1.58",
+      "source": "https://www.ebl.lmu.de/library/K.3713",
+      "has_photo": true,
+      "tablet": "I",
+      "label": "78",
+      "position": 78,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Discussion · Reiner · Celestial Omen Tablets and Fragments in the British Museum · 230",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record identifies celestial divination. No qualifying two-boundary match survives the clean extraction.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · D/1/4, Standard Babylonian 56B, K.3533, exported rows 2–4 (0.110). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.229415733871,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "K.4303",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "Fragment of a clay tablet, 26 lines of inscription. Late Babylonian.",
+      "notes": "%(portrait)%",
+      "dimensions": "Width 3.17 · Length 3.49 · Thickness 1.9",
+      "source": "https://www.ebl.lmu.de/library/K.4303",
+      "has_photo": true,
+      "tablet": "X",
+      "label": "202",
+      "position": 202,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Vaan · »Ich bin eine Schwertklinge des Königs«. Die Sprache des Bēl-ibni · 296-298",
+        "Edition · Frame, Parpola · The Correspondence of Assurbanipal, Part II. Letters From Southern Babylonia · no. 114",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Transliteration",
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The fragment is classified and edited as a letter. The marked gap is also not its highest-scoring location.",
+      "evidence": {
+        "id": "K.4303",
+        "lines": [
+          {
+            "label": "reverse 11",
+            "tokens": [
+              "id",
+              "dab",
+              "bu",
+              "um",
+              "ma",
+              "a",
+              "ni",
+              "ni",
+              "NINDA",
+              "HI",
+              "",
+              "A"
+            ]
+          },
+          {
+            "label": "reverse 12",
+            "tokens": [
+              "UN",
+              "MEŠ",
+              "E₂",
+              "i",
+              "ni",
+              "ina",
+              "bu"
+            ]
+          },
+          {
+            "label": "reverse 13",
+            "tokens": [
+              "ul",
+              "i",
+              "man",
+              "gu",
+              "ru",
+              "ma",
+              "it"
+            ]
+          }
+        ],
+        "score": 0.144620305212,
+        "eligible": true,
+        "flag": false,
+        "left": 0.11764706,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "qa",
+            "ma",
+            "a",
+            "EDIN"
+          ]
+        },
+        "right": 0.17777778,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "IM.67564",
+          "tokens": [
+            "na",
+            "",
+            "ma",
+            "it",
+            "ta"
+          ]
+        },
+        "location_rank": 2,
+        "extra": 0,
+        "ml": 0.07173418
+      },
+      "neighbors": "Additional shared pairs by row · reverse 9 vs row 199 (0), reverse 10 vs row 200 (0), reverse 14 vs row 204 (0), reverse 15 vs row 205 (0).",
+      "rival": "Best other normalized-sign passage · L/2/5, Standard Babylonian -, IM.77087, exported rows 44–46 (0.158). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.127128345233,
+      "archive_score": 0.144620305212,
+      "split": false
+    },
+    {
+      "id": "K.4525",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "Fragment of a clay tablet. Historical. 18 lines of inscription. Neo-Assyrian.",
+      "notes": "Adad-šumu-uṣur letter?",
+      "dimensions": "Width 3.81 · Length 4.12",
+      "source": "https://www.ebl.lmu.de/library/K.4525",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Winckler · Altorientalische Forschungen, Zweite Reihe · 574–575",
+        "Edition · Luukko, Van Buylaere · Supplement to SAA I-XXII. Letters, treaties, literary texts, legal and administrative documents, astronomical reports, oracle queries, and rituals · no. 241",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "routes": [
+        "Transliteration"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue and editions identify correspondence. The attribution of the sender is tentative. The formulaic boundary pairs offer little independent evidence.",
+      "evidence": {
+        "id": "K.4525",
+        "lines": [
+          {
+            "label": "reverse 9",
+            "tokens": [
+              "um",
+              "ma",
+              "",
+              "MU",
+              "MEŠ",
+              "a",
+              "na"
+            ]
+          },
+          {
+            "label": "reverse 10",
+            "tokens": [
+              "ki",
+              "i",
+              "ina",
+              "",
+              "et",
+              "MU"
+            ]
+          },
+          {
+            "label": "reverse 11",
+            "tokens": [
+              "ki",
+              "i",
+              "ina",
+              "ša₂"
+            ]
+          }
+        ],
+        "score": 0.311399577665,
+        "eligible": true,
+        "flag": false,
+        "left": 0.24242424,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.35380",
+          "tokens": [
+            "um",
+            "ma",
+            "",
+            "ma",
+            "aṭ",
+            "hu"
+          ]
+        },
+        "right": 0.4,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8517",
+          "tokens": [
+            "ki",
+            "i"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": -0.20790691
+      },
+      "neighbors": "Additional shared pairs by row · reverse 7 vs row 72 (0), reverse 8 vs row 73 (0).",
+      "rival": "Best other normalized-sign passage · L/2/13, Standard Babylonian -, BM.35622, exported rows 8–10 (0.178). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.190692517849,
+      "archive_score": 0.311399577665,
+      "split": false
+    },
+    {
+      "id": "K.4633",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Literature / Lamentations / Balaĝ"
+      ],
+      "description": "Fragment of a clay tablet. Bilingual, 11 lines of inscription. Neo-Assyrian.",
+      "notes": "K.4633 + K.17033 + K.18072 + K.19311 + K.20361 [TM] - joint…",
+      "dimensions": "Width 4.44 · Length 5.71",
+      "source": "https://www.ebl.lmu.de/library/K.4633",
+      "has_photo": true,
+      "tablet": "IX",
+      "label": "88",
+      "position": 67,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Maul · ‘Herzberuhigungsklagen’. Die sumerisch-akkadischen Eršaḫunga-Gebete · 369-370",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung",
+        "Discussion · Gabbay · Reviving the God: The Ritual for the Restoration and Re-Initiation of the Divine Image from First Millennium BCE Mesopotamia · 354"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The fragment is bilingual, classified as a Balaĝ lamentation and associated with joins. The structured check also fails.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · Mag/1/1, Standard Babylonian II, N.3411, exported rows 31–33 (0.210). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.25451390519,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "K.599",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "Clay tablet, the end of obverse and the beginning of the reverse are broken off, part of a letter to the king on public affairs, Late…",
+      "notes": "%(portrait)%",
+      "dimensions": "Width 3.1 · Length 5.9 · Thickness 2.1",
+      "source": "https://www.ebl.lmu.de/library/K.599",
+      "has_photo": true,
+      "tablet": "II",
+      "label": "251",
+      "position": 140,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Frame, Parpola · The Correspondence of Assurbanipal, Part II. Letters From Southern Babylonia · no. 99",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung",
+        "Discussion · Fincke · The Babylonian Texts of Nineveh · 148"
+      ],
+      "routes": [
+        "ML reranking"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue and editions identify correspondence. The same šu₂-nu ending supplies both shared pairs.",
+      "evidence": {
+        "id": "K.599",
+        "lines": [
+          {
+            "label": "reverse 1'",
+            "tokens": [
+              "pa",
+              "ni",
+              "šu₂",
+              "nu"
+            ]
+          },
+          {
+            "label": "reverse 2'",
+            "tokens": [
+              "i",
+              "na",
+              "",
+              "LUGAL",
+              "EN",
+              "ia₂"
+            ]
+          },
+          {
+            "label": "reverse 3'",
+            "tokens": [
+              "ra",
+              "ʾu₅",
+              "ub",
+              "šu₂",
+              "nu",
+              "tu₂"
+            ]
+          }
+        ],
+        "score": 0.196116135138,
+        "eligible": true,
+        "flag": false,
+        "left": 0.2,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "IM.76941",
+          "tokens": [
+            "nam",
+            "ṣa",
+            "ri",
+            "šu₂",
+            "nu",
+            "",
+            "GUN",
+            "",
+            "AM₃"
+          ]
+        },
+        "right": 0.19230769,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "IM.76941",
+          "tokens": [
+            "me",
+            "sir₂",
+            "ra",
+            "šu₂",
+            "nu",
+            "",
+            "GUN",
+            "",
+            "AM₃"
+          ]
+        },
+        "location_rank": 4,
+        "extra": null,
+        "ml": 0.08099734
+      },
+      "neighbors": "No further comparable row within two lines of either edge.",
+      "rival": "Best other normalized-sign passage · Mag/1/1, Standard Babylonian I, K.3294, exported rows 91–93 (0.220). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.163082018263,
+      "archive_score": 0.196116135138,
+      "split": false
+    },
+    {
+      "id": "NCBT.8",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "Tablet. Letter concerning problems with distributing the king's barley to various groups of farmers; mentions an Aramean (lu pi-qu-du) from…",
+      "notes": "",
+      "dimensions": "Width 3.0 · Length 5.8 · Thickness 1.8",
+      "source": "https://www.ebl.lmu.de/library/NCBT.8",
+      "has_photo": true,
+      "tablet": "VII",
+      "label": "83",
+      "position": 58,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Levavi · Administrative Epistolography in the Formative Phase of the Neo-Babylonian Empire · no. 177"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record describes an administrative letter concerning distribution of barley. Its boundaries do not establish a new literary attribution.",
+      "evidence": {
+        "id": "NCBT.8",
+        "lines": [
+          {
+            "label": "reverse 30",
+            "tokens": [
+              "lu",
+              "pu",
+              "uš",
+              "EN"
+            ]
+          },
+          {
+            "label": "reverse 31",
+            "tokens": [
+              "lu",
+              "u₂",
+              "i",
+              "du",
+              "u₂",
+              "ul",
+              "i",
+              "šal",
+              "lim"
+            ]
+          },
+          {
+            "label": "reverse 32",
+            "tokens": [
+              "HA",
+              "",
+              "LA",
+              "ta",
+              "šu₂",
+              "ul",
+              "ta",
+              "nam",
+              "ša₂",
+              "ʾa"
+            ]
+          }
+        ],
+        "score": 0.239731650743,
+        "eligible": true,
+        "flag": false,
+        "left": 0.41666667,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "SU-1951.129.A",
+          "tokens": [
+            "la",
+            "mi",
+            "na",
+            "ṣa",
+            "lam",
+            "",
+            "lu",
+            "pu",
+            "uš"
+          ]
+        },
+        "right": 0.13793103,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "SU-1951.129.A",
+          "tokens": [
+            "BABBAR",
+            "la",
+            "ta",
+            "nam",
+            "",
+            "KU₃",
+            "",
+            "SIG₁₇",
+            "",
+            "la"
+          ]
+        },
+        "location_rank": 1,
+        "extra": 0,
+        "ml": 0.2248488
+      },
+      "neighbors": "Additional shared pairs by row · reverse 28 vs row 55 (0), reverse 29 vs row 56 (0).",
+      "rival": "Best other normalized-sign passage · L/2/2, Standard Babylonian III, IM.124581, exported rows 2–4 (0.213). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.274130646553,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "Ni.2869",
+      "period": "None",
+      "genres": [],
+      "description": "",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/Ni.2869",
+      "has_photo": false,
+      "tablet": "II",
+      "label": "251",
+      "position": 140,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Shana Zaia, Humor as Pedagogy (2025), discussion at note 67"
+      ],
+      "routes": [
+        "Transliteration"
+      ],
+      "verdict": "Competing attribution",
+      "note": "This manuscript mentions Enkidu, but scholarship identifies a separate composition, the Letter of Gilgamesh. Repeated šu₂-nu supplies both boundaries. Retain it as a difficult negative example. See Zaia (2025), discussion at note 67.",
+      "evidence": {
+        "id": "Ni.2869",
+        "lines": [
+          {
+            "label": "obverse 8",
+            "tokens": [
+              "šu₂",
+              "nu",
+              "MAŠ"
+            ]
+          },
+          {
+            "label": "obverse 9",
+            "tokens": [
+              "gir",
+              "šu₂",
+              "nu",
+              "UD",
+              "u₂"
+            ]
+          },
+          {
+            "label": "obverse 10",
+            "tokens": [
+              "šu₂",
+              "nu",
+              "SA₅",
+              "mu"
+            ]
+          }
+        ],
+        "score": 0.216930457819,
+        "eligible": true,
+        "flag": false,
+        "left": 0.23529412,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "IM.76941",
+          "tokens": [
+            "nam",
+            "ṣa",
+            "ri",
+            "šu₂",
+            "nu",
+            "",
+            "GUN",
+            "",
+            "AM₃"
+          ]
+        },
+        "right": 0.2,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "IM.76941",
+          "tokens": [
+            "me",
+            "sir₂",
+            "ra",
+            "šu₂",
+            "nu",
+            "",
+            "GUN",
+            "",
+            "AM₃"
+          ]
+        },
+        "location_rank": 3,
+        "extra": 0,
+        "ml": -0.20579948
+      },
+      "neighbors": "Additional shared pairs by row · obverse 6 vs row 137 (0), obverse 7 vs row 138 (0), obverse 11 vs row 142 (0), obverse 12 vs row 143 (0).",
+      "rival": "Best other normalized-sign passage · L/1/10, Neo-Assyrian -, SU-1951.19.A, exported rows 9–11 (0.150). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.146805054879,
+      "archive_score": 0.216930457819,
+      "split": false
+    },
+    {
+      "id": "U.5091",
+      "period": "Ur III",
+      "genres": [
+        "Archival / Administrative / Receipts"
+      ],
+      "description": "Fragment, Deliveries of gold and silver by days mu-TUM-didli, has name Lugal-kù-zu, Surface in rather bad condition, -/-/-.",
+      "notes": "",
+      "dimensions": "Width 5.9 · Length 10.0",
+      "source": "https://www.ebl.lmu.de/library/U.5091",
+      "has_photo": false,
+      "tablet": "VIII",
+      "label": "103",
+      "position": 100,
+      "width": 1,
+      "links": [],
+      "citations": [],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue records an Ur III receipt concerning gold and silver. Normalized signs do not provide continuous clean support.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · L/3/4, Standard Babylonian -, BM.65472, exported rows 30–32 (0.093). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.333333333333,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "U.7810.A",
+      "period": "Ur III",
+      "genres": [
+        "Archival / Administrative / Receipts"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/U.7810.A",
+      "has_photo": false,
+      "tablet": "V",
+      "label": "105",
+      "position": 105,
+      "width": 1,
+      "links": [],
+      "citations": [],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The record and bibliography place it among Ur III administrative receipts. The proposed window does not survive the structured reading check.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · L/1/9, Standard Babylonian III, K.19530, exported rows 60–62 (0.118). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.130085600097,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "VAT.22207",
+      "period": "Neo-Babylonian",
+      "genres": [],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 3.5 · Length 3.4 · Thickness 2.0",
+      "source": "https://www.ebl.lmu.de/library/VAT.22207",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Pedersén · The South Palace Archives in Babylon. Administrative Records in the Palace of Nebuchadnezzar II · no. 323",
+        "Discussion · Vorderasiatisches Museum · Erwerbungsbücher des Vorderasiatischen Museums"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The top normalized sign match includes restored material. The cited edition identifies income of dates in an administrative account. No continuous qualifying reading remains.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · L/2/2, Standard Babylonian I, SU-1951.10, exported rows 63–65 (0.103). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.427008410147,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "VAT.8021",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Magic"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 5.9 · Length 7.3",
+      "source": "https://www.ebl.lmu.de/library/VAT.8021",
+      "has_photo": false,
+      "tablet": "II",
+      "label": "192",
+      "position": 91,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Edition · Livingstone · Hemerologies of Assyrian and Babylonian Scholars · 156",
+        "Edition · Hunger · Babylonische und assyrische Kolophone · 70-71 no. 201",
+        "Discussion · Borger · Handbuch der Keilschriftliteratur. Band I. Repertorium der sumerischen und akkadischen Texte · 100"
+      ],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue places the fragment under magic and cites an edition of hemerologies. The proposed boundaries fail the clean reading check.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · Mag/1/1, Standard Babylonian I, K.43, exported rows 7–9 (0.167). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.191692312406,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "K.19370",
+      "period": "Neo-Assyrian",
+      "genres": [],
+      "description": "Treaty curses? Neo-Assyrian.",
+      "notes": "cf BM.50666+",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/K.19370",
+      "has_photo": true,
+      "tablet": "X",
+      "label": "280",
+      "position": 280,
+      "width": 1,
+      "links": [],
+      "citations": [],
+      "routes": [
+        "Sign index"
+      ],
+      "verdict": "Not reproduced",
+      "note": "The catalogue tentatively mentions treaty curses. Whatever the attribution, the normalised match fails the current two-boundary check.",
+      "evidence": null,
+      "neighbors": "No continuous passage meets both the minimum length and the two shared-pair requirements.",
+      "rival": "Best other normalized-sign passage · L/1/2, Standard Babylonian I, BM.35134, exported rows 5–7 (0.184). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.204859007893,
+      "archive_score": null,
+      "split": false
+    },
+    {
+      "id": "K.6302",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical"
+      ],
+      "description": "Fragment of a clay tablet, 18 + 2 lines of inscription. Neo-Assyrian.",
+      "notes": "%(landscape)%",
+      "dimensions": "Width 7.62 · Length 8.89",
+      "source": "https://www.ebl.lmu.de/library/K.6302",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "286",
+      "position": 287,
+      "width": 1,
+      "links": [],
+      "citations": [
+        "Discussion · Cohen-Olberding, Jiménez, Schnitzlein · Reading the Library of Ashurbanipal: A multi-sectional Analysis of Assyriology’s Foundational Corpus"
+      ],
+      "routes": [
+        "ML reranking"
+      ],
+      "verdict": "Weak overlap",
+      "note": "The model preferred this fragment for XI 286. The current record alternates Sumerian and Akkadian readings and notes parallels with bilingual omens. Other Gilgamesh positions rank ahead of this one. The edition’s line division also differs.",
+      "evidence": {
+        "id": "K.6302",
+        "lines": [
+          {
+            "label": "obverse 13'",
+            "tokens": [
+              "URU",
+              "ša₂",
+              "a",
+              "šu₂",
+              "",
+              "uru",
+              "",
+              "na"
+            ]
+          },
+          {
+            "label": "obverse 14'",
+            "tokens": [
+              "šu₂",
+              "im",
+              "qut",
+              "",
+              "he₂",
+              "šub"
+            ]
+          },
+          {
+            "label": "obverse 15'",
+            "tokens": [
+              "me",
+              "šu₂",
+              "uk",
+              "kil",
+              "",
+              "he₂"
+            ]
+          }
+        ],
+        "score": 0.159630086801,
+        "eligible": true,
+        "flag": false,
+        "left": 0.21978022,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.2252",
+          "tokens": [
+            "šum",
+            "ma",
+            "šam",
+            "ma",
+            "ša₂",
+            "a",
+            "šu₂",
+            "i",
+            "kaš",
+            "ša₂",
+            "da",
+            "qa",
+            "ta",
+            "a"
+          ]
+        },
+        "right": 0.11594203,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.2252",
+          "tokens": [
+            "GIŠ",
+            "gim₂",
+            "maš",
+            "an",
+            "ni",
+            "tu₂",
+            "ina",
+            "še",
+            "me",
+            "šu₂"
+          ]
+        },
+        "location_rank": 3,
+        "extra": 0,
+        "ml": 0.34189128
+      },
+      "neighbors": "Additional shared pairs by row · obverse 11' vs row 284 (0), obverse 12' vs row 285 (0), obverse 17' vs row 290 (0).",
+      "rival": "Best other normalized-sign passage · L/1/2, Standard Babylonian VI, VAT.9676, exported rows 31–33 (0.087). This is a comparison, not a catalogue attribution.",
+      "sign_score": 0.110651021718,
+      "archive_score": 0.159630086801,
+      "split": false
+    }
+  ],
+  "hashes": {
+    "1883,0118.475": [
+      "7f5addab24e984a0954351655cb39ecc6d4fad7bbe454c6a5d8de658e25bcb5f",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "AO.8576": [
+      "2875a865440abec8397542492f895719f65f8c6790d35c479d58b2aa815c96ac",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "BM.113934": [
+      "cdd5703b345ae4c0571262ffc4d2fcff3be2310af83d2a6147319d3c7e003095",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "BM.33037": [
+      "9a837cb3ab72ad71b30441a327b4ca78b84eb489e0615e25777a5aadefc59ca3",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "BM.38315": [
+      "20909147e2828291dcc13421b7cecca99ee5354480fe37d653a2be13d828a71c",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "BM.76162": [
+      "8707a7e87ee99671db84511b32e27499e6a9e12a9c6c7d4e9d29f933c601fae7",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "BM.77284": [
+      "23790842d08c7fe4ee85d813ecba7c4faab43c61702c77c43e98d258a0ade3d0",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "BM.77345": [
+      "7191ff697b1418cf8b043262552118e18b2571f5c1c150cab953c3c089f059f6",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "Bab.13422": [
+      "ace769e6b31a82aa6b61e9dd045d209d6566d1f830f58da342c4d9acd71039b9",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "CBS.12979": [
+      "7a176100226459b1d6ce12e0c3917f229120f25404e4bb6f0b7be767b10bbb60",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "HS.2085": [
+      "95708e7b9c4edfc627cada7cf160c09d9ae195dde35effa661050adabdaee990",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "IM.10798": [
+      "831a825f7a48522c39d750a082e058c788f0f16703b91764c6e3355e91f77192",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "IM.76972": [
+      "2ad5cb926105419286091342bad54a3d318d2ecc6daacb28db86094cb71454cc",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "IM.77001": [
+      "d2cb47be45bb68cc0e6f880e424aa2236f73ac51c2e3e55933c9dfe5a7041b4c",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.11173": [
+      "4067b26e87ba76f4b4e3fcfb04dde3c5470eade14498a1e9a3ede6e83fd6f658",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.12924": [
+      "5618fc01781acbe0dec5e51978d12ca796da439f0519b7eb1906d79b8573d078",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.1296": [
+      "77074f6601c55d306e880b7a131c7d35870ddc85f8750f3739adac2e1daadd35",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.156": [
+      "7a32969dfe609a4c5221bce83468cb191c881bda5dac08dae255c50b5ed79a18",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.18083": [
+      "7a664fe245459357482b704ecd8caab9a6609b745f7254fedc3170b7521a9cdc",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.19370": [
+      "29f96a62f0127a3040dab564a9f12d34dbfa9446333d911033bfef3b826c927f",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.2759": [
+      "47626241751b45b0ef0d2fb054410c2c4bc9b7318ed4da3f219e2e3d290811af",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.2986": [
+      "d7c360d8297ff3ccfcd0ef918a1ec6573d3f80d8691cf3de4957ac1c4788d5e6",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.3333": [
+      "7cf9154c556874216d14e75bbf322e52d8dd35c5d4328a84a594be851a347a91",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.3447": [
+      "fec89ba8dded9a1d6188fb502f6cc16316409cb05f2c6a87fbcfd7de8d98c389",
+      "cab0b516db4b38e067944062eca0235916baab108680865a1f83bad844a5ee7a"
+    ],
+    "K.3713": [
+      "546ab0c6e6a998a088abf67802bc6a340c1b04d21cb6e39108adadfbbb18e8ac",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.4303": [
+      "1b84aebbc801cdd48562f7fac059ee52f7e95fbee29cbc49e1e8847d61e0ee0a",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.4525": [
+      "d6c16055b010be14c15bf860d2c0c07cde4ff8fea7cd1d988decbd248ecb8cae",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.4633": [
+      "913c0aebe106819aec1355854d037700838fab3f44e72f1bae0d6eda241d1e50",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.599": [
+      "b63ca338df34b5bda4507f141a5e199dc5e60d37511660366fcb7aa016cd484f",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.6302": [
+      "bfb4960ee6681dfecd6c995acd2d5f183f61eb7ac990b89aeba4bb16c62c1195",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "NCBT.8": [
+      "bad207c6d4fadd59f94995ff440c3de68e427694359582309a6915e79055b007",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "Ni.2869": [
+      "6721ddbb450316a8e0522ecf933142292c68757c53238ec1081ce21d0b55e93c",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "U.5091": [
+      "5874a6582a6bec02a9d3da66724c4226ccfbca00301fd4a091dfe8d56917db66",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "U.7810.A": [
+      "92f0b6d45bf2da6dabe9a459b0fe1e17788fca3eaa87a7471ae197c23cb7beac",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "VAT.22207": [
+      "9a7727db3f798edc10d13880ec3592e1788f260b20bd78d2e71d9bf520fa414a",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "VAT.8021": [
+      "6390920237b8e29dc21d0d76e9d802615aeb14b001d95ad6c4d6afc2be53f9a4",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.2836": [
+      "f82e0e631cf9a600e783600517c944e874d2dbcd3fa40f0a3e3af681ae0c101f",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ],
+    "K.13228": [
+      "f0e68f961111b106bd908475a4bd69f75fd26e3059eabd433a72cd6065694320",
+      "6c410f88ba630cc25da9f1778f983738464797cb05f881f0e7c746a32695b313"
+    ]
+  }
+}

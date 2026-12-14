@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gilgamesh · Fragment dossiers</title>
+<style>
+:root{--ink:#183d3e;--muted:#586964;--rule:#d8d7c9;--paper:#f7f5ee;--clay:#974122;--mint:#dbece5;--white:#fffefa;--serif:Baskerville,"Iowan Old Style",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1320px;margin:auto;padding-inline:clamp(14px,3.6vw,54px)}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{background:var(--ink);color:var(--white)}
+header .wrap{min-height:66px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:14px;font:26px var(--serif)}
+.brand small{padding-left:15px;border-left:1px solid #648180;font:14px system-ui;color:#cdded8}
+.label,label,dt{font:600 11px/1.5 system-ui;letter-spacing:1.15px;text-transform:uppercase;color:var(--muted)}
+header .label{color:#f2c78e}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font:normal clamp(28px,3vw,38px)/1.2 var(--serif)}
+h2{font:normal 27px/1.25 var(--serif)}
+h3{font:normal 21px/1.3 var(--serif)}
+small,.note{font-size:13px;line-height:1.5;color:var(--muted)}
+a{color:var(--ink);text-underline-offset:3px}
+button,select,input{padding:8px 10px;background:var(--white);color:inherit;border:1px solid #c2c9be;border-radius:5px;font:14px/1.45 system-ui;min-width:0}
+button,select{cursor:pointer}
+select,input{display:block;width:100%;margin-top:4px}
+button:enabled:hover,select:hover{background:#f0efe7}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #b47822;outline-offset:2px}
+.intro{padding:20px 0 16px}
+.intro p{margin-top:4px;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(260px,26%) minmax(0,1fr);gap:18px;align-items:start}
+aside,article{background:var(--white);border:1px solid var(--rule);border-radius:10px;overflow-wrap:anywhere;overflow:hidden}
+aside{position:sticky;top:12px}
+.filters{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:16px}
+#reset{font-size:13px;padding:4px 9px}
+#list{max-height:clamp(186px,calc(100vh - 515px),660px);overflow-y:auto;border-top:1px solid var(--rule)}
+#list button{display:block;border:none;border-radius:0;width:100%;text-align:left;padding:11px 16px;border-bottom:1px solid #e9e7da}
+#list button[aria-current=true]{box-shadow:inset 4px 0 #267260;background:#e3f0e9}
+#list button:focus-visible{outline-offset:-3px}
+#list strong{font:19px var(--serif)}
+#list small{display:block;margin-top:2px}
+.lead,.inside{padding:18px clamp(16px,2vw,26px)}
+.lead{background:#fdfaf1;border-bottom:1px solid var(--rule)}
+#verdict,.gap{color:var(--clay)}
+#verdict{margin:14px 0 4px;font-weight:600}
+#assessment{max-width:88ch}
+#scores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:15px 0 7px}
+#scores div{padding:9px 11px;background:#f3f3ec;border-radius:5px;display:flex;flex-direction:column;justify-content:space-between}
+dd{font:22px/1.35 var(--serif)}
+#routes{margin-top:2px}
+#comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:17px}
+.flank{border:1px solid var(--rule);border-radius:6px;padding:12px 14px}
+.flank .flex{margin-bottom:8px}
+.reading+.reading{margin-top:8px;border-top:1px solid var(--rule);padding-top:7px}
+.tokens{font:21px/1.4 var(--serif);display:flex;gap:0 6px;flex-wrap:wrap;align-items:baseline;margin-top:2px}
+.tokens span,.tokens mark{min-width:0;overflow-wrap:anywhere}
+mark{color:var(--ink);background:var(--mint);border-radius:3px;padding-inline:2px}
+#interior,.warning{padding:11px 14px;border-left:3px solid #ae7447;background:#faf1e7}
+#interior{margin-top:12px}
+#interior:empty{display:none}
+.warning{grid-column:1/-1}
+#legend{margin-top:9px}
+#checks,#catalogue{border-top:1px solid var(--rule);margin-top:16px;padding-top:14px}
+#checks p,#catalogue p{margin-top:5px}
+ul{margin:5px 0 0;padding-left:20px}
+footer{padding:17px 0 24px}
+@media(max-width:1050px){#scores{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){main{display:block}aside{position:static;margin-bottom:12px}.filters{grid-template-columns:repeat(2,minmax(0,1fr));padding:13px}.filters .flex{grid-column:1/-1}#list{display:none}.brand small{display:none}.brand{font-size:22px;gap:7px}.intro{padding:15px 0}header .wrap{min-height:56px}}
+@media(max-width:560px){.wrap{padding-inline:11px}.filters{gap:6px 10px}.lead,.inside{padding:14px}#comparison{grid-template-columns:1fr;gap:10px}#scores div{padding:7px}dd{font-size:19px}dt{font-size:10px;letter-spacing:.55px}button,select,input{padding:7px 6px;font-size:13px}.flank{padding:10px}.tokens{font-size:19px}.brand svg{width:25px}header .label{font-size:10px;letter-spacing:.5px}h2{font-size:22px}}
+@media(max-width:420px){#scores{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header><div class="wrap flex">
+<div class="brand"><svg width="32" height="32" viewBox="0 0 36 36" fill="#e5b77d" aria-hidden="true"><path d="M2 3h14l-6 7-1 21-2-21ZM16 12h17l-11 3 11 4H16l2-4ZM16 23h17l-11 3 11 4H16l2-4Z"/></svg>Gilgamesh<small>Standard Babylonian manuscripts</small></div>
+<span class="label">Unblinded review</span></div></header>
+<div class="wrap">
+<div class="intro"><h1>Fragment dossiers</h1>
+<p id="overview"></p>
+<p class="note">The sources overlap. These comparisons establish no new manuscript identification or restoration.</p></div>
+<main>
+<aside aria-label="Browse fragment dossiers">
+<div class="filters">
+<div class="flex"><small id="count" aria-live="polite"></small><button id="reset">Clear filters</button></div>
+<div><label for="search">Search ID or verdict</label><input type="search" id="search" autocomplete="off" placeholder="Museum number or verdict"></div>
+<div><label for="verdictFilter">Review verdict</label><select id="verdictFilter"><option value="">All verdicts</option></select></div>
+<div><label for="gap">Tablet and printed lines</label><select id="gap"><option value="">All gaps</option></select></div>
+<div><label for="jump">Jump to dossier</label><select id="jump"></select></div>
+</div>
+<div id="list"></div>
+</aside>
+<article aria-label="Selected evidence">
+<div class="inside" id="empty" hidden>No dossiers match. <button id="clear">Show all dossiers</button></div>
+<div id="detail">
+<div class="lead">
+<div class="flex">
+<div><h2 id="heading" aria-live="polite"></h2><p id="position" class="note"></p></div>
+<div><button id="prev">← Previous</button> <button id="next">Next →</button></div>
+</div>
+<p id="verdict"></p><p id="assessment"></p>
+</div>
+<div class="inside">
+<div class="flex"><h3>Evidence at the gap</h3><small id="routes"></small></div>
+<dl id="scores"></dl>
+<p class="note">Sign codes and ATF transliterations have different scoring scales. Compare scores within a source only. A smaller position rank is better. The model margin is not a probability. A dash means unavailable.</p>
+<div id="comparison"></div>
+<p id="legend" class="note"><mark>Shared adjacent pairs</mark> are highlighted. An ellipsis marks a break. Both edges contribute to the boundary score.</p>
+<section id="interior" aria-label="Interior reading"></section>
+<section id="checks"><h3>Surrounding lines and competing texts</h3><div id="context"></div></section>
+<section id="catalogue">
+<div class="flex"><h3>Catalogue evidence</h3><a id="source" target="_blank" rel="noopener noreferrer" hidden>View eBL record ↗</a></div>
+<div id="record"></div>
+</section>
+</div>
+</article>
+</main>
+<footer class="note">Electronic Babylonian Library · This local dossier works offline. Opening an eBL record uses an external link.</footer>
+</div>
+<script id="payload" type="application/json"><!--SURVEY_DATA--></script>
+<script>
+"use strict";
+const $ = id=>document.getElementById(id);
+const {summary,cases} = JSON.parse($("payload").textContent);
+const number = n=>n.toLocaleString("en-US");
+const fmt = value=>Number.isFinite(value) ? value.toFixed(3) : "—";
+const gapKey = r=>r.tablet+"/"+r.position;
+const gapTitle = r=>r.tablet+" · "+r.label;
+const title = r=>r.id+" · "+gapTitle(r);
+const first = cases.find(r=>r.id==="BM.76162") || cases[0];
+let visible=[], current=first;
+function add(parent,tag,text,cls) {
+  const node=document.createElement(tag);
+  if (text!==undefined) node.textContent=text;
+  if (cls) node.className=cls;
+  parent.append(node);
+  return node;
+}
+function paragraph(parent,key,text) {
+  if (!text) return;
+  const p=add(parent,"p");
+  add(p,"strong",key+" · ");
+  p.append(document.createTextNode(text));
+}
+function items(parent,key,values) {
+  if (!values?.length) return;
+  add(parent,"p",key,"label");
+  const list=add(parent,"ul");
+  for (const value of values) add(list,"li",value);
+}
+function reading(parent,label,tokens,other=[]) {
+  const block=add(parent,"div",undefined,"reading");
+  add(block,"small",label);
+  if (!tokens?.length) return add(block,"p","No retained units","note");
+  const line=add(block,"div",undefined,"tokens");
+  const shared=new Set();
+  for (let i=1;i<tokens.length;i++) {
+    const a=tokens[i-1],b=tokens[i];
+    if (a && b && other.some((v,j)=>j>0 && other[j-1]===a && v===b)) {
+      shared.add(i-1);
+      shared.add(i);
+    }
+  }
+  tokens.forEach((t,i)=>add(line,shared.has(i)?"mark":"span",t||"…",t?"":"gap"));
+}
+function flank(e,side) {
+  const left=side==="left", edge=left?e.lines[0]:e.lines.at(-1), ref=e[side+"_ref"];
+  const box=add($("comparison"),"section",undefined,"flank");
+  const head=add(box,"div",undefined,"flex");
+  add(head,"b",left?"Before the gap":"After the gap");
+  add(head,"span",fmt(e[side]),"note");
+  if (ref) reading(box,"Witness · "+ref.witness,ref.tokens,edge.tokens);
+  else add(box,"p","No retained witness","note");
+  reading(box,"Fragment · "+edge.label,edge.tokens,ref?.tokens);
+}
+function evidence(row) {
+  const e=row.evidence;
+  $("routes").textContent=(row.routes || []).join(" · ");
+  $("scores").replaceChildren();
+  for (const [key,value] of [["Sign index",fmt(row.sign_score)],["Archive ATF",fmt(row.archive_score)],
+    ["Current ATF",fmt(e?.score)],["Position rank",e?.location_rank==null?"—":"#"+e.location_rank],
+    ["Model margin",fmt(e?.ml)]]) {
+    const cell=add($("scores"),"div");
+    add(cell,"dt",key);
+    add(cell,"dd",value);
+  }
+  $("comparison").replaceChildren();
+  $("interior").replaceChildren();
+  $("legend").hidden=!e;
+  if (e) {
+    flank(e,"left");
+    flank(e,"right");
+    add($("interior"),"div","Interior · Excluded from boundary similarity","label");
+    for (const line of e.lines.slice(1,-1)) reading($("interior"),line.label,line.tokens);
+  } else {
+    add($("comparison"),"p","The current structured reading supplies no comparable passage for this gap. Earlier scores cannot confirm its placement.","warning");
+  }
+  const context=$("context");
+  context.replaceChildren();
+  if (row.neighbors) paragraph(context,"Nearby readings",row.neighbors);
+  if (Number.isFinite(e?.extra)) paragraph(context,"Additional shared adjacent pairs",String(e.extra));
+  paragraph(context,"Competing evidence",row.rival);
+  if (!context.childElementCount) add(context,"p","No further comparison recorded.","note");
+}
+function catalogue(row) {
+  const root=$("record"), link=$("source");
+  root.replaceChildren();
+  link.hidden=!(typeof row.source==="string" && /^https:\/\/www\.ebl\.lmu\.de\/library\/[\w.,%+-]+$/.test(row.source));
+  if (link.hidden) link.removeAttribute("href");
+  else link.href=row.source;
+  const fields=[row.period,...(row.genres||[])].filter(Boolean);
+  if (fields.length) add(root,"p",fields.join(" · "),"note");
+  if (row.description) add(root,"p",row.description);
+  paragraph(root,"Notes",row.notes);
+  add(root,"p",[row.dimensions,row.has_photo?"Photo listed":"No photo listed"].filter(Boolean).join(" · "),"note");
+  items(root,"Edition links",row.links);
+  items(root,"Bibliographic evidence",row.citations);
+}
+function show(row) {
+  current=row;
+  const index=visible.indexOf(row);
+  $("jump").selectedIndex=index;
+  $("prev").disabled=index===0;
+  $("next").disabled=index===visible.length-1;
+  for (const [i,el] of [...$("list").children].entries()) el.setAttribute("aria-current",String(i===index));
+  const list=$("list"), button=list.children[index];
+  list.scrollTop+=button.getBoundingClientRect().top-list.getBoundingClientRect().top-list.clientHeight/2+button.offsetHeight/2;
+  $("heading").textContent=row.id;
+  const extent=row.width>1?"rows "+row.position+"–"+(row.position+row.width-1):"row "+row.position;
+  $("position").textContent="Tablet "+gapTitle(row)+" · Display "+extent;
+  $("verdict").textContent=row.verdict;
+  $("assessment").textContent=row.note;
+  evidence(row);
+  catalogue(row);
+}
+function filter() {
+  const term=$("search").value.trim().toLowerCase();
+  visible=cases.filter(row=>(!term || (row.id+" "+row.verdict).toLowerCase().includes(term))
+    && (!$("verdictFilter").value || row.verdict===$("verdictFilter").value)
+    && (!$("gap").value || gapKey(row)===$("gap").value));
+  $("count").textContent=visible.length+" of "+cases.length+" dossiers";
+  $("jump").replaceChildren(...visible.map((row,i)=>new Option(title(row),i)));
+  $("jump").disabled=$("detail").hidden=!visible.length;
+  $("empty").hidden=!!visible.length;
+  $("list").replaceChildren();
+  visible.forEach(row=>{
+    const b=add($("list"),"button"), top=add(b,"div",undefined,"flex");
+    b.onclick=()=>show(row);
+    add(top,"strong",row.id);
+    add(top,"span",gapTitle(row),"note");
+    add(b,"small",row.verdict);
+  });
+  if (visible.length) show(visible.includes(current)?current:visible[0]);
+}
+function reset() {
+  for (const id of ["search","verdictFilter","gap"]) $(id).value="";
+  current=first;
+  filter();
+}
+$("overview").textContent=number(summary.sign_records)+" sign records · "+number(summary.archive_records)+" archived transliterations · "+
+ (summary.distinct ? number(summary.selected)+" placements on "+number(summary.distinct)+" objects" : number(summary.selected)+" selected for review");
+for (const v of [...new Set(cases.map(r=>r.verdict))].sort()) $("verdictFilter").add(new Option(v,v));
+const tablets="I II III IV V VI VII VIII IX X XI XII".split(" ");
+const gaps=[...new Map(cases.map(r=>[gapKey(r),r])).values()];
+gaps.sort((a,b)=>tablets.indexOf(a.tablet)-tablets.indexOf(b.tablet) || a.position-b.position);
+for (const r of gaps) $("gap").add(new Option(gapTitle(r),gapKey(r)));
+$("prev").onclick=()=>show(visible[visible.indexOf(current)-1]);
+$("next").onclick=()=>show(visible[visible.indexOf(current)+1]);
+$("jump").onchange=()=>show(visible[$("jump").selectedIndex]);
+$("search").oninput=filter;
+$("gap").onchange=$("verdictFilter").onchange=filter;
+$("reset").onclick=$("clear").onclick=reset;
+reset();
+</script>
+</html>

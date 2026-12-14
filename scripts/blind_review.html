@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gilgamesh · Independent manuscript review</title>
+<style>
+:root{--ink:#183d3e;--muted:#586964;--rule:#d8d7c9;--paper:#f7f5ee;--clay:#9b4428;--mint:#dbece5;--white:#fffefa;--serif:Baskerville,"Iowan Old Style",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 system-ui,sans-serif}
+.wrap{max-width:850px;margin:auto;padding:0 clamp(14px,4vw,30px)}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{background:var(--ink);color:var(--white)}
+header .wrap{min-height:68px;padding-block:12px}
+h1{display:flex;align-items:center;gap:12px;font:normal 26px var(--serif);margin:0}
+button,textarea,input{font:inherit;color:inherit;accent-color:var(--ink)}
+button,textarea,.choices label{border:1px solid #a3afa9;border-radius:6px;background:var(--white);padding:9px 14px}
+button,.choices label{cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+button:enabled:hover,.choices label:hover{background:#efeee6}
+button.primary{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+button.primary:enabled:hover{background:#badacc}
+header button{font-size:14px;background:transparent;border-color:#87a19b}
+header button:enabled:hover{background:#325953}
+:focus-visible{outline:3px solid #bc771d;outline-offset:2px}
+main.wrap{padding-block:22px}
+p{margin:0 0 12px}
+small,#notice,.hint{font-size:14px;color:var(--muted)}
+#notice{color:var(--clay)}
+#notice:empty{display:none}
+.progress{margin:19px 0 12px;font-size:14px;font-variant-numeric:tabular-nums}
+progress{flex:1;min-width:65px;height:10px;accent-color:#267260}
+article{border:1px solid var(--rule);border-radius:10px;background:var(--white)}
+section,.form{padding:clamp(16px,3.5vw,28px)}
+section{border-radius:10px 10px 0 0;border-bottom:1px solid var(--rule);background:#fdfaf1}
+#position{font:600 12px system-ui;letter-spacing:1.3px;text-transform:uppercase;color:var(--muted)}
+#reading{font:normal clamp(26px,4vw,34px)/1.55 var(--serif);overflow-wrap:anywhere;margin:11px 0 0}
+fieldset{margin:0;padding:0;border:none;min-width:0}
+legend{font:normal 24px/1.25 var(--serif);padding:0}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:16px 0 9px}
+.choices label{display:flex;align-items:center;gap:10px;min-height:46px}
+.choices label:has(:checked){background:var(--mint);border-color:#267260}
+input{width:17px;height:17px;margin:0}
+textarea{display:block;width:100%;margin-top:6px;resize:vertical}
+textarea:disabled{background:var(--paper)}
+nav{margin:16px 0}
+nav .primary{background:var(--ink);color:white;border-color:var(--ink)}
+nav .primary:enabled:hover{background:#325953}
+#clear{padding:4px 0;border:none;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:530px){.choices{grid-template-columns:1fr;gap:6px}button{padding:8px 10px}nav{font-size:14px}nav .primary{flex-grow:1}legend{font-size:22px}.form .flex{gap:4px}}
+</style>
+<header><div class="wrap flex">
+<h1><svg width="31" height="31" viewBox="0 0 36 36" fill="#e5b77d" aria-hidden="true"><path d="M2 3h14l-6 7-1 21-2-21ZM16 12h17l-11 3 11 4H16l2-4ZM16 23h17l-11 3 11 4H16l2-4Z"/></svg>Manuscript review</h1>
+<div class="flex">
+<input type="file" id="file" accept=".json,application/json" hidden>
+<button id="restore">Restore JSON</button>
+<button class="primary" id="export" disabled>Export JSON</button>
+</div></div></header>
+<main class="wrap">
+<p>Assess each reading independently. Use <strong>Uncertain</strong> when the surviving evidence is inconclusive. You can skip a reading and return to it later.</p>
+<p class="hint"><strong>Export before closing.</strong> This page works offline and has no autosave. Export includes only answered readings and their notes. Restore that file to resume.</p>
+<p id="notice" role="status"></p>
+<div class="flex progress"><span id="count" aria-live="polite"></span><progress id="progress" value="0" aria-label="Readings answered"></progress></div>
+<article>
+<section>
+<div class="flex"><span id="position"></span><small>… marks a break between readings</small></div>
+<h2 id="reading" tabindex="-1" aria-labelledby="position reading"></h2>
+</section>
+<div class="form">
+<fieldset>
+<legend>Does this reading belong to Standard Babylonian Gilgamesh?</legend>
+<div class="choices">
+<label><input type="radio" name="label" value="gilgamesh" autocomplete="off">Gilgamesh</label>
+<label><input type="radio" name="label" value="other" autocomplete="off">Other work</label>
+<label><input type="radio" name="label" value="uncertain" autocomplete="off">Uncertain</label>
+</div>
+</fieldset>
+<div class="flex"><label for="note">Note or citation <small>(optional)</small></label><button id="clear" disabled>Clear answer</button></div>
+<textarea id="note" rows="2" disabled autocomplete="off" spellcheck="false"></textarea>
+</div>
+</article>
+<nav class="flex" aria-label="Readings">
+<div class="flex"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+<button class="primary" id="skip">Next unanswered</button>
+</nav>
+<small id="study"></small>
+</main>
+<script type="application/json" id="payload"><!--REVIEW_DATA--></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const {study,items} = JSON.parse($("payload").textContent);
+const ids = new Set(items.map(item => item.id));
+const choices = [...document.querySelectorAll('input[name="label"]')];
+let answers = new Map(), current = 0, dirty = false;
+$("study").textContent = "Study " + study;
+$("progress").max = items.length;
+
+function update() {
+  const answered = answers.has(items[current].id);
+  $("progress").value = answers.size;
+  $("count").textContent = answers.size + " of " + items.length + " answered";
+  $("export").disabled = !answers.size;
+  $("clear").disabled = $("note").disabled = !answered;
+  $("note").placeholder = answered ? "" : "Choose an answer to add a note.";
+  $("skip").disabled = items.length - answers.size <= (answered ? 0 : 1);
+}
+function show(index, focus = true) {
+  current = index;
+  const item = items[index], answer = answers.get(item.id);
+  $("position").textContent = "Reading " + (index + 1) + " of " + items.length;
+  $("reading").textContent = item.tokens.map(t => t || "…").join(" ");
+  for (const choice of choices) choice.checked = choice.value === answer?.label;
+  $("note").value = answer?.note ?? "";
+  $("prev").disabled = index === 0;
+  $("next").disabled = index === items.length - 1;
+  update();
+  if (focus) $("reading").focus();
+}
+function changed() {
+  dirty = true;
+  $("notice").textContent = "";
+}
+for (const choice of choices) choice.onchange = () => {
+  const id = items[current].id;
+  answers.set(id, {id, label:choice.value, note:$("note").value});
+  changed();
+  update();
+};
+$("note").oninput = () => {
+  answers.get(items[current].id).note = $("note").value;
+  changed();
+};
+$("clear").onclick = () => {
+  if ($("note").value && !confirm("Clear this answer and its note?")) return;
+  answers.delete(items[current].id);
+  changed();
+  show(current);
+};
+$("prev").onclick = () => show(current - 1);
+$("next").onclick = () => show(current + 1);
+$("skip").onclick = () => {
+  for (let offset = 1; offset < items.length; offset++) {
+    const i = (current + offset) % items.length;
+    if (!answers.has(items[i].id)) return show(i);
+  }
+};
+$("export").onclick = () => {
+  const reviews = items.map(item => answers.get(item.id)).filter(Boolean);
+  const file = new Blob([JSON.stringify({study,reviews}, null, 2)], {type:"application/json"});
+  const link = document.createElement("a");
+  link.download = "reviews-" + study + ".json";
+  link.href = URL.createObjectURL(file);
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+  dirty = false;
+  $("notice").textContent = "Download requested. Check the file before closing.";
+};
+function validate(data) {
+  if (data?.study !== study) throw Error("Choose a file from this study.");
+  if (!Array.isArray(data.reviews) || !data.reviews.length) throw Error("No reviews found.");
+  const incoming = new Map();
+  for (const row of data.reviews) {
+    if (!ids.has(row?.id)) throw Error("Unknown reading ID.");
+    const {id,label,note} = row;
+    if (incoming.has(id)) throw Error("Duplicate reading ID.");
+    if (!choices.some(c => c.value === label) || typeof note !== "string") {
+      throw Error("Invalid answer or note.");
+    }
+    incoming.set(id, {id,label,note});
+  }
+  return incoming;
+}
+$("restore").onclick = () => $("file").click();
+$("file").onchange = async () => {
+  const file = $("file").files[0];
+  if (!file) return;
+  $("file").value = "";
+  try {
+    const incoming = validate(JSON.parse(await file.text()));
+    if (answers.size && !confirm("Replace all current answers and notes with the selected file?")) return;
+    answers = incoming;
+    dirty = false;
+    show(Math.max(0, items.findIndex(item => !answers.has(item.id))), false);
+    $("notice").textContent = "Restored " + answers.size + " answers.";
+  } catch (error) {
+    $("notice").textContent = "Could not restore. " + (error instanceof SyntaxError ? "Invalid JSON." : error.message);
+  }
+};
+window.addEventListener("beforeunload", e => {
+  if (dirty && answers.size) { e.preventDefault(); e.returnValue = true; }
+});
+show(0, false);
+</script>
+</html>

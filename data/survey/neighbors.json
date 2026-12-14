@@ -1,0 +1,1548 @@
+{
+  "summary": {
+    "counts": {
+      "archive": {
+        "reversed": 9,
+        "forward": 18
+      },
+      "signs": {
+        "reversed": 714,
+        "forward": 709
+      }
+    },
+    "selected": 27,
+    "overlap": [
+      "IM.77001"
+    ],
+    "a_na": 279,
+    "readings": 4615,
+    "recall": {
+      "overall": {
+        "trials": 916,
+        "original_true_flags": 215,
+        "extra_text": 207,
+        "aligned_reference": 206,
+        "any_shared_pair": 188,
+        "confirmed": 184,
+        "confirmed_both_sides": 80,
+        "lost": 31,
+        "fraction_retained": 0.8558139534883721
+      },
+      "by_width": {
+        "1": {
+          "trials": 541,
+          "original_true_flags": 124,
+          "extra_text": 119,
+          "aligned_reference": 119,
+          "any_shared_pair": 109,
+          "confirmed": 108,
+          "confirmed_both_sides": 48,
+          "lost": 16,
+          "fraction_retained": 0.8709677419354839
+        },
+        "2": {
+          "trials": 375,
+          "original_true_flags": 91,
+          "extra_text": 88,
+          "aligned_reference": 87,
+          "any_shared_pair": 79,
+          "confirmed": 76,
+          "confirmed_both_sides": 32,
+          "lost": 15,
+          "fraction_retained": 0.8351648351648352
+        }
+      }
+    },
+    "nulls": {
+      "trials": 916,
+      "cases": [
+        {
+          "mode": "empty",
+          "tablet": "VII",
+          "position": 169,
+          "width": 1,
+          "source": "cuth",
+          "witness": "1881,0204.219",
+          "first": 129,
+          "extra_text": 2,
+          "aligned_reference": 2,
+          "confirmed": true
+        },
+        {
+          "mode": "false",
+          "tablet": "XI",
+          "position": 106,
+          "width": 1,
+          "source": "anzu",
+          "witness": "YBC.9842",
+          "first": 18,
+          "extra_text": 2,
+          "aligned_reference": 2,
+          "confirmed": false
+        },
+        {
+          "mode": "empty",
+          "tablet": "XI",
+          "position": 106,
+          "width": 1,
+          "source": "anzu",
+          "witness": "YBC.9842",
+          "first": 18,
+          "extra_text": 2,
+          "aligned_reference": 2,
+          "confirmed": false
+        },
+        {
+          "mode": "empty",
+          "tablet": "VI",
+          "position": 70,
+          "width": 2,
+          "source": "etana",
+          "witness": "K.8572",
+          "first": 115,
+          "extra_text": 2,
+          "aligned_reference": 2,
+          "confirmed": false
+        },
+        {
+          "mode": "empty",
+          "tablet": "X",
+          "position": 316,
+          "width": 1,
+          "source": "ishtar",
+          "witness": "K.7600",
+          "first": 116,
+          "extra_text": 2,
+          "aligned_reference": 2,
+          "confirmed": false
+        },
+        {
+          "mode": "empty",
+          "tablet": "VII",
+          "position": 177,
+          "width": 2,
+          "source": "etana",
+          "witness": "K.8572",
+          "first": 13,
+          "extra_text": 1,
+          "aligned_reference": 1,
+          "confirmed": false
+        }
+      ],
+      "false_flags_before": 1,
+      "false_flags_after": 0,
+      "empty_flags_before": 5,
+      "empty_flags_after": 1
+    }
+  },
+  "cases": [
+    {
+      "id": "BM.47442",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival / Legal / Sale",
+        "Canonical / Historiography"
+      ],
+      "description": "Copy of a broken (ḫe-pí) contract for the sale of land in Babylon; finger-nail marks; the original contract was dated 1/11/8 Nabopolassar.",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/BM.47442",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Competing attribution",
+      "note": "The catalogue describes a copy of a land-sale contract from Babylon. The shared expressions are ki-ma, ki-i and a-na. Their occurrence does not displace that evidence.",
+      "neighbors": "reverse 17 vs display row 77 · a-na",
+      "rival": "Best rival in normalized signs · L/1/9, K.8572 (0.077). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Discussion · Leichty, Finkel, Walker · Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V · 660"
+      ],
+      "evidence": {
+        "id": "BM.47442",
+        "lines": [
+          {
+            "label": "reverse 14",
+            "tokens": [
+              "gi",
+              "bi",
+              "ki",
+              "ma",
+              "",
+              "KIŠIB",
+              "šu₂"
+            ]
+          },
+          {
+            "label": "reverse 15",
+            "tokens": [
+              "pu",
+              "ut",
+              "mu",
+              "ṣe",
+              "e",
+              "",
+              "SUM",
+              "na",
+              "ŠEŠ",
+              "NA",
+              "šu₂"
+            ]
+          },
+          {
+            "label": "reverse 16",
+            "tokens": [
+              "ki",
+              "i",
+              "",
+              "KIŠIB",
+              "šu₂",
+              "KU₃",
+              "",
+              "BABBAR",
+              "ŠAM₂",
+              "mu",
+              "ṣu",
+              "u₂"
+            ]
+          }
+        ],
+        "score": 0.184506241606,
+        "eligible": true,
+        "flag": false,
+        "left": 0.17021277,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "K.3375",
+          "tokens": [
+            "ki",
+            "ma",
+            "A",
+            "MEŠ",
+            "ID₂",
+            "ma"
+          ]
+        },
+        "right": 0.2,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8517",
+          "tokens": [
+            "ki",
+            "i"
+          ]
+        },
+        "outer": [
+          {
+            "label": "reverse 17",
+            "position": 77,
+            "pairs": [
+              [
+                "a",
+                "na"
+              ]
+            ]
+          }
+        ],
+        "extra": 1,
+        "ml": null,
+        "location_rank": 1
+      },
+      "sign_score": 0.115784061467,
+      "archive_score": null
+    },
+    {
+      "id": "IM.77096",
+      "period": "Early Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 4.8 · Length 10.0 · Thickness 3.6",
+      "source": "https://www.ebl.lmu.de/library/IM.77096",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Competing attribution",
+      "note": "An archival letter, edited in the Nippur governor’s archive, no. 92. The shared expressions are um-ma, ki-i and a-na. These short pairs do not establish a Gilgamesh passage.",
+      "neighbors": "15 vs display row 77 · a-na",
+      "rival": "Best rival in normalized signs · L/1/5, BM.36197 (0.161). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Cole · Nippur IV. The Early Neo-Babylonian Governor’s Archive From Nippur · no. 92"
+      ],
+      "evidence": {
+        "id": "IM.77096",
+        "lines": [
+          {
+            "label": "12",
+            "tokens": [
+              "um",
+              "ma",
+              "kur",
+              "ban",
+              "nu"
+            ]
+          },
+          {
+            "label": "13",
+            "tokens": [
+              "ši",
+              "i",
+              "hu",
+              "ma",
+              "aʾ",
+              "da"
+            ]
+          },
+          {
+            "label": "14",
+            "tokens": [
+              "ki",
+              "i",
+              "la",
+              "pa",
+              "aš₂",
+              "ra"
+            ]
+          }
+        ],
+        "score": 0.239045721867,
+        "eligible": true,
+        "flag": false,
+        "left": 0.22857143,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.35380",
+          "tokens": [
+            "um",
+            "ma",
+            "",
+            "ma",
+            "aṭ",
+            "hu"
+          ]
+        },
+        "right": 0.25,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8517",
+          "tokens": [
+            "ki",
+            "i"
+          ]
+        },
+        "outer": [
+          {
+            "label": "15",
+            "position": 77,
+            "pairs": [
+              [
+                "a",
+                "na"
+              ]
+            ]
+          }
+        ],
+        "extra": 1,
+        "ml": null,
+        "location_rank": 1
+      },
+      "sign_score": 0.239045721867,
+      "archive_score": null
+    },
+    {
+      "id": "BM.13279",
+      "period": "Middle Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "Clay tablet. Letter from Nin-nu-ú-a to Ba-na-a-a-a.",
+      "notes": "",
+      "dimensions": "Width 3.8 · Length 5.7",
+      "source": "https://www.ebl.lmu.de/library/BM.13279",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/5, BM.36197 (0.164). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Sassmannshausen · Beiträge zur Verwaltung und Gesellschaft Babyloniens in der Kassitenzeit · 28 fn. 418",
+        "Discussion · Figulla · Catalogue of the Babylonian Tablets in the British Museum. Volume I"
+      ],
+      "evidence": null,
+      "sign_score": 0.206284249252,
+      "archive_score": null
+    },
+    {
+      "id": "BM.134608",
+      "period": "None",
+      "genres": [
+        "Monumental"
+      ],
+      "description": "Part of a clay prism, 14 lines of inscription, Neo-Assyrian.",
+      "notes": "cf. VAB VII 218-20 ?, Ashurbanipal p. 50?",
+      "dimensions": "Width 5.4 · Length 5.4",
+      "source": "https://www.ebl.lmu.de/library/BM.134608",
+      "has_photo": true,
+      "tablet": "VIII",
+      "label": "144",
+      "position": 140,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/3/9, K.225 (0.158). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Novotny, Jeffers · The Royal Inscriptions of Ashurbanipal (668–631 BC), Aššur-etel-ilāni (630–627 BC), and Sîn-šarra-iškun (626–612 BC), Kings of Assyria. Part 1 · Ashurbanipal 011 (Prism A) ex. 161",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "evidence": null,
+      "sign_score": 0.166666666667,
+      "archive_score": null
+    },
+    {
+      "id": "BM.34757",
+      "period": "Hellenistic",
+      "genres": [
+        "Canonical / Technical / Astronomy"
+      ],
+      "description": "Astronomical procedure text for Jupiter; mathematical rules for the area of a trapezoid. ACT 817; LBAT 151; Ossendrijver, BMAPT, no. 38;…",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/BM.34757",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/3/12, BM.75974 (0.115). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Ossendrijver · Babylonian Mathematical Astronomy: Procedure Texts · 300-303",
+        "Edition · Neugebauer · Astronomical Cuneiform Texts. Babylonian Ephemerides of the Seleucid Period for the Motion of the Sun, the Moon, and the Planets I–III · 429-431 no. 817",
+        "Discussion · Leichty, Finkel, Walker · Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V · 262"
+      ],
+      "evidence": null,
+      "sign_score": 0.159061128997,
+      "archive_score": null
+    },
+    {
+      "id": "BM.42283",
+      "period": "Late Babylonian",
+      "genres": [
+        "Canonical / Magic / Exorcistic / Saĝba"
+      ],
+      "description": "Bilingual incantation; dupl. CT 17, 35.",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/BM.42283",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/3, IM.132512 (0.096). This is a screening comparison only.",
+      "links": [
+        "Mag/3/10"
+      ],
+      "citations": [
+        "Discussion · Leichty, Finkel, Walker · Catalogue of the Babylonian Tablets in the British Museum. Volumes IV-V · 507"
+      ],
+      "evidence": null,
+      "sign_score": 0.135823625298,
+      "archive_score": null
+    },
+    {
+      "id": "BM.72232",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Canonical / Magic / Varia / Namburbi"
+      ],
+      "description": "Clay tablet; fragment; bilingual literary; Late Babylonian.",
+      "notes": "Mayer, UFBG 423, (Shamash, Marduk 2), Maul Zukunftsbewaltigung 410f.…",
+      "dimensions": "Width 5.3975 · Length 2.54",
+      "source": "https://www.ebl.lmu.de/library/BM.72232",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "286",
+      "position": 287,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/9, 1879,0708.43 (0.175). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Maul · Zukunftsbewältigung. Eine Untersuchung altorientalischen Denkens anhand der babylonisch-assyrischen Löserituale (Namburbi) · 409-414",
+        "Discussion · George, Bongenaar · Tablets from Sippar: Supplementary bibliography etc. for Leichty, Catalogues VI-VIII, up to the end of 2000 · 115",
+        "Discussion · Geller · Review of Leichty, Catalogue of the Babylonian tablets in the British Museum. Vol. VI–VIII · 123"
+      ],
+      "evidence": null,
+      "sign_score": 0.107506543744,
+      "archive_score": null
+    },
+    {
+      "id": "CBS.11321",
+      "period": "Old Babylonian",
+      "genres": [
+        "Canonical / Literature / Lamentations"
+      ],
+      "description": "Harper: Ni.36-2-16-89; (i)17x(ii)14x(iii)3x(iv)3 lines",
+      "notes": "probably (+) N.4204 [JLP]",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/CBS.11321",
+      "has_photo": false,
+      "tablet": "II",
+      "label": "251",
+      "position": 140,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · D/1/4, K.11053 (0.109). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Tinney · The Nippur Lament. Royal Rhetoric and Divine Legitimation in the Reign of Išme-Dagan of Isin (1953-1935 B.C.) · 142",
+        "Discussion · Clayden · The Archaeology of the Nippur Archive · 69 no. 615",
+        "Discussion · Clayden · The Archaeology of the Nippur Archive · 69 no. 623 \\[CBS.11329\\]"
+      ],
+      "evidence": null,
+      "sign_score": 0.114302510991,
+      "archive_score": null
+    },
+    {
+      "id": "IM.49238",
+      "period": "Old Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/IM.49238",
+      "has_photo": false,
+      "tablet": "X",
+      "label": "202",
+      "position": 202,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "archive"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "",
+      "links": [],
+      "citations": [
+        "Edition · Boer · The Ikūn-pîša Letter Archive from Tell ed-Dēr · 45–47 no. 3"
+      ],
+      "evidence": null,
+      "sign_score": null,
+      "archive_score": 0.136857151847
+    },
+    {
+      "id": "IM.77001",
+      "period": "Hellenistic",
+      "genres": [
+        "Canonical / Magic / Exorcistic / Udugḫul"
+      ],
+      "description": "udug-hul-a-meš",
+      "notes": "Duplikat zu CT 16, 42-48",
+      "dimensions": "Width 15.3 · Length 10.1",
+      "source": "https://www.ebl.lmu.de/library/IM.77001",
+      "has_photo": false,
+      "tablet": "II",
+      "label": "251",
+      "position": 140,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "archive"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "",
+      "links": [],
+      "citations": [
+        "Edition · Weiher · Spätbabylonische Texte aus Uruk. Teil II · no. 1",
+        "Edition · Geller · Healing Magic and Evil Demons. Canonical Udug-ḫul Incantations · 434-498",
+        "Discussion · Oelsner · Materialien zur babylonischen Gesellschaft und Kultur in hellenistischer Zeit · 172"
+      ],
+      "evidence": null,
+      "sign_score": null,
+      "archive_score": 0.131231034385
+    },
+    {
+      "id": "IM.77081",
+      "period": "Early Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 3.8 · Length 7.2 · Thickness 2.7",
+      "source": "https://www.ebl.lmu.de/library/IM.77081",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "No distinct third line",
+      "note": "The two boundaries match, but the next row adds no distinct adjacent pair after removing restorations and respecting breaks.",
+      "neighbors": "No additional pair under the immediate-neighbor rule.",
+      "rival": "Best rival in normalized signs · L/1/6, VAT.1611 (0.175). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Cole · Nippur IV. The Early Neo-Babylonian Governor’s Archive From Nippur · no. 46",
+        "Edition · Cole · Nippur in Late Assyrian Times. c. 755-612 BC · 96"
+      ],
+      "evidence": {
+        "id": "IM.77081",
+        "lines": [
+          {
+            "label": "8",
+            "tokens": [
+              "al",
+              "tap",
+              "ra",
+              "um",
+              "ma"
+            ]
+          },
+          {
+            "label": "9",
+            "tokens": [
+              "al",
+              "ka",
+              "a",
+              "ma",
+              "a",
+              "mur"
+            ]
+          },
+          {
+            "label": "10",
+            "tokens": [
+              "ki",
+              "i",
+              "ina",
+              "",
+              "la",
+              "he",
+              "e"
+            ]
+          }
+        ],
+        "score": 0.276026223737,
+        "eligible": true,
+        "flag": false,
+        "left": 0.22857143,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.35380",
+          "tokens": [
+            "um",
+            "ma",
+            "",
+            "ma",
+            "aṭ",
+            "hu"
+          ]
+        },
+        "right": 0.33333333,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8517",
+          "tokens": [
+            "ki",
+            "i"
+          ]
+        },
+        "outer": [],
+        "extra": 0,
+        "ml": null,
+        "location_rank": 1
+      },
+      "sign_score": 0.203858876575,
+      "archive_score": null
+    },
+    {
+      "id": "IM.77086",
+      "period": "Early Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 4.8 · Length 9.8 · Thickness 3.4",
+      "source": "https://www.ebl.lmu.de/library/IM.77086",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "No distinct third line",
+      "note": "The two boundaries match, but the next row adds no distinct adjacent pair after removing restorations and respecting breaks.",
+      "neighbors": "No additional pair under the immediate-neighbor rule.",
+      "rival": "Best rival in normalized signs · L/1/5, SU-1951.122 (0.160). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Cole · Nippur IV. The Early Neo-Babylonian Governor’s Archive From Nippur · no. 38",
+        "Edition · Cole · Nippur in Late Assyrian Times. c. 755-612 BC · 94-95"
+      ],
+      "evidence": {
+        "id": "IM.77086",
+        "lines": [
+          {
+            "label": "12",
+            "tokens": [
+              "šak",
+              "na",
+              "at",
+              "um",
+              "ma",
+              "",
+              "i"
+            ]
+          },
+          {
+            "label": "13",
+            "tokens": [
+              "AMAR",
+              "",
+              "UTU",
+              "LUGAL",
+              "a",
+              "ni",
+              "it",
+              "tal",
+              "ka"
+            ]
+          },
+          {
+            "label": "14",
+            "tokens": [
+              "ki",
+              "i",
+              "ha",
+              "du",
+              "u₂",
+              "a",
+              "na",
+              "KA₂",
+              "",
+              "DINGIR",
+              "",
+              "RA"
+            ]
+          }
+        ],
+        "score": 0.196589274873,
+        "eligible": true,
+        "flag": false,
+        "left": 0.22222222,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.35380",
+          "tokens": [
+            "um",
+            "ma",
+            "",
+            "ma",
+            "aṭ",
+            "hu"
+          ]
+        },
+        "right": 0.17391304,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8517",
+          "tokens": [
+            "ki",
+            "i"
+          ]
+        },
+        "outer": [],
+        "extra": 0,
+        "ml": null,
+        "location_rank": 1
+      },
+      "sign_score": 0.167044102333,
+      "archive_score": null
+    },
+    {
+      "id": "IM.77107",
+      "period": "Early Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 4.3 · Length 8.4 · Thickness 2.6",
+      "source": "https://www.ebl.lmu.de/library/IM.77107",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "No distinct third line",
+      "note": "The two boundaries match, but the next row adds no distinct adjacent pair after removing restorations and respecting breaks.",
+      "neighbors": "No additional pair under the immediate-neighbor rule.",
+      "rival": "Best rival in normalized signs · L/2/5, IM.77087 (0.130). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Cole · Nippur IV. The Early Neo-Babylonian Governor’s Archive From Nippur · no. 1",
+        "Edition · Dietrich · ZI-tim / ZImeš = napultu “Landbewohner, Landarbeiter”. Eine Studie über die südbabylonische Gesellschaft im 8. und 7. Jahrhundert v.Chr. · 19-24",
+        "Edition · Cole · Nippur in Late Assyrian Times. c. 755-612 BC · 84-85"
+      ],
+      "evidence": {
+        "id": "IM.77107",
+        "lines": [
+          {
+            "label": "obverse 16",
+            "tokens": [
+              "um",
+              "ma",
+              "ŠEŠ",
+              "MEŠ",
+              "u₂",
+              "nu",
+              "a",
+              "šar"
+            ]
+          },
+          {
+            "label": "obverse 17",
+            "tokens": [
+              "il",
+              "li",
+              "ku",
+              "ul",
+              "iš",
+              "lim",
+              "aš₂",
+              "šu₂",
+              "nu",
+              "tu"
+            ]
+          },
+          {
+            "label": "obverse 18",
+            "tokens": [
+              "en",
+              "na",
+              "ki",
+              "i",
+              "ŠUK",
+              "HI",
+              "",
+              "A",
+              "ina",
+              "E₂"
+            ]
+          }
+        ],
+        "score": 0.16956156136,
+        "eligible": true,
+        "flag": false,
+        "left": 0.1509434,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.35380",
+          "tokens": [
+            "um",
+            "ma",
+            "",
+            "ma",
+            "aṭ",
+            "hu"
+          ]
+        },
+        "right": 0.19047619,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8517",
+          "tokens": [
+            "ki",
+            "i"
+          ]
+        },
+        "outer": [],
+        "extra": 0,
+        "ml": null,
+        "location_rank": 1
+      },
+      "sign_score": 0.155405737977,
+      "archive_score": null
+    },
+    {
+      "id": "IM.77123",
+      "period": "Early Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 4.0 · Length 5.6 · Thickness 1.8",
+      "source": "https://www.ebl.lmu.de/library/IM.77123",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "No distinct third line",
+      "note": "The two boundaries match, but the next row adds no distinct adjacent pair after removing restorations and respecting breaks.",
+      "neighbors": "No additional pair under the immediate-neighbor rule.",
+      "rival": "Best rival in normalized signs · L/1/5, BM.36197 (0.151). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Cole · Nippur IV. The Early Neo-Babylonian Governor’s Archive From Nippur · no. 59",
+        "Edition · Cole · Nippur in Late Assyrian Times. c. 755-612 BC · 100"
+      ],
+      "evidence": {
+        "id": "IM.77123",
+        "lines": [
+          {
+            "label": "6",
+            "tokens": [
+              "um",
+              "ma",
+              "ANŠE",
+              "",
+              "KUNGA"
+            ]
+          },
+          {
+            "label": "7",
+            "tokens": [
+              "šup",
+              "ra",
+              "a",
+              "du",
+              "u₂"
+            ]
+          },
+          {
+            "label": "8",
+            "tokens": [
+              "ANŠE",
+              "",
+              "KUNGA",
+              "ša₂",
+              "a",
+              "ki",
+              "i"
+            ]
+          }
+        ],
+        "score": 0.314269680527,
+        "eligible": true,
+        "flag": false,
+        "left": 0.33333333,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.35380",
+          "tokens": [
+            "um",
+            "ma",
+            "",
+            "ma",
+            "aṭ",
+            "hu"
+          ]
+        },
+        "right": 0.2962963,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.8517",
+          "tokens": [
+            "ki",
+            "i"
+          ]
+        },
+        "outer": [],
+        "extra": 0,
+        "ml": null,
+        "location_rank": 1
+      },
+      "sign_score": 0.219363398843,
+      "archive_score": null
+    },
+    {
+      "id": "IM.77166",
+      "period": "Early Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 3.6 · Length 5.5 · Thickness 1.8",
+      "source": "https://www.ebl.lmu.de/library/IM.77166",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "No distinct third line",
+      "note": "The two boundaries match, but the next row adds no distinct adjacent pair after removing restorations and respecting breaks.",
+      "neighbors": "No additional pair under the immediate-neighbor rule.",
+      "rival": "Best rival in normalized signs · Mag/2/13, BM.57532 (0.156). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Cole · Nippur IV. The Early Neo-Babylonian Governor’s Archive From Nippur · no. 99"
+      ],
+      "evidence": {
+        "id": "IM.77166",
+        "lines": [
+          {
+            "label": "4",
+            "tokens": [
+              "i",
+              "aš₂",
+              "mu",
+              "u₂",
+              "um",
+              "ma"
+            ]
+          },
+          {
+            "label": "5",
+            "tokens": [
+              "ri",
+              "mu",
+              "tu",
+              "u₃"
+            ]
+          },
+          {
+            "label": "6",
+            "tokens": [
+              "a",
+              "tim",
+              "ma",
+              "aʾ"
+            ]
+          }
+        ],
+        "score": 0.190088649504,
+        "eligible": true,
+        "flag": false,
+        "left": 0.19512195,
+        "left_bigram": true,
+        "left_ref": {
+          "witness": "BM.35380",
+          "tokens": [
+            "um",
+            "ma",
+            "",
+            "ma",
+            "aṭ",
+            "hu"
+          ]
+        },
+        "right": 0.18518519,
+        "right_bigram": true,
+        "right_ref": {
+          "witness": "K.3375",
+          "tokens": [
+            "ki",
+            "ma",
+            "u₄",
+            "mi",
+            "a",
+            "ki",
+            "tim",
+            "ma"
+          ]
+        },
+        "outer": [],
+        "extra": 0,
+        "ml": null,
+        "location_rank": 1
+      },
+      "sign_score": 0.168430384213,
+      "archive_score": null
+    },
+    {
+      "id": "IM.77200",
+      "period": "Early Neo-Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "",
+      "notes": "",
+      "dimensions": "Width 3.6 · Length 5.4 · Thickness 2.2",
+      "source": "https://www.ebl.lmu.de/library/IM.77200",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/5, BM.36197 (0.127). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Cole · Nippur IV. The Early Neo-Babylonian Governor’s Archive From Nippur · no. 105"
+      ],
+      "evidence": null,
+      "sign_score": 0.170405729137,
+      "archive_score": null
+    },
+    {
+      "id": "K.3177",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Magic / Varia / Diĝiršadiba"
+      ],
+      "description": "Fragment of a clay tablet, 15 + 11 lines of inscription. Neo-Assyrian.",
+      "notes": "+K.8367+, +K.16423, +K.17688, (+)K.7268+ [ZsF], all included here…",
+      "dimensions": "Width 6.03 · Length 6.98 · Thickness 2.54",
+      "source": "https://www.ebl.lmu.de/library/K.3177",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/2, IM.unn.7 (0.115). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Lambert · Dingir.šà.dib.ba incantations · 267-322",
+        "Edition · Jaques · Mon dieu qu’ai-je fait? Les diĝir-šà-dab(₅)-ba et la piété privée en Mésopotamie · 65-94, 270-271",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "evidence": null,
+      "sign_score": 0.117588947158,
+      "archive_score": null
+    },
+    {
+      "id": "MLC.2120",
+      "period": "Hellenistic",
+      "genres": [
+        "Archival"
+      ],
+      "description": "Tablet. Sale of real estate. Hellenistic. Clay. Witnessed.",
+      "notes": "",
+      "dimensions": "Width 9.6 · Length 8.7 · Thickness 3.4",
+      "source": "https://www.ebl.lmu.de/library/MLC.2120",
+      "has_photo": false,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · Mag/3/10, IM.124537 (0.090). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Wallenfels · Uruk: Hellenistic seal impressions in the Yale Babylonian Collection · 139b no. 1076",
+        "Edition · Wallenfels · Uruk: Hellenistic seal impressions in the Yale Babylonian Collection · 139b no. 1077",
+        "Edition · Wallenfels · Uruk: Hellenistic seal impressions in the Yale Babylonian Collection · 139b no. 1078"
+      ],
+      "evidence": null,
+      "sign_score": 0.093187195794,
+      "archive_score": null
+    },
+    {
+      "id": "MLC.2178",
+      "period": "Hellenistic",
+      "genres": [
+        "Archival"
+      ],
+      "description": "Tablet. Sale of real estate in emihallake district. Hellenistic. Clay. Witnessed.",
+      "notes": "",
+      "dimensions": "Width 10.0 · Length 9.0 · Thickness 3.6",
+      "source": "https://www.ebl.lmu.de/library/MLC.2178",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · Mag/3/10, IM.124537 (0.095). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Wallenfels · Uruk: Hellenistic seal impressions in the Yale Babylonian Collection · 139b no. 1076",
+        "Edition · Wallenfels · Uruk: Hellenistic seal impressions in the Yale Babylonian Collection · 139b no. 1077",
+        "Edition · Wallenfels · Uruk: Hellenistic seal impressions in the Yale Babylonian Collection · 139b no. 1078"
+      ],
+      "evidence": null,
+      "sign_score": 0.096248919086,
+      "archive_score": null
+    },
+    {
+      "id": "NBC.4017",
+      "period": "Old Assyrian",
+      "genres": [
+        "Archival"
+      ],
+      "description": "Tablet. Letter concerning settlement of business debts. Old Assyrian. Clay.",
+      "notes": "",
+      "dimensions": "Width 5.7 · Length 7.7 · Thickness 2.3",
+      "source": "https://www.ebl.lmu.de/library/NBC.4017",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/3/7, BM.34655 (0.138). This is a screening comparison only.",
+      "links": [],
+      "citations": [],
+      "evidence": null,
+      "sign_score": 0.165107044704,
+      "archive_score": null
+    },
+    {
+      "id": "NBC.6153",
+      "period": "Early Persian",
+      "genres": [
+        "Archival"
+      ],
+      "description": "Tablet. Sale of land in Sippar. Early Achaemenid. Clay. Witnessed; fingernail impressions on LeE and RE.",
+      "notes": "o 21: The name of Remut-Bel's father is difficult to read.",
+      "dimensions": "Width 6.2 · Length 9.6 · Thickness 2.6",
+      "source": "https://www.ebl.lmu.de/library/NBC.6153",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/12, SU-1951.67.A (0.093). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Discussion · Waerzeggers · Marduk-rēmanni. Local Networks and Imperial Politics in Achaemenid Babylonia · 91"
+      ],
+      "evidence": null,
+      "sign_score": 0.126289205071,
+      "archive_score": null
+    },
+    {
+      "id": "ND.5432",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Lexicography / Thematic Word Lists / Ura"
+      ],
+      "description": "ur₅-ra = hubullu II",
+      "notes": "",
+      "dimensions": "Width 4.7 · Length 8.3",
+      "source": "https://www.ebl.lmu.de/library/ND.5432",
+      "has_photo": true,
+      "tablet": "II",
+      "label": "251",
+      "position": 140,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "",
+      "links": [],
+      "citations": [
+        "Discussion · Wiseman, Black · Literary Texts From the Temple of Nabû · no. 212"
+      ],
+      "evidence": null,
+      "sign_score": 0.114707866935,
+      "archive_score": null
+    },
+    {
+      "id": "Sm.824",
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Literature / Hymns / Divine",
+        "Canonical / Magic / Varia / Namburbi"
+      ],
+      "description": "Fragment of a clay tablet, 15 lines of inscription, Neo-Assyrian. Right half, lower portion, part of a prayer.",
+      "notes": "",
+      "dimensions": "Width 5.71 · Length 7.62",
+      "source": "https://www.ebl.lmu.de/library/Sm.824",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "286",
+      "position": 287,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/9, 1879,0708.43 (0.173). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Maul · Zukunftsbewältigung. Eine Untersuchung altorientalischen Denkens anhand der babylonisch-assyrischen Löserituale (Namburbi) · 409-414",
+        "Discussion · Maul, Strauß · Ritualbeschreibungen und Gebete I. Mit Beiträgen von Daniel Schwemer · 32",
+        "Discussion · Borger · Katalog der Kuyunjik-Sammlung"
+      ],
+      "evidence": null,
+      "sign_score": 0.107012258166,
+      "archive_score": null
+    },
+    {
+      "id": "YBC.3821",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival"
+      ],
+      "description": "Tablet. Promise to take purgatory oath. Neo-Babylonian. Clay. Witnessed.",
+      "notes": "",
+      "dimensions": "Width 5.4 · Length 4.2 · Thickness 1.8",
+      "source": "https://www.ebl.lmu.de/library/YBC.3821",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/5, VAT.9162 (0.134). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Discussion · Everling · Materials for the Study of First Millennium B.C. Babylonian Texts. Volume 1. Chronological List of Babylonian Texts from the First Millennium B.C. Babylonia"
+      ],
+      "evidence": null,
+      "sign_score": 0.155936235117,
+      "archive_score": null
+    },
+    {
+      "id": "YBC.3855",
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival"
+      ],
+      "description": "Tablet. Provisions to convict man when someone testifies against him (indictment). Neo-Babylonian. Clay. Witnessed.",
+      "notes": "",
+      "dimensions": "Width 5.7 · Length 4.2 · Thickness 1.9",
+      "source": "https://www.ebl.lmu.de/library/YBC.3855",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · Mag/1/1, K.2391 (0.144). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Discussion · Everling · Materials for the Study of First Millennium B.C. Babylonian Texts. Volume 1. Chronological List of Babylonian Texts from the First Millennium B.C. Babylonia"
+      ],
+      "evidence": null,
+      "sign_score": 0.190577051585,
+      "archive_score": null
+    },
+    {
+      "id": "YBC.4188",
+      "period": "Early Persian",
+      "genres": [
+        "Archival"
+      ],
+      "description": "Tablet. Report of court trial listing PN's various offences. Early Achaemenid. Clay. Witnessed.",
+      "notes": "",
+      "dimensions": "Width 11.7 · Length 18.9 · Thickness 3.2",
+      "source": "https://www.ebl.lmu.de/library/YBC.4188",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/1/9, K.2606 (0.103). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Discussion · Everling · Materials for the Study of First Millennium B.C. Babylonian Texts. Volume 1. Chronological List of Babylonian Texts from the First Millennium B.C. Babylonia"
+      ],
+      "evidence": null,
+      "sign_score": 0.113902477768,
+      "archive_score": null
+    },
+    {
+      "id": "YBC.4578",
+      "period": "Old Babylonian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "Tablet. Letter-prayer. Old Babylonian. Clay.",
+      "notes": "Translation: http://akkpm.org/P305815.html",
+      "dimensions": "Width 5.0 · Length 8.2 · Thickness 2.8",
+      "source": "https://www.ebl.lmu.de/library/YBC.4578",
+      "has_photo": true,
+      "tablet": "XI",
+      "label": "74a",
+      "position": 75,
+      "width": 1,
+      "routes": [
+        "Outer-line check",
+        "signs"
+      ],
+      "verdict": "Boundary check failed",
+      "note": "The current numbered readings do not reproduce both edges in a qualifying continuous passage.",
+      "neighbors": "No qualifying central window for the third-line test.",
+      "rival": "Best rival in normalized signs · L/2/3, K.13770 (0.154). This is a screening comparison only.",
+      "links": [],
+      "citations": [
+        "Edition · Stol · Letters from Yale · no. 141",
+        "Edition · Driver · Letters of the First Babylonian Dynasty · 69"
+      ],
+      "evidence": null,
+      "sign_score": 0.1706971855,
+      "archive_score": null
+    }
+  ],
+  "hashes": {
+    "IM.49238": "0a1ae4bc685a96420e62823c314c997da6d683fe73d9f6e647a1479926944192",
+    "IM.77001": "d2cb47be45bb68cc0e6f880e424aa2236f73ac51c2e3e55933c9dfe5a7041b4c",
+    "IM.77096": "6352596ea776d1a1ea4a775803f9b6b377bbdc5a4a24002f9330e374530c35ab",
+    "IM.77123": "742c1485e90817da9dd2f5a103814a3bc16398e254bdd82ebb1da19e0521400d",
+    "BM.13279": "614d80600ade2b4fcebf4bc26e9bbb87e788efbcde7e048e16b186b9b3c5b7e1",
+    "IM.77081": "9b5825497f08556c07ee8278a33b32a66d209337974571145211688bcbb771c8",
+    "YBC.3855": "95a4573e580837d05e30779cc35460a01509493e43abe40e1539d6eeb4874431",
+    "YBC.4578": "802f47ef67a059fe556d0baf243f90c9e8db9cc7a6b9dffb02c8d80c49a99550",
+    "IM.77200": "0514e98dfcdfb3a6c0124d0505f193030f1b334ae9eac688eb83d9d7eeee62aa",
+    "IM.77166": "c21439e366194f48e63bb1d7a1395b753a0b5c1e197c9dcd66c07acc52e9dda3",
+    "IM.77086": "2f7d69fe985a134856c4a6c607137e04c0404ad6135a983e0786e4a931d4c695",
+    "BM.134608": "2a46b91540d9afac0a18a883c1e6ad9d8fa985188ae97fd6bd6c46f5f6561ced",
+    "NBC.4017": "41097e9830573cef11d2dee28bcc71d7c6e4e56f957caa5e2dce6267d6eb1a17",
+    "BM.34757": "78aebbe1317366281f5837c77530ce6ce8c72ad0d312fc4a54a64396c0558873",
+    "YBC.3821": "f53ea739363ae5692a024a4d4c5309e40c40d2e1de9eb1fe19890497fc718759",
+    "IM.77107": "dcf8b438fdbe3b73586df4cad5bbfb3c53e4f7627d21226935e43ab817b70a8b",
+    "BM.42283": "98a1676e7c8a403906919a9f15a6b0cbafe53debf38f2eae34b0b8f6aaa1e626",
+    "NBC.6153": "57c117e893e6e6e59030794c81fbeac2101751c6502b0a18876047afaf47cf21",
+    "K.3177": "227e60d28d8f93abda4c56ed909442b8c9a255e86795e6b2a5cee50c49d83cc4",
+    "BM.47442": "93896ff17e5403442319a40df1b95a5b0d7753fbbeee5c597f54245c3346e77b",
+    "ND.5432": "98d62309c693cc1a772a6af4c871582a46f8985bf134d3f668220841928939eb",
+    "CBS.11321": "21f180ad807194ce0ece945138d5de5c0552e71b27131477ef0523a3da74123a",
+    "YBC.4188": "ffcde9ce680bf29e32a57b0024707c03a6837ab29a24b321ce6961683ac2b62b",
+    "BM.72232": "39e2704c082f9c9ccfc90fea06d6348ac105103659c061b4522ef5b91a11fb68",
+    "Sm.824": "9e68e1434bc4ccddbc9dd16a408473c96e039245a2da67da0c6dc8e15013c4ef",
+    "MLC.2178": "674c0726fa86a68dcff30446848fa333a460f1a81bca322e7137393ed6af4d5c",
+    "MLC.2120": "0d1ce0ff66bf051c0c7622dbeabe3ebd9549d52855ffbad6eb26aeab0d556190"
+  }
+}

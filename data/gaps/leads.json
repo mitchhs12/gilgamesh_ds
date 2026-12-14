@@ -1,0 +1,1199 @@
+{
+  "version": 1,
+  "ensemble_sha256": "2363abe2c14aaf0c7333995734bd67d5f43e1609aff7da3cf66fc981e9bc67aa",
+  "source_sha256": {
+    "1902,0510.32": "58c8bf7a0960ed47681904342989b70aefe0c3473bc0ffa4c391894bb7f91279",
+    "BM.39420": "e412ada2373dbc1fa3a0fe889b9076f6cb3926a4d5aa315b732ed00393fccb55",
+    "BM.44306": "54af446dac3ace75a8804e4f1e94d88fc51c4577416e244b68f696bd6c91f370",
+    "BM.99247": "299df502ed7989f3e58cb37d11591f455746febf4a0f61d3002e1a640a1eb090",
+    "K.13011": "c945209b947a4f016b0491bde6cdf7274cab154695e0d233b17b40eaa375d4d9",
+    "K.14632": "033e2067724d6433c3f30b65a50ab77d54e59733e7d46f24d05025b68256829e",
+    "K.15172": "e8e1479922381573f970ee832f92fecf31f773c25562e26a2b7f4d56be6fc2a3",
+    "K.15525": "8c3920709c1a9d8d88ac9a4301d0e6c3b0344f8773b3746b63c9c73fe417822e",
+    "K.16114": "14e4812df0026eed1c0ecac7bdce02889d48d739d1da251689560cc6fef49715",
+    "K.17302": "1f0234c4b5d36eeb0da7ab95550472af772316cc5ae8dcd9b2a352b5ee7e14c6",
+    "K.17554": "4622ab365721fdb0469e7db7b158991dda15478ace98b37a7b9e68c38788ef4d",
+    "K.18028": "7acc082dbaccb6eb72870c8dc040d8a01b93818f3db43713b32abece8325ab5e",
+    "K.19610": "0d353cd62a849b3d159126ac9577b1ae04d1d76538c26ac7b7c1fed1230aead6",
+    "K.21645": "ec1c7b890fb200a50c85654b1719af0ba79398a85d3738cdb9b38c9af40d5214",
+    "K.6489": "58c8d939279c0437b1b14324be5ada4e529c4df1684c5906416c7271095f8cd5",
+    "Rm-II.489": "f42a4637140886c366ecce3ef1097d5aec745cd1f267fae3ccbc16abf16828f9",
+    "Sm.464": "09331abcd1a56c7c4aa9699b9033100670b3ad6a4d957b5e9590c5f3e99e1ba9"
+  },
+  "records": [
+    {
+      "id": "1902,0510.32",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "2'",
+            "tokens": [
+              "KUR",
+              "",
+              "RA"
+            ]
+          },
+          {
+            "label": "3'",
+            "tokens": [
+              "u₂"
+            ]
+          },
+          {
+            "label": "4'",
+            "tokens": [
+              "ina",
+              "ša₂",
+              "ki"
+            ]
+          },
+          {
+            "label": "5'",
+            "tokens": [
+              "ṣar",
+              "ri"
+            ]
+          },
+          {
+            "label": "6'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Literature / Monologue and dialogue / Fables"
+      ],
+      "description": "Fragment of a clay tablet, 5 lines of inscription, Neo-Assyrian. Part of a legend containing the fable of the Horse and the Ox.",
+      "notes": "",
+      "dimensions": "Width 1.9 · Length 1.9",
+      "source": "https://www.ebl.lmu.de/library/1902,0510.32",
+      "has_photo": true
+    },
+    {
+      "id": "BM.39420",
+      "runs": [
+        [
+          {
+            "label": "obverse 1",
+            "tokens": [
+              "u₃"
+            ]
+          },
+          {
+            "label": "obverse 2",
+            "tokens": [
+              "a",
+              "",
+              "EN",
+              "a",
+              "di"
+            ]
+          },
+          {
+            "label": "obverse 3",
+            "tokens": [
+              "UTU",
+              "a",
+              "na",
+              "",
+              "AMAR",
+              "",
+              "UTU",
+              "ku"
+            ]
+          },
+          {
+            "label": "obverse 4",
+            "tokens": [
+              "ku",
+              "ru"
+            ]
+          },
+          {
+            "label": "obverse 5",
+            "tokens": [
+              "ku",
+              "ru"
+            ]
+          },
+          {
+            "label": "obverse 6",
+            "tokens": [
+              "ku",
+              "ru",
+              "ub"
+            ]
+          },
+          {
+            "label": "obverse 7",
+            "tokens": [
+              "ku",
+              "ru",
+              "ub"
+            ]
+          },
+          {
+            "label": "obverse 8",
+            "tokens": []
+          },
+          {
+            "label": "obverse 9",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "reverse 1'",
+            "tokens": []
+          },
+          {
+            "label": "reverse 2'",
+            "tokens": []
+          },
+          {
+            "label": "reverse 3'",
+            "tokens": [
+              "bi"
+            ]
+          }
+        ]
+      ],
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Canonical / Magic"
+      ],
+      "description": "Bilingual incantation.",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/BM.39420",
+      "has_photo": true
+    },
+    {
+      "id": "BM.44306",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": [
+              "šu",
+              "u₂"
+            ]
+          },
+          {
+            "label": "2'",
+            "tokens": [
+              "ŠID",
+              "ti"
+            ]
+          },
+          {
+            "label": "3'",
+            "tokens": [
+              "i",
+              "ba",
+              "aš₂",
+              "šu",
+              "u₂"
+            ]
+          },
+          {
+            "label": "4'",
+            "tokens": [
+              "šeb",
+              "bi",
+              "la"
+            ]
+          },
+          {
+            "label": "5'",
+            "tokens": [
+              "ul",
+              "i",
+              "bat"
+            ]
+          },
+          {
+            "label": "6'",
+            "tokens": []
+          },
+          {
+            "label": "7'",
+            "tokens": [
+              "u₂",
+              "mat"
+            ]
+          },
+          {
+            "label": "8'",
+            "tokens": [
+              "ia"
+            ]
+          },
+          {
+            "label": "9'",
+            "tokens": []
+          },
+          {
+            "label": "10'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Archival / Letter (?)"
+      ],
+      "description": "Incantation.",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/BM.44306",
+      "has_photo": true
+    },
+    {
+      "id": "BM.99247",
+      "runs": [
+        [
+          {
+            "label": "obverse? 1'",
+            "tokens": []
+          },
+          {
+            "label": "obverse? 2'",
+            "tokens": [
+              "u₂"
+            ]
+          },
+          {
+            "label": "obverse? 3'",
+            "tokens": []
+          },
+          {
+            "label": "obverse? 4'",
+            "tokens": []
+          },
+          {
+            "label": "obverse? 5'",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "reverse? 1",
+            "tokens": []
+          },
+          {
+            "label": "reverse? 2",
+            "tokens": [
+              "id",
+              "hu"
+            ]
+          },
+          {
+            "label": "reverse? 3",
+            "tokens": [
+              "um",
+              "ma"
+            ]
+          },
+          {
+            "label": "reverse? 4",
+            "tokens": [
+              "ri",
+              "GIŠ"
+            ]
+          },
+          {
+            "label": "reverse? 5",
+            "tokens": []
+          },
+          {
+            "label": "reverse? 6",
+            "tokens": []
+          },
+          {
+            "label": "reverse? 7",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Babylonian",
+      "genres": [],
+      "description": "Part of a clay tablet, 4 + 6 lines of inscription, Neo-Assyrian. A letter or a communication.",
+      "notes": "",
+      "dimensions": "Width 2.85 · Length 3.17",
+      "source": "https://www.ebl.lmu.de/library/BM.99247",
+      "has_photo": true
+    },
+    {
+      "id": "K.13011",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": [
+              "at",
+              "ta"
+            ]
+          },
+          {
+            "label": "2'",
+            "tokens": [
+              "tal",
+              "lik",
+              "ma",
+              "a"
+            ]
+          },
+          {
+            "label": "3'",
+            "tokens": [
+              "ma",
+              "a",
+              "ina",
+              "re",
+              "eš"
+            ]
+          },
+          {
+            "label": "4'",
+            "tokens": [
+              "ana",
+              "DINGIR"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "5'",
+            "tokens": [
+              "EN",
+              "BA",
+              "ša₂"
+            ]
+          },
+          {
+            "label": "6'",
+            "tokens": [
+              "an"
+            ]
+          },
+          {
+            "label": "7'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Other / Uncertain"
+      ],
+      "description": "Fragment of a clay tablet, 6 lines of inscription. Neo-Assyrian.",
+      "notes": "",
+      "dimensions": "Width 2.85 · Length 2.22",
+      "source": "https://www.ebl.lmu.de/library/K.13011",
+      "has_photo": true
+    },
+    {
+      "id": "K.14632",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": [
+              "ina"
+            ]
+          },
+          {
+            "label": "2'",
+            "tokens": [
+              "ša"
+            ]
+          },
+          {
+            "label": "3'",
+            "tokens": [
+              "ina",
+              "lib₃"
+            ]
+          },
+          {
+            "label": "4'",
+            "tokens": [
+              "IŠKUR"
+            ]
+          },
+          {
+            "label": "5'",
+            "tokens": [
+              "i",
+              "sa"
+            ]
+          },
+          {
+            "label": "6'",
+            "tokens": []
+          },
+          {
+            "label": "7'",
+            "tokens": [
+              "u₂"
+            ]
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Archival / Letter"
+      ],
+      "description": "Fragment of a clay tablet; from left side. letter, 7 lines of inscription, Neo-Assyrian.",
+      "notes": "",
+      "dimensions": "Width 3.49 · Length 1.42",
+      "source": "https://www.ebl.lmu.de/library/K.14632",
+      "has_photo": true
+    },
+    {
+      "id": "K.15172",
+      "runs": [
+        [
+          {
+            "label": "obverse? 1'",
+            "tokens": [
+              "GAL",
+              "a",
+              "šam",
+              "ša₂"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "reverse? 1",
+            "tokens": [
+              "a",
+              "na",
+              "e",
+              "mu",
+              "qi₂",
+              "šu₂",
+              "it",
+              "ta"
+            ]
+          },
+          {
+            "label": "reverse? 2",
+            "tokens": [
+              "UZU",
+              "MEŠ",
+              "it"
+            ]
+          },
+          {
+            "label": "reverse? 3",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Monumental"
+      ],
+      "description": "Fragment of a clay tablet; from lower edge.historical, 2 lines of inscription, Neo-Assyrian.",
+      "notes": "",
+      "dimensions": "Width 0.63 · Length 6.98",
+      "source": "https://www.ebl.lmu.de/library/K.15172",
+      "has_photo": true
+    },
+    {
+      "id": "K.15525",
+      "runs": [
+        [
+          {
+            "label": "reverse column 1' 1'",
+            "tokens": []
+          },
+          {
+            "label": "reverse column 1' 2'",
+            "tokens": [
+              "i",
+              "na"
+            ]
+          },
+          {
+            "label": "reverse column 1' 3'",
+            "tokens": [
+              "it",
+              "ta",
+              "na",
+              "ba"
+            ]
+          },
+          {
+            "label": "reverse column 1' 4'",
+            "tokens": [
+              "a",
+              "na",
+              "e",
+              "ti",
+              "iq"
+            ]
+          },
+          {
+            "label": "reverse column 1' 5'",
+            "tokens": [
+              "al",
+              "ka",
+              "",
+              "ti"
+            ]
+          },
+          {
+            "label": "reverse column 1' 6'",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "reverse column 2' 1'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical"
+      ],
+      "description": "Fragment of a clay tablet; from middle. (?) mythological. 7 + 1 lines of inscription, Neo-Assyrian.",
+      "notes": "double column ruling",
+      "dimensions": "Width 6.03 · Length 6.03",
+      "source": "https://www.ebl.lmu.de/library/K.15525",
+      "has_photo": true
+    },
+    {
+      "id": "K.16114",
+      "runs": [
+        [
+          {
+            "label": "obverse 1",
+            "tokens": []
+          },
+          {
+            "label": "obverse 2",
+            "tokens": []
+          },
+          {
+            "label": "obverse 3",
+            "tokens": []
+          },
+          {
+            "label": "obverse 4",
+            "tokens": [
+              "ia"
+            ]
+          },
+          {
+            "label": "obverse 5",
+            "tokens": [
+              "ma"
+            ]
+          },
+          {
+            "label": "obverse 6",
+            "tokens": [
+              "ma"
+            ]
+          },
+          {
+            "label": "obverse 7",
+            "tokens": [
+              "pa",
+              "ni"
+            ]
+          },
+          {
+            "label": "obverse 8",
+            "tokens": [
+              "ni",
+              "ih",
+              "hi"
+            ]
+          },
+          {
+            "label": "obverse 9",
+            "tokens": [
+              "su",
+              "ma"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "edge 1",
+            "tokens": []
+          },
+          {
+            "label": "edge 2",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "reverse 1",
+            "tokens": []
+          },
+          {
+            "label": "reverse 2",
+            "tokens": []
+          },
+          {
+            "label": "reverse 3",
+            "tokens": []
+          },
+          {
+            "label": "reverse 4",
+            "tokens": []
+          },
+          {
+            "label": "reverse 5",
+            "tokens": []
+          },
+          {
+            "label": "reverse 6",
+            "tokens": []
+          },
+          {
+            "label": "reverse 7",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Babylonian",
+      "genres": [],
+      "description": "Fragment of a clay tablet; letter. 8 lines of inscription, Late Babylonian.",
+      "notes": "",
+      "dimensions": "Width 2.85 · Length 1.27",
+      "source": "https://www.ebl.lmu.de/library/K.16114",
+      "has_photo": true
+    },
+    {
+      "id": "K.17302",
+      "runs": [
+        [
+          {
+            "label": "obverse? 1'",
+            "tokens": []
+          },
+          {
+            "label": "obverse? 2'",
+            "tokens": [
+              "ša₂",
+              "",
+              "kar"
+            ]
+          },
+          {
+            "label": "obverse? 3'",
+            "tokens": [
+              "e₃",
+              "a"
+            ]
+          },
+          {
+            "label": "obverse? 4'",
+            "tokens": [
+              "ša₂",
+              "lim"
+            ]
+          },
+          {
+            "label": "obverse? 5'",
+            "tokens": []
+          },
+          {
+            "label": "obverse? 6'",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "reverse? 1'",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "reverse? 2'",
+            "tokens": [
+              "UGU",
+              "šu₂"
+            ]
+          },
+          {
+            "label": "reverse? 3'",
+            "tokens": [
+              "ŠAR₂",
+              "DU₃",
+              "A"
+            ]
+          },
+          {
+            "label": "reverse? 4'",
+            "tokens": []
+          },
+          {
+            "label": "reverse? 5'",
+            "tokens": [
+              "ga"
+            ]
+          },
+          {
+            "label": "reverse? 6'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Canonical"
+      ],
+      "description": "Omens in large, coarse script. Neo-Assyrian.",
+      "notes": "Omens liver? Big coarse script",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/K.17302",
+      "has_photo": true
+    },
+    {
+      "id": "K.17554",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "2'",
+            "tokens": []
+          },
+          {
+            "label": "3'",
+            "tokens": [
+              "bu",
+              "bu"
+            ]
+          },
+          {
+            "label": "4'",
+            "tokens": [
+              "IBILA"
+            ]
+          },
+          {
+            "label": "5'",
+            "tokens": [
+              "KASKAL"
+            ]
+          },
+          {
+            "label": "6'",
+            "tokens": [
+              "šu₂",
+              "nu",
+              "ti"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "7'",
+            "tokens": [
+              "PA",
+              "TUKU",
+              "ši"
+            ]
+          },
+          {
+            "label": "8'",
+            "tokens": [
+              "BI",
+              "ka",
+              "pi₂",
+              "iṣ"
+            ]
+          },
+          {
+            "label": "9'",
+            "tokens": [
+              "an",
+              "ni",
+              "i"
+            ]
+          },
+          {
+            "label": "10'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [
+        "Canonical / Divination / Extispicy"
+      ],
+      "description": "Omens? Neo-Assyrian.",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/K.17554",
+      "has_photo": true
+    },
+    {
+      "id": "K.18028",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": []
+          }
+        ],
+        [
+          {
+            "label": "2'",
+            "tokens": [
+              "u₂",
+              "šat",
+              "lim"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "3'",
+            "tokens": [
+              "ul",
+              "i",
+              "par",
+              "ra"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "4'",
+            "tokens": [
+              "ka",
+              "la"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "5'",
+            "tokens": [
+              "man",
+              "e"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "6'",
+            "tokens": [
+              "de",
+              "e"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "7'",
+            "tokens": [
+              "pa",
+              "a"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "8'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [],
+      "description": "Uncertain. Neo-Assyrian.",
+      "notes": "cf. K.18053",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/K.18028",
+      "has_photo": true
+    },
+    {
+      "id": "K.19610",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": []
+          },
+          {
+            "label": "2'",
+            "tokens": []
+          },
+          {
+            "label": "3'",
+            "tokens": []
+          },
+          {
+            "label": "4'",
+            "tokens": [
+              "da"
+            ]
+          },
+          {
+            "label": "5'",
+            "tokens": [
+              "e"
+            ]
+          },
+          {
+            "label": "6'",
+            "tokens": [
+              "ur"
+            ]
+          },
+          {
+            "label": "7'",
+            "tokens": [
+              "ŠU",
+              "MIN"
+            ]
+          },
+          {
+            "label": "8'",
+            "tokens": [
+              "su"
+            ]
+          },
+          {
+            "label": "9'",
+            "tokens": []
+          },
+          {
+            "label": "10'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [],
+      "description": "Uncertain. Neo-Assyrian.",
+      "notes": "",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/K.19610",
+      "has_photo": true
+    },
+    {
+      "id": "K.21645",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": [
+              "kar",
+              "ra"
+            ]
+          },
+          {
+            "label": "2'",
+            "tokens": [
+              "u₂",
+              "še",
+              "lu"
+            ]
+          },
+          {
+            "label": "3'",
+            "tokens": [
+              "NIBRU"
+            ]
+          },
+          {
+            "label": "4'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Canonical (?)"
+      ],
+      "description": "Late Babylonian. Literary/religious?",
+      "notes": "Bab. script",
+      "dimensions": "Not recorded",
+      "source": "https://www.ebl.lmu.de/library/K.21645",
+      "has_photo": true
+    },
+    {
+      "id": "K.6489",
+      "runs": [
+        [
+          {
+            "label": "1'",
+            "tokens": []
+          },
+          {
+            "label": "2'",
+            "tokens": []
+          },
+          {
+            "label": "3'",
+            "tokens": [
+              "ma",
+              "te"
+            ]
+          },
+          {
+            "label": "4'",
+            "tokens": []
+          },
+          {
+            "label": "5'",
+            "tokens": [
+              "a",
+              "",
+              "šu"
+            ]
+          },
+          {
+            "label": "6'",
+            "tokens": [
+              "LUGAL"
+            ]
+          },
+          {
+            "label": "7'",
+            "tokens": [
+              "lu",
+              "tu₂"
+            ]
+          },
+          {
+            "label": "8'",
+            "tokens": [
+              "di",
+              "ir"
+            ]
+          },
+          {
+            "label": "9'",
+            "tokens": []
+          }
+        ]
+      ],
+      "period": "Neo-Assyrian",
+      "genres": [],
+      "description": "Fragment of a clay tablet, 8 lines of inscription. Neo-Assyrian.",
+      "notes": "",
+      "dimensions": "Width 5.08 · Length 3.81",
+      "source": "https://www.ebl.lmu.de/library/K.6489",
+      "has_photo": true
+    },
+    {
+      "id": "Rm-II.489",
+      "runs": [
+        [
+          {
+            "label": "reverse 1'",
+            "tokens": [
+              "ti",
+              "a",
+              "na",
+              "lib₃",
+              "bi",
+              "EŠ₂",
+              "",
+              "GAR₃"
+            ]
+          }
+        ],
+        [
+          {
+            "label": "reverse 2'",
+            "tokens": [
+              "GARZA",
+              "LUGAL",
+              "be",
+              "li₂"
+            ]
+          }
+        ]
+      ],
+      "period": "Neo-Babylonian",
+      "genres": [
+        "Canonical"
+      ],
+      "description": "Fragment of a clay tablet, colophon, 2 lines of inscription, Late Babylonian.",
+      "notes": "",
+      "dimensions": "Width 3.81 · Length 3.49",
+      "source": "https://www.ebl.lmu.de/library/Rm-II.489",
+      "has_photo": true
+    },
+    {
+      "id": "Sm.464",
+      "runs": [
+        [
+          {
+            "label": "reverse 1'",
+            "tokens": [
+              "taq",
+              "bu"
+            ]
+          },
+          {
+            "label": "reverse 2'",
+            "tokens": [
+              "ti",
+              "ba",
+              "am",
+              "ma",
+              "a",
+              "na"
+            ]
+          },
+          {
+            "label": "reverse 3'",
+            "tokens": [
+              "al",
+              "",
+              "ma",
+              "",
+              "mu",
+              "u₂"
+            ]
+          },
+          {
+            "label": "reverse 4'",
+            "tokens": [
+              "ma",
+              "ga",
+              "mal"
+            ]
+          }
+        ]
+      ],
+      "period": "Neo-Babylonian",
+      "genres": [],
+      "description": "Fragment of a clay tablet, report, 21 + 4 lines of inscription, Late Babylonian. Nearly complete, portion of a letter.",
+      "notes": "\"ganz verwaschen und kaum [?] mehr zu entziffern; babylonische Schrift,…",
+      "dimensions": "Width 3.81 · Length 6.98",
+      "source": "https://www.ebl.lmu.de/library/Sm.464",
+      "has_photo": true
+    }
+  ]
+}

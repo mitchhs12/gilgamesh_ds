@@ -1,0 +1,3328 @@
+{
+  "version": 1,
+  "raw_sha256": {
+    "I": "657a96e301162001658d0ac1cac25794425f4cb17c6922bd43832baf27e845ac",
+    "II": "565c755caa872178504c626107bea4b89c45d256f3a639e3625ef883dd314556",
+    "III": "306175632f912ce914f0a71447d07162b6bff9285438e25b02877fe7e2b7a50e",
+    "IV": "f15912b9fb4652f44f1e0583d99dc03832071113798f00b84a2fc57e9ffb6c68",
+    "V": "88102ad014dcb119e5a9ac28e7e4bf15be5d842df13b4c07b9d68742da71da35",
+    "VI": "78e4d7ab3f6e8fff1396ed537bb81e96dbf646b9961b3aa6872fffa615604daf",
+    "VII": "73850c6526ae5a60e0b80ed0cf9386a2974e394a9e5a6436275faa37634430a9",
+    "VIII": "136f2161e7ee5d0adcc2dc8e5129325dd4d332859548b0be9f915d7027bcdb7d",
+    "IX": "dce48fa44dcd488ab7eb02b0b909c657f814ad69e6cdd9b2affc17eb6a443953",
+    "X": "a19271a48dec7ddeb13964d6b3d24b56966d9f5a1e644d5002cfce226a6b7296",
+    "XI": "e518fae2b45e8133ea44129ee48592c07febee5125e7645280e297b6bcf13924",
+    "XII": "3b5235454484f04f72989612f4c38529eae6837a7f6e480134c9b040d55eb727"
+  },
+  "control_sha256": {
+    "creation": "e3b4f245719ebe649876d320623eb76d4b53bef916e67c5572a18af70b6fe2b1",
+    "erra": "b6bc066f72cbe8dd498a107618ad8ba6131784fd4fb6ac64764e7ae6ccc612c8",
+    "anzu": "3feeed3ffb9fb38b2c6dde229776672380fb1014616a156efd3800ff5032ae05",
+    "nergal": "63fe73051f2f4a1debdb587dc7317828efd14f137ecf1313805384c8bf5c4d91"
+  },
+  "blocked": [
+    "IM.95180",
+    "K.12000"
+  ],
+  "pairs": [
+    [
+      {
+        "id": "1cda210f0bb6",
+        "chapter": "II",
+        "position": 52,
+        "witness": "BM.34964",
+        "group": "BM.34964",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117",
+          "fromebllab0010"
+        ],
+        "tokens": [
+          "ki",
+          "ma",
+          "šer₃",
+          "ri",
+          "la",
+          "ʾ"
+        ]
+      },
+      {
+        "id": "012018178a68",
+        "chapter": "creation",
+        "position": 76,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "iš",
+          "ku",
+          "nu",
+          "qe₂",
+          "reb",
+          "šu"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "067801ed13b1",
+        "chapter": "VIII",
+        "position": 19,
+        "witness": "SU-1951.7",
+        "group": "SU-1951.7",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "lib₂",
+          "ki",
+          "ka",
+          "el",
+          "lat",
+          "pu",
+          "ra",
+          "ti"
+        ]
+      },
+      {
+        "id": "016351ec503a",
+        "chapter": "erra",
+        "position": 174,
+        "witness": "SU-1951.122",
+        "group": "SU-1951.122",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1811",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "qam",
+          "ma",
+          "ša₂",
+          "UN",
+          "MEŠ",
+          "šik",
+          "na",
+          "at"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "01542d5ef264",
+        "chapter": "VI",
+        "position": 56,
+        "witness": "K.231",
+        "group": "K.231",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "da",
+          "la",
+          "hu",
+          "u₃",
+          "ša₂",
+          "ta",
+          "a",
+          "tal",
+          "ti",
+          "meš",
+          "šu"
+        ]
+      },
+      {
+        "id": "0143fbe8f295",
+        "chapter": "anzu",
+        "position": 148,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "an",
+          "zu",
+          "u₂",
+          "ip",
+          "pa",
+          "riš",
+          "ma",
+          "ša₂",
+          "du",
+          "us",
+          "su"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "1566461960d6",
+        "chapter": "XI",
+        "position": 316,
+        "witness": "K.2252",
+        "group": "K.2252",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "e",
+          "nin",
+          "na",
+          "a",
+          "na",
+          "",
+          "DANNA",
+          "",
+          "na",
+          "aš",
+          "šam",
+          "ma"
+        ]
+      },
+      {
+        "id": "0592efbe96c2",
+        "chapter": "nergal",
+        "position": 268,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "i",
+          "la",
+          "a",
+          "",
+          "tar",
+          "ar₂",
+          "kat₃",
+          "",
+          "sim",
+          "me",
+          "lat",
+          "ša₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "03ba0a47b243",
+        "chapter": "VI",
+        "position": 114,
+        "witness": "K.15193",
+        "group": "K.14945",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "a",
+          "lim",
+          "ma",
+          "a",
+          "",
+          "MIN",
+          "ša₂"
+        ]
+      },
+      {
+        "id": "233a1a26904a",
+        "chapter": "creation",
+        "position": 145,
+        "witness": "K.5923",
+        "group": "K.5923",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0038"
+        ],
+        "tokens": [
+          "u₂",
+          "za",
+          "ʾ",
+          "i",
+          "",
+          "za",
+          "za"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "c7a2d0ee02d6",
+        "chapter": "VI",
+        "position": 10,
+        "witness": "K.3990",
+        "group": "K.3990",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "lu",
+          "še",
+          "eṣ",
+          "mid",
+          "ka",
+          "",
+          "GIGIR",
+          "",
+          "ZA",
+          "",
+          "GIN₃"
+        ]
+      },
+      {
+        "id": "02827af9dbf9",
+        "chapter": "erra",
+        "position": 28,
+        "witness": "VAT.9162",
+        "group": "VAT.9162",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN1811",
+          "RN2605a",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "a",
+          "nu",
+          "um",
+          "",
+          "DINGIR",
+          "MEŠ",
+          "",
+          "ṣe",
+          "tu",
+          "",
+          "ma"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "374ef0baa01b",
+        "chapter": "II",
+        "position": 121,
+        "witness": "Rm.289",
+        "group": "K.8574",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "u",
+          "a",
+          "rid",
+          "",
+          "TIR",
+          "šu₂",
+          "i",
+          "ṣab",
+          "bat",
+          "su",
+          "",
+          "uʾ",
+          "tu"
+        ]
+      },
+      {
+        "id": "05d8890cbbe4",
+        "chapter": "anzu",
+        "position": 134,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "ru",
+          "",
+          "ŠARA",
+          "da",
+          "pi",
+          "nu",
+          "a",
+          "a",
+          "i",
+          "ne₂",
+          "eʾ",
+          "",
+          "ka"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "12ffa40360b0",
+        "chapter": "VIII",
+        "position": 30,
+        "witness": "SU-1951.7",
+        "group": "SU-1951.7",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "ta",
+          "kan",
+          "ina",
+          "KI",
+          "",
+          "ka",
+          "I₃",
+          "",
+          "NUN",
+          "",
+          "NA"
+        ]
+      },
+      {
+        "id": "0622e488af09",
+        "chapter": "nergal",
+        "position": 93,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "HI",
+          "",
+          "A",
+          "na",
+          "ši",
+          "",
+          "NINDA",
+          "HI",
+          "",
+          "šu₂",
+          "ul"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "35f7c4cab26e",
+        "chapter": "II",
+        "position": 6,
+        "witness": "IM.76941",
+        "group": "IM.76941",
+        "period": "Neo-Babylonian",
+        "provenance": "Uruk",
+        "editions": [
+          "RN117",
+          "von_weiher_fragment_1972"
+        ],
+        "tokens": [
+          "mit",
+          "lu",
+          "ku",
+          "ra",
+          "ma",
+          "ni"
+        ]
+      },
+      {
+        "id": "6f57aa109d23",
+        "chapter": "creation",
+        "position": 54,
+        "witness": "W.17718.JG",
+        "group": "W.17718.JG",
+        "period": "Neo-Babylonian",
+        "provenance": "Uruk",
+        "editions": [
+          "von_soden_neue_1941"
+        ],
+        "tokens": [
+          "ši",
+          "ih",
+          "qer",
+          "bu",
+          "uš",
+          "šu"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "0edd144a8ba3",
+        "chapter": "IV",
+        "position": 37,
+        "witness": "Rm.853",
+        "group": "Rm.853",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ina",
+          "šal",
+          "šu₂",
+          "u₄",
+          "mu",
+          "iṭ",
+          "hu",
+          "u₂",
+          "ana",
+          "kur"
+        ]
+      },
+      {
+        "id": "112b3b64a925",
+        "chapter": "erra",
+        "position": 1,
+        "witness": "BM.35931",
+        "group": "BM.35931",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "gi",
+          "mir",
+          "da",
+          "ad₂",
+          "me",
+          "ba",
+          "nu",
+          "u₂",
+          "kib",
+          "ra"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "0acbc9df4de7",
+        "chapter": "I",
+        "position": 181,
+        "witness": "K.4465",
+        "group": "K.4465",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "im",
+          "mar",
+          "ki",
+          "ma",
+          "i",
+          "ṭe",
+          "eh",
+          "ha",
+          "a",
+          "ana",
+          "ka",
+          "a",
+          "ši"
+        ]
+      },
+      {
+        "id": "09eb432586af",
+        "chapter": "anzu",
+        "position": 99,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "i",
+          "na",
+          "mah",
+          "ri",
+          "DINGIR",
+          "MEŠ",
+          "ma",
+          "gaš",
+          "ru",
+          "lu",
+          "u",
+          "MU",
+          "ka"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "040b88b0d1c8",
+        "chapter": "VII",
+        "position": 59,
+        "witness": "SU-1951.129.A",
+        "group": "SU-1951.129.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "BABBAR",
+          "la",
+          "ta",
+          "nam",
+          "",
+          "KU₃",
+          "",
+          "SIG₁₇",
+          "",
+          "la"
+        ]
+      },
+      {
+        "id": "079b5f3f9af9",
+        "chapter": "nergal",
+        "position": 279,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "šu₂",
+          "",
+          "ma",
+          "DU₁₁",
+          "",
+          "GA",
+          "ana",
+          "",
+          "e₂",
+          "a"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "0cc4057dc965",
+        "chapter": "III",
+        "position": 187,
+        "witness": "BM.34191",
+        "group": "BM.34191",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117",
+          "RN2652",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "iz",
+          "zi",
+          "zu",
+          "ma",
+          "GIR₃",
+          "",
+          "NITA₂",
+          "MEŠ",
+          "šu₂",
+          "",
+          "kar",
+          "ra"
+        ]
+      },
+      {
+        "id": "030689335186",
+        "chapter": "creation",
+        "position": 55,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "AMAR",
+          "",
+          "UTU",
+          "an",
+          "ni",
+          "ta",
+          "i",
+          "na",
+          "",
+          "me",
+          "e",
+          "šu₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "1ec9018e11ed",
+        "chapter": "VII",
+        "position": 177,
+        "witness": "K.8590",
+        "group": "K.19325",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "e",
+          "ta",
+          "na",
+          "a",
+          "šib",
+          "",
+          "šakkan₂"
+        ]
+      },
+      {
+        "id": "13acc79f38b3",
+        "chapter": "erra",
+        "position": 156,
+        "witness": "K.10023",
+        "group": "K.10023",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1811",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "na",
+          "ši",
+          "pa",
+          "a",
+          "ši",
+          "",
+          "šam"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "2368855af7ea",
+        "chapter": "VII",
+        "position": 115,
+        "witness": "K.3389",
+        "group": "1879,0708.320",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "al",
+          "ka",
+          "a",
+          "ma",
+          "ina",
+          "ma",
+          "a",
+          "a",
+          "li",
+          "GAL",
+          "i"
+        ]
+      },
+      {
+        "id": "115afa8aa04c",
+        "chapter": "anzu",
+        "position": 147,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "en",
+          "lil₂",
+          "u₂",
+          "ta",
+          "il",
+          "te",
+          "qe₂",
+          "na",
+          "du",
+          "u₂",
+          "par"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "2a3aca792819",
+        "chapter": "I",
+        "position": 32,
+        "witness": "IM.67577",
+        "group": "IM.67577",
+        "period": "Neo-Assyrian",
+        "provenance": "Kalḫu",
+        "editions": [
+          "RN117",
+          "wiseman_gilgamesh_1975"
+        ],
+        "tokens": [
+          "ka",
+          "",
+          "lak",
+          "ma",
+          "tukul",
+          "ti",
+          "ŠEŠ",
+          "MEŠ",
+          "šu₂"
+        ]
+      },
+      {
+        "id": "0974aa4dad8d",
+        "chapter": "nergal",
+        "position": 31,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "BANŠUR",
+          "li",
+          "ip",
+          "ṭur",
+          "qiš",
+          "ta",
+          "a",
+          "",
+          "lim"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "3bae902b08e7",
+        "chapter": "II",
+        "position": 172,
+        "witness": "ISACM-A.3444",
+        "group": "ISACM-A.3444",
+        "period": "Neo-Babylonian",
+        "provenance": "Uruk",
+        "editions": [
+          "RN117",
+          "heidel_neo-babylonian_1952"
+        ],
+        "tokens": [
+          "e",
+          "mu",
+          "u₂",
+          "tar",
+          "ri",
+          "a"
+        ]
+      },
+      {
+        "id": "71b45a591bd3",
+        "chapter": "creation",
+        "position": 46,
+        "witness": "W.17718.JG",
+        "group": "W.17718.JG",
+        "period": "Neo-Babylonian",
+        "provenance": "Uruk",
+        "editions": [
+          "von_soden_neue_1941"
+        ],
+        "tokens": [
+          "zu",
+          "is",
+          "qa",
+          "at",
+          "su",
+          "un"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "1c485af8b4a0",
+        "chapter": "II",
+        "position": 115,
+        "witness": "Rm.289",
+        "group": "K.8574",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "i",
+          "šem",
+          "mi",
+          "",
+          "DANNA",
+          "",
+          "mat",
+          "",
+          "TIR"
+        ]
+      },
+      {
+        "id": "469014ad9124",
+        "chapter": "erra",
+        "position": 47,
+        "witness": "K.8571",
+        "group": "K.13361",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1811",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "ši",
+          "",
+          "bi",
+          "",
+          "qi₂",
+          "",
+          "šib",
+          "ina",
+          "a"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "24bc3f4d4cc6",
+        "chapter": "VII",
+        "position": 208,
+        "witness": "Sm.2132",
+        "group": "Sm.2132",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "šal",
+          "ša₂",
+          "u₄",
+          "ma",
+          "u",
+          "re",
+          "ba",
+          "a",
+          "u₄",
+          "ma"
+        ]
+      },
+      {
+        "id": "130098323319",
+        "chapter": "anzu",
+        "position": 95,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "MEŠ",
+          "ŠEŠ",
+          "MEŠ",
+          "ka",
+          "ma",
+          "hi",
+          "ra",
+          "e",
+          "tar",
+          "ši"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "aa834ce10320",
+        "chapter": "VI",
+        "position": 162,
+        "witness": "K.3990",
+        "group": "K.3990",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ma",
+          "na",
+          "",
+          "TA",
+          "",
+          "AM₃",
+          "",
+          "ZA",
+          "",
+          "GIN₃",
+          "ši",
+          "pik",
+          "ši",
+          "na"
+        ]
+      },
+      {
+        "id": "0af9c09d8b80",
+        "chapter": "nergal",
+        "position": 46,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "šu₂",
+          "",
+          "šu₂",
+          "ma",
+          "DU₁₁",
+          "",
+          "ana",
+          "",
+          "nam",
+          "tar",
+          "",
+          "šu₂",
+          "a",
+          "mat"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "3345635e2086",
+        "chapter": "IV",
+        "position": 42,
+        "witness": "K.8586",
+        "group": "1879,0708.342",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "u₂",
+          "bi",
+          "i",
+          "la",
+          "šu",
+          "ut"
+        ]
+      },
+      {
+        "id": "e5816e460ff9",
+        "chapter": "creation",
+        "position": 36,
+        "witness": "K.5923",
+        "group": "K.5923",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "fromebllab0038"
+        ],
+        "tokens": [
+          "mi₃",
+          "du",
+          "ni",
+          "ša₂",
+          "a",
+          "šu₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "2414e5ddb23d",
+        "chapter": "VIII",
+        "position": 125,
+        "witness": "BM.36909",
+        "group": "BM.36909",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "u₂",
+          "ṣi",
+          "bit",
+          "tu₄",
+          "ri",
+          "mu"
+        ]
+      },
+      {
+        "id": "6902ccfc998d",
+        "chapter": "erra",
+        "position": 137,
+        "witness": "BM.36974",
+        "group": "BM.36974",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "i",
+          "tur",
+          "aš₂",
+          "ru",
+          "uš",
+          "šu₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "0914d1126263",
+        "chapter": "VI",
+        "position": 54,
+        "witness": "K.231",
+        "group": "K.231",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "iš",
+          "tuh",
+          "ha",
+          "ziq",
+          "ti",
+          "u",
+          "dir",
+          "ra",
+          "ta",
+          "tal",
+          "ti",
+          "meš",
+          "šu"
+        ]
+      },
+      {
+        "id": "169520fd667f",
+        "chapter": "anzu",
+        "position": 65,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "it",
+          "ta",
+          "na",
+          "ṭal",
+          "ma",
+          "a",
+          "bi",
+          "DINGIR",
+          "MEŠ",
+          "DINGIR",
+          "dur",
+          "an",
+          "ki"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "b01847ddfb85",
+        "chapter": "I",
+        "position": 27,
+        "witness": "IM.67577",
+        "group": "IM.67577",
+        "period": "Neo-Assyrian",
+        "provenance": "Kalḫu",
+        "editions": [
+          "RN117",
+          "wiseman_gilgamesh_1975"
+        ],
+        "tokens": [
+          "ma",
+          "ṭup",
+          "pi",
+          "",
+          "ZA",
+          "",
+          "GIN₃",
+          "ši",
+          "tas",
+          "si"
+        ]
+      },
+      {
+        "id": "12b2d404acef",
+        "chapter": "nergal",
+        "position": 248,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "ša₂",
+          "a",
+          "šu₂",
+          "šup",
+          "",
+          "ra",
+          "",
+          "lu",
+          "ha",
+          "me"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "0c249db99f93",
+        "chapter": "I",
+        "position": 290,
+        "witness": "BM.34916",
+        "group": "BM.34916",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ul",
+          "tam",
+          "hi",
+          "ra",
+          "šu₂",
+          "it",
+          "ti",
+          "ka"
+        ]
+      },
+      {
+        "id": "0af8bc351b8e",
+        "chapter": "creation",
+        "position": 71,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "šu₂",
+          "qe₂",
+          "ri",
+          "ta",
+          "šu₂",
+          "uš",
+          "te",
+          "šib"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "c871ef2e02f4",
+        "chapter": "I",
+        "position": 197,
+        "witness": "BM.37163",
+        "group": "BM.37163",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "en",
+          "ki",
+          "du₃",
+          "ul",
+          "lu",
+          "lu",
+          "pa",
+          "gar"
+        ]
+      },
+      {
+        "id": "b886b2f50213",
+        "chapter": "erra",
+        "position": 158,
+        "witness": "BM.36206",
+        "group": "BM.36197",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "ban₃",
+          "da",
+          "ba",
+          "ni",
+          "DINGIR",
+          "u",
+          "LU₂",
+          "ša₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "070fa22657cc",
+        "chapter": "VI",
+        "position": 9,
+        "witness": "K.4579.A",
+        "group": "K.14945",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "ku",
+          "lu",
+          "u₂",
+          "aš₂",
+          "šat",
+          "ka"
+        ]
+      },
+      {
+        "id": "174c3825ff9c",
+        "chapter": "anzu",
+        "position": 161,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "ku",
+          "ma",
+          "DINGIR",
+          "lu",
+          "še",
+          "ʾi"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "2f1f81909b9c",
+        "chapter": "I",
+        "position": 216,
+        "witness": "K.4465",
+        "group": "K.4465",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "al",
+          "ki",
+          "",
+          "hat",
+          "ta",
+          "",
+          "re",
+          "en",
+          "",
+          "ia",
+          "a",
+          "ši"
+        ]
+      },
+      {
+        "id": "13d643619888",
+        "chapter": "nergal",
+        "position": 264,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "be",
+          "el",
+          "ti",
+          "",
+          "nim",
+          "",
+          "ki",
+          "ša₂",
+          "taš",
+          "",
+          "ni",
+          "ma"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "b9ea544b3279",
+        "chapter": "I",
+        "position": 213,
+        "witness": "IM.76973",
+        "group": "IM.76973",
+        "period": "Neo-Babylonian",
+        "provenance": "Uruk",
+        "editions": [
+          "RN117",
+          "RN1585"
+        ],
+        "tokens": [
+          "ma",
+          "ma",
+          "gir",
+          "qa",
+          "ba",
+          "a"
+        ]
+      },
+      {
+        "id": "d15ba861e79b",
+        "chapter": "creation",
+        "position": 51,
+        "witness": "W.17718.JG",
+        "group": "W.17718.JG",
+        "period": "Neo-Babylonian",
+        "provenance": "Uruk",
+        "editions": [
+          "von_soden_neue_1941"
+        ],
+        "tokens": [
+          "am",
+          "bu",
+          "u₂",
+          "zi",
+          "kir",
+          "šu"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "3dd297f7b288",
+        "chapter": "VII",
+        "position": 34,
+        "witness": "SU-1951.129.A",
+        "group": "SU-1951.129.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "e",
+          "nin",
+          "na",
+          "",
+          "e",
+          "pu",
+          "uš",
+          "ki",
+          "ana",
+          "ku",
+          "aš₂"
+        ]
+      },
+      {
+        "id": "019d4633ed5a",
+        "chapter": "erra",
+        "position": 94,
+        "witness": "SU-1951.122",
+        "group": "SU-1951.122",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1811",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "i",
+          "pu",
+          "",
+          "ma",
+          "pa",
+          "a",
+          "šu",
+          "i",
+          "zak",
+          "kar",
+          "ana"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "012855a40215",
+        "chapter": "VII",
+        "position": 207,
+        "witness": "Sm.2132",
+        "group": "Sm.2132",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "en",
+          "ki",
+          "du₃",
+          "ina",
+          "ma",
+          "a",
+          "a",
+          "li",
+          "šu₂"
+        ]
+      },
+      {
+        "id": "18fbdbdf85dd",
+        "chapter": "anzu",
+        "position": 146,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "DUB",
+          "NAM",
+          "MEŠ",
+          "ik",
+          "šu",
+          "da",
+          "qa",
+          "tuš",
+          "šu"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "5b183bb9624c",
+        "chapter": "I",
+        "position": 89,
+        "witness": "K.4465",
+        "group": "K.4465",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "u₂",
+          "maš",
+          "šar",
+          "",
+          "GIŠ",
+          "gim₂",
+          "maš",
+          "",
+          "GURUŠ",
+          "",
+          "TUR",
+          "a",
+          "na"
+        ]
+      },
+      {
+        "id": "14a6dc7c43d7",
+        "chapter": "nergal",
+        "position": 36,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "lu",
+          "u₂",
+          "šul",
+          "mu",
+          "ana",
+          "",
+          "nammu",
+          "u",
+          "",
+          "aš₂",
+          "DINGIR",
+          "",
+          "GA"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "83c7652f7146",
+        "chapter": "I",
+        "position": 188,
+        "witness": "VAT.17234",
+        "group": "VAT.17234",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ul",
+          "",
+          "te",
+          "qe₂",
+          "na",
+          "pi",
+          "is",
+          "su"
+        ]
+      },
+      {
+        "id": "0ccde9a5bd98",
+        "chapter": "creation",
+        "position": 53,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "di",
+          "BARA₂",
+          "ša₂",
+          "nim",
+          "mi₃",
+          "du",
+          "",
+          "šu₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "1fdb7410f120",
+        "chapter": "VII",
+        "position": 19,
+        "witness": "K.3588",
+        "group": "1879,0708.320",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980"
+        ],
+        "tokens": [
+          "NINDA",
+          "me₂",
+          "lu",
+          "ki",
+          "",
+          "NINDA",
+          "ru",
+          "pu",
+          "uš",
+          "ki"
+        ]
+      },
+      {
+        "id": "03a25b3314d3",
+        "chapter": "erra",
+        "position": 89,
+        "witness": "VAT.9162",
+        "group": "VAT.9162",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN1811",
+          "RN2605a",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "qa",
+          "šat",
+          "ni",
+          "ṭa",
+          "",
+          "tu₂",
+          "ib",
+          "bal",
+          "kit",
+          "ma"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "e5a8301ebc76",
+        "chapter": "XI",
+        "position": 233,
+        "witness": "K.2252",
+        "group": "K.2252",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "an",
+          "ni",
+          "miš",
+          "šit",
+          "tu₄",
+          "ir",
+          "",
+          "e",
+          "",
+          "ia"
+        ]
+      },
+      {
+        "id": "1c1bf7337201",
+        "chapter": "anzu",
+        "position": 107,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "i",
+          "šu₂",
+          "ki",
+          "i",
+          "DINGIR",
+          "",
+          "DINGIR",
+          "dur",
+          "",
+          "ki"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "380eb33f4bf1",
+        "chapter": "XI",
+        "position": 133,
+        "witness": "K.2252",
+        "group": "K.2252",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ša",
+          "im",
+          "tah",
+          "ṣu",
+          "GIM",
+          "ha",
+          "",
+          "i",
+          "nu",
+          "uh",
+          "A",
+          "",
+          "AB",
+          "",
+          "BA"
+        ]
+      },
+      {
+        "id": "15b4ab500415",
+        "chapter": "nergal",
+        "position": 123,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "nam",
+          "tar",
+          "il",
+          "lik",
+          "",
+          "li",
+          "",
+          "IG",
+          "ip",
+          "pa",
+          "la",
+          "šu₂",
+          "",
+          "er₃",
+          "ra"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "173935fe292d",
+        "chapter": "I",
+        "position": 286,
+        "witness": "BM.34916",
+        "group": "BM.34916",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "qet",
+          "mu",
+          "da",
+          "at",
+          "",
+          "i",
+          "de",
+          "",
+          "MU",
+          "ar₂",
+          "ana",
+          "DUMU",
+          "šu₂"
+        ]
+      },
+      {
+        "id": "0da55198fa19",
+        "chapter": "creation",
+        "position": 44,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "i",
+          "na",
+          "AN",
+          "e",
+          "u",
+          "KI",
+          "ti₃",
+          "GIŠ₂",
+          "",
+          "U",
+          "",
+          "te",
+          "šib"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "21721bda4731",
+        "chapter": "XII",
+        "position": 112,
+        "witness": "BM.135909",
+        "group": "BM.135909",
+        "period": "Neo-Assyrian",
+        "provenance": "Assyria",
+        "editions": [
+          "RN117",
+          "weidner_neues_1936"
+        ],
+        "tokens": [
+          "dam",
+          "qi₂",
+          "id",
+          "su",
+          "pe",
+          "ta",
+          "at"
+        ]
+      },
+      {
+        "id": "45d8f34c4520",
+        "chapter": "erra",
+        "position": 160,
+        "witness": "K.10023",
+        "group": "K.10023",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1811",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "e",
+          "ra",
+          "a",
+          "ki",
+          "i",
+          "maš",
+          "ki"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "b241d8b3ad23",
+        "chapter": "IV",
+        "position": 41,
+        "witness": "K.8586",
+        "group": "1879,0708.342",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "MAD",
+          "",
+          "GA₂",
+          "su",
+          "ut",
+          "te",
+          "qa",
+          "a"
+        ]
+      },
+      {
+        "id": "275f4acea33c",
+        "chapter": "anzu",
+        "position": 87,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "ad₂",
+          "me",
+          "li",
+          "šar",
+          "bi",
+          "MU",
+          "",
+          "NE"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "ac051f755950",
+        "chapter": "VII",
+        "position": 176,
+        "witness": "K.8590",
+        "group": "K.19325",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "GUDU₄",
+          "",
+          "ABZU",
+          "MEŠ",
+          "ša₂",
+          "DINGIR",
+          "MEŠ",
+          "GAL",
+          "MEŠ"
+        ]
+      },
+      {
+        "id": "171ee12c2965",
+        "chapter": "nergal",
+        "position": 127,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "be",
+          "el",
+          "ti",
+          "ul",
+          "",
+          "taš",
+          "pu",
+          "ri",
+          "ni"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "30333b46a8a2",
+        "chapter": "II",
+        "position": 114,
+        "witness": "BM.34964",
+        "group": "BM.34964",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117",
+          "fromebllab0010"
+        ],
+        "tokens": [
+          "KA",
+          "šu₂",
+          "",
+          "GIRA₂",
+          "um",
+          "ma",
+          "",
+          "mu",
+          "u₂"
+        ]
+      },
+      {
+        "id": "1022f668b1be",
+        "chapter": "creation",
+        "position": 157,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "an",
+          "šar₂",
+          "",
+          "lah₃",
+          "mu",
+          "u",
+          "",
+          "la",
+          "ha"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "90d2b079f256",
+        "chapter": "II",
+        "position": 55,
+        "witness": "Rm.289",
+        "group": "K.8574",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "",
+          "GIŠ",
+          "gim₂",
+          "maš",
+          "ki",
+          "ma",
+          "DINGIR",
+          "ša₂",
+          "ki",
+          "",
+          "pu"
+        ]
+      },
+      {
+        "id": "4820c687d729",
+        "chapter": "erra",
+        "position": 41,
+        "witness": "K.8571",
+        "group": "K.13361",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1811",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "UN",
+          "MEŠ",
+          "",
+          "ad₂",
+          "me",
+          "hu",
+          "bur",
+          "ši",
+          "na",
+          "",
+          "ka",
+          "im",
+          "tar"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "d68db33c25e5",
+        "chapter": "XI",
+        "position": 197,
+        "witness": "VAT.10586",
+        "group": "VAT.10586",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN117",
+          "RN2164"
+        ],
+        "tokens": [
+          "ta",
+          "a",
+          "pi",
+          "riš",
+          "ti",
+          "DINGIR"
+        ]
+      },
+      {
+        "id": "279aca402636",
+        "chapter": "anzu",
+        "position": 86,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "an",
+          "za",
+          "a",
+          "li",
+          "nar",
+          "ma"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "be4d6c967620",
+        "chapter": "XII",
+        "position": 110,
+        "witness": "BM.135909",
+        "group": "BM.135909",
+        "period": "Neo-Assyrian",
+        "provenance": "Assyria",
+        "editions": [
+          "RN117",
+          "weidner_neues_1936"
+        ],
+        "tokens": [
+          "ti",
+          "lib₃",
+          "ba",
+          "šu₂",
+          "ha",
+          "di"
+        ]
+      },
+      {
+        "id": "1c9897eb0981",
+        "chapter": "nergal",
+        "position": 155,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "DINGIR",
+          "MEŠ",
+          "GAL",
+          "MEŠ",
+          "a",
+          "šib"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "1a68de83b66e",
+        "chapter": "I",
+        "position": 62,
+        "witness": "Rm.785",
+        "group": "K.15145",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117",
+          "kwasman_new_1998"
+        ],
+        "tokens": [
+          "ug",
+          "da",
+          "aš₂",
+          "ša₂",
+          "ar₂",
+          "ri",
+          "ma",
+          "niš",
+          "ša₂",
+          "qu",
+          "u₂",
+          "re"
+        ]
+      },
+      {
+        "id": "10b22428a909",
+        "chapter": "creation",
+        "position": 117,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "a",
+          "a",
+          "im",
+          "ma",
+          "ša₂",
+          "a",
+          "DINGIR",
+          "ši",
+          "na",
+          "lik",
+          "til",
+          "la"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "4b2e7f70f78c",
+        "chapter": "I",
+        "position": 183,
+        "witness": "VAT.17234",
+        "group": "VAT.17234",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ep",
+          "ši",
+          "šu₂",
+          "ma",
+          "lul",
+          "",
+          "a",
+          "ši",
+          "pir"
+        ]
+      },
+      {
+        "id": "89d9c886a392",
+        "chapter": "erra",
+        "position": 4,
+        "witness": "BM.35931",
+        "group": "BM.35931",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "šum",
+          "ṭa",
+          "bi",
+          "hu",
+          "",
+          "du",
+          "ša₂",
+          "ana",
+          "na"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "09acc92b03f3",
+        "chapter": "VI",
+        "position": 5,
+        "witness": "K.231",
+        "group": "K.231",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "GIŠ",
+          "gim₂",
+          "maš",
+          "a",
+          "ga",
+          "šu₂",
+          "i",
+          "te",
+          "ep",
+          "ra",
+          "am"
+        ]
+      },
+      {
+        "id": "2d587034c4c5",
+        "chapter": "anzu",
+        "position": 162,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "u₃",
+          "ka",
+          "am",
+          "an",
+          "zi",
+          "i",
+          "lu",
+          "ad",
+          "di",
+          "ina",
+          "UKKIN"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "0a0069a2a20f",
+        "chapter": "VII",
+        "position": 51,
+        "witness": "SU-1951.129.A",
+        "group": "SU-1951.129.A",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "ana",
+          "bal",
+          "ṭi",
+          "ni",
+          "is",
+          "sa",
+          "ta",
+          "",
+          "zib"
+        ]
+      },
+      {
+        "id": "2549b2d26601",
+        "chapter": "nergal",
+        "position": 23,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "ik",
+          "mi",
+          "si",
+          "",
+          "qa",
+          "ru",
+          "mah",
+          "ri",
+          "ša₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "0442dd64a86a",
+        "chapter": "III",
+        "position": 20,
+        "witness": "BM.34191",
+        "group": "BM.34191",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117",
+          "RN2652",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "gim₂",
+          "maš",
+          "u",
+          "",
+          "en",
+          "ki",
+          "du₃",
+          "il",
+          "la",
+          "ku"
+        ]
+      },
+      {
+        "id": "12b20330dda4",
+        "chapter": "creation",
+        "position": 161,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "ih",
+          "du",
+          "ma",
+          "DINGIR",
+          "",
+          "DINGIR",
+          "iš",
+          "mu",
+          "u₂",
+          "si₃"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "77ca3a1196b2",
+        "chapter": "XII",
+        "position": 10,
+        "witness": "BM.30559",
+        "group": "BM.30559",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117",
+          "wiseman_additional_1960"
+        ],
+        "tokens": [
+          "GIŠ",
+          "gim₂",
+          "maš",
+          "",
+          "en",
+          "ki",
+          "du₃"
+        ]
+      },
+      {
+        "id": "9590b5d4b767",
+        "chapter": "erra",
+        "position": 135,
+        "witness": "BM.36974",
+        "group": "BM.36974",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "a",
+          "di",
+          "",
+          "na",
+          "e",
+          "me₂",
+          "di"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "4928a56c239a",
+        "chapter": "VII",
+        "position": 179,
+        "witness": "K.8590",
+        "group": "K.19325",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "šar",
+          "ra",
+          "at",
+          "KI",
+          "ti₃",
+          "ma",
+          "har",
+          "ša₂",
+          "kam₂",
+          "sa",
+          "at"
+        ]
+      },
+      {
+        "id": "2ebf1880068f",
+        "chapter": "anzu",
+        "position": 73,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "ik",
+          "pu",
+          "ud",
+          "ma",
+          "lib₃",
+          "ba",
+          "šu",
+          "tu",
+          "qu",
+          "un",
+          "ta"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "beaca20e1da4",
+        "chapter": "VII",
+        "position": 209,
+        "witness": "K.3588",
+        "group": "1879,0708.320",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117",
+          "RN2980"
+        ],
+        "tokens": [
+          "an",
+          "ša₂",
+          "",
+          "ša₂",
+          "",
+          "sa",
+          "ma",
+          "na",
+          "a",
+          "ti"
+        ]
+      },
+      {
+        "id": "2be5e87eddfc",
+        "chapter": "nergal",
+        "position": 245,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "i",
+          "di",
+          "",
+          "lu",
+          "lu",
+          "ša₂",
+          "KI",
+          "",
+          "SIKIL",
+          "MEŠ"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "8c3f8f38c48c",
+        "chapter": "II",
+        "position": 22,
+        "witness": "IM.76941",
+        "group": "IM.76941",
+        "period": "Neo-Babylonian",
+        "provenance": "Uruk",
+        "editions": [
+          "RN117",
+          "von_weiher_fragment_1972"
+        ],
+        "tokens": [
+          "ul",
+          "i",
+          "kul",
+          "a",
+          "kal",
+          "",
+          "en",
+          "ki",
+          "du₃",
+          "ip",
+          "te",
+          "gi",
+          "i",
+          "dag"
+        ]
+      },
+      {
+        "id": "15b4824905d3",
+        "chapter": "creation",
+        "position": 26,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "ar",
+          "nu",
+          "uš",
+          "šu₂",
+          "lu",
+          "u₂",
+          "",
+          "uš",
+          "taš",
+          "ša₂",
+          "a",
+          "pa",
+          "ša₂",
+          "hiš"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "d7843dbb7bf8",
+        "chapter": "IV",
+        "position": 58,
+        "witness": "BM.93052",
+        "group": "BM.93052",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ma",
+          "ša₂",
+          "ku",
+          "ri",
+          "i",
+          "a",
+          "rak",
+          "šu₂"
+        ]
+      },
+      {
+        "id": "de961b6046f0",
+        "chapter": "erra",
+        "position": 157,
+        "witness": "BM.36206",
+        "group": "BM.36197",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "mu",
+          "u₂",
+          "ša₂",
+          "an",
+          "ba",
+          "ṭu",
+          "ma",
+          "ina"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "34a2f58e9bf5",
+        "chapter": "VI",
+        "position": 128,
+        "witness": "K.3990",
+        "group": "K.3990",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "en",
+          "ki",
+          "du₃",
+          "pa",
+          "a",
+          "šu₂",
+          "DU₃"
+        ]
+      },
+      {
+        "id": "2ecbcab74fe1",
+        "chapter": "anzu",
+        "position": 102,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "la",
+          "aʾ",
+          "ri",
+          "li",
+          "hiš",
+          "man",
+          "nu"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "26d6b95d9606",
+        "chapter": "VIII",
+        "position": 41,
+        "witness": "SU-1951.7",
+        "group": "SU-1951.7",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN117",
+          "gurney_two_1954"
+        ],
+        "tokens": [
+          "ina",
+          "",
+          "me",
+          "šu",
+          "ma",
+          "a",
+          "ba"
+        ]
+      },
+      {
+        "id": "2ce7c2ca308b",
+        "chapter": "nergal",
+        "position": 272,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "DUMU",
+          "",
+          "MUNUS",
+          "ku",
+          "nu",
+          "iš",
+          "pur"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "aa48c66ae9dd",
+        "chapter": "II",
+        "position": 17,
+        "witness": "ISACM-A.3444",
+        "group": "ISACM-A.3444",
+        "period": "Neo-Babylonian",
+        "provenance": "Uruk",
+        "editions": [
+          "RN117",
+          "heidel_neo-babylonian_1952"
+        ],
+        "tokens": [
+          "la",
+          "a",
+          "nu",
+          "ši",
+          "i",
+          "hu",
+          "na",
+          "bur",
+          "riš"
+        ]
+      },
+      {
+        "id": "15ed6e8affa3",
+        "chapter": "creation",
+        "position": 67,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "e₂",
+          "sag",
+          "il₂",
+          "i",
+          "pu",
+          "šu₂",
+          "ši",
+          "pir",
+          "šu₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "5285be321c1e",
+        "chapter": "I",
+        "position": 41,
+        "witness": "IM.67577",
+        "group": "IM.67577",
+        "period": "Neo-Assyrian",
+        "provenance": "Kalḫu",
+        "editions": [
+          "RN117",
+          "wiseman_gilgamesh_1975"
+        ],
+        "tokens": [
+          "a",
+          "iṭ",
+          "kib",
+          "",
+          "a",
+          "ti",
+          "muš",
+          "",
+          "ʾ",
+          "u₂",
+          "ba",
+          "la₂",
+          "ṭi"
+        ]
+      },
+      {
+        "id": "01e7abecde05",
+        "chapter": "erra",
+        "position": 78,
+        "witness": "SU-1951.122",
+        "group": "SU-1951.122",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1811",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "qu",
+          "ra",
+          "du",
+          "",
+          "er₃",
+          "",
+          "qab",
+          "bi",
+          "kum₂",
+          "ma",
+          "at",
+          "mu",
+          "ni"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "1ad4b383cf09",
+        "chapter": "VI",
+        "position": 57,
+        "witness": "K.231",
+        "group": "K.231",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "AMA",
+          "šu₂",
+          "",
+          "si",
+          "li",
+          "li",
+          "bi",
+          "tak",
+          "ka",
+          "a",
+          "tal",
+          "ti",
+          "me"
+        ]
+      },
+      {
+        "id": "2f3467380312",
+        "chapter": "anzu",
+        "position": 68,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "uk",
+          "kuš",
+          "",
+          "en",
+          "lil₂",
+          "u₂",
+          "ti",
+          "iṣ",
+          "ṣa",
+          "bat",
+          "i",
+          "na",
+          "lib₃",
+          "bi",
+          "šu₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "d9dd1a71b55f",
+        "chapter": "I",
+        "position": 208,
+        "witness": "K.4465",
+        "group": "K.4465",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "E₂",
+          "",
+          "li₃",
+          "mu",
+          "",
+          "a",
+          "nim",
+          "u",
+          "",
+          "iš",
+          "tar"
+        ]
+      },
+      {
+        "id": "2fa8cda6b1d7",
+        "chapter": "nergal",
+        "position": 240,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "ana",
+          "",
+          "a",
+          "nim",
+          "",
+          "en",
+          "lil₂",
+          "u",
+          "",
+          "a",
+          "ina",
+          "ka",
+          "ša₂"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "c4ae6a6dd737",
+        "chapter": "III",
+        "position": 190,
+        "witness": "BM.34191",
+        "group": "BM.34191",
+        "period": "Neo-Babylonian",
+        "provenance": "Babylon",
+        "editions": [
+          "RN117",
+          "RN2652",
+          "RN2980",
+          "RN482"
+        ],
+        "tokens": [
+          "a",
+          "na",
+          "ka",
+          "a",
+          "ri",
+          "ša₂",
+          "UNUG",
+          "",
+          "ṭi",
+          "ha",
+          "a",
+          "ina",
+          "šul",
+          "mi"
+        ]
+      },
+      {
+        "id": "170c4946f3fe",
+        "chapter": "creation",
+        "position": 65,
+        "witness": "IM.121284",
+        "group": "IM.121284",
+        "period": "Neo-Babylonian",
+        "provenance": "Meturan",
+        "editions": [
+          "al-rawi_new_1994"
+        ],
+        "tokens": [
+          "tar",
+          "ba",
+          "a",
+          "ti",
+          "ma",
+          "har",
+          "šu₂",
+          "nu",
+          "",
+          "u₂",
+          "ši",
+          "ba",
+          "am",
+          "ma"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "83ce91a9d276",
+        "chapter": "IV",
+        "position": 83,
+        "witness": "Sm.1040",
+        "group": "1879,0708.342",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "CT0011",
+          "RN117",
+          "RN482"
+        ],
+        "tokens": [
+          "ilu",
+          "e",
+          "ti",
+          "iq",
+          "am",
+          "mi",
+          "ni",
+          "ha",
+          "mu",
+          "u₂",
+          "UZU",
+          "u₂",
+          "a"
+        ]
+      },
+      {
+        "id": "0513ea62c292",
+        "chapter": "erra",
+        "position": 138,
+        "witness": "VAT.9162",
+        "group": "VAT.9162",
+        "period": "Neo-Assyrian",
+        "provenance": "Aššur",
+        "editions": [
+          "RN1811",
+          "RN2605a",
+          "RN31",
+          "jiménez2023erra"
+        ],
+        "tokens": [
+          "a",
+          "di",
+          "ki",
+          "ma",
+          "ik",
+          "ka",
+          "ri",
+          "ze",
+          "ru",
+          "šin",
+          "aṣ",
+          "ba",
+          "at"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "7ccc68a7d3f3",
+        "chapter": "VI",
+        "position": 16,
+        "witness": "K.4579.A",
+        "group": "K.14945",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "ina",
+          "šap",
+          "li",
+          "ka",
+          "LUGAL",
+          "MEŠ",
+          "EN",
+          "MEŠ",
+          "u",
+          "NUN",
+          "MEŠ"
+        ]
+      },
+      {
+        "id": "33843033280d",
+        "chapter": "anzu",
+        "position": 69,
+        "witness": "K.3454",
+        "group": "K.3454",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN1559a",
+          "RN2692b",
+          "RN482",
+          "RN555"
+        ],
+        "tokens": [
+          "lul",
+          "qe₂",
+          "ma",
+          "DUB",
+          "NAM",
+          "MEŠ",
+          "DINGIR",
+          "MEŠ",
+          "a",
+          "na",
+          "ku"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "218c3abfd4a3",
+        "chapter": "VI",
+        "position": 84,
+        "witness": "Sm.2112",
+        "group": "K.3990",
+        "period": "Neo-Assyrian",
+        "provenance": "Nineveh",
+        "editions": [
+          "RN117"
+        ],
+        "tokens": [
+          "a",
+          "bi",
+          "",
+          "gim₂",
+          "maš",
+          "",
+          "za",
+          "ra",
+          "an"
+        ]
+      },
+      {
+        "id": "2fb95a57c1ca",
+        "chapter": "nergal",
+        "position": 275,
+        "witness": "SU-1951.108",
+        "group": "SU-1951.108",
+        "period": "Neo-Assyrian",
+        "provenance": "Ḫuzirina",
+        "editions": [
+          "RN1139a"
+        ],
+        "tokens": [
+          "im",
+          "",
+          "ti",
+          "ka",
+          "bu",
+          "",
+          "i",
+          "šu",
+          "ma"
+        ]
+      }
+    ]
+  ]
+}
